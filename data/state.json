@@ -1,0 +1,683 @@
+{
+ "first_seen": {
+  "023ca4115327": "2026-12-14",
+  "0a420e514954": "2026-12-14",
+  "0bc232e43135": "2026-12-14",
+  "0bde9d6d65ec": "2026-12-14",
+  "0d7c780ef6ea": "2026-12-14",
+  "1d990f17315d": "2026-12-14",
+  "29dcc8bde6b8": "2026-12-14",
+  "49d81561f890": "2026-12-14",
+  "593f0b467632": "2026-12-14",
+  "627923707572": "2026-12-14",
+  "67854827ef23": "2026-12-14",
+  "6e42ac9567bc": "2026-12-14",
+  "700ab459d92e": "2026-12-14",
+  "81f80c1f6c90": "2026-12-14",
+  "85a57cfbdae1": "2026-12-14",
+  "ac5542741391": "2026-12-14",
+  "ad9a73b3ae47": "2026-12-14",
+  "b0078ab4d65f": "2026-12-14",
+  "b93deb9960fd": "2026-12-14",
+  "c915347c7fbc": "2026-12-14",
+  "caf8f21d8908": "2026-12-14",
+  "d3be85ecdf8b": "2026-12-14",
+  "d57e0f4ca173": "2026-12-14",
+  "d6b6868fd145": "2026-12-14",
+  "d8f7cc08ef06": "2026-12-14",
+  "e7c91e8cc15a": "2026-12-14",
+  "ee2c9825eb2a": "2026-12-14",
+  "ee4ef4d486cc": "2026-12-14",
+  "f71cdc6eda02": "2026-12-14",
+  "fd2942408097": "2026-12-14"
+ },
+ "health": {
+  "arnolfini": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (23 items before date filter, method=links)",
+   "method": "links"
+  },
+  "ashmolean": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 404 Client Error: Not Found for url: https://www.ashmolean.org/whats-on",
+   "method": "auto"
+  },
+  "barber": {
+   "consecutive_failures": 0,
+   "last_count": 18,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "jsonld"
+  },
+  "barbican": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (11 items before date filter, method=links)",
+   "method": "links"
+  },
+  "british-museum": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 403 Client Error: Forbidden for url: https://www.britishmuseum.org/exhibitions",
+   "method": "auto"
+  },
+  "camden-art-centre": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (3 items before date filter, method=links)",
+   "method": "links"
+  },
+  "charleston": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (9 items before date filter, method=links)",
+   "method": "links"
+  },
+  "compton-verney": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (13 items before date filter, method=links)",
+   "method": "links"
+  },
+  "courtauld": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links)",
+   "method": "links"
+  },
+  "de-la-warr": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
+   "method": "links"
+  },
+  "ditchling": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 404 Client Error: Not Found for url: https://www.ditchlingmuseumartcraft.org.uk/whats-on/",
+   "method": "auto"
+  },
+  "dulwich": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 403 Client Error: Forbidden for url: https://www.dulwichpicturegallery.org.uk/whats-on/exhibitions/",
+   "method": "auto"
+  },
+  "estorick": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
+   "method": "links"
+  },
+  "firstsite": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (1 items before date filter, method=links)",
+   "method": "links"
+  },
+  "fitzwilliam": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 404 Client Error: Not Found for url: https://fitzmuseum.cam.ac.uk/whats-on",
+   "method": "auto"
+  },
+  "gainsboroughs-house": {
+   "consecutive_failures": 0,
+   "last_count": 12,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "jsonld"
+  },
+  "hastings-contemporary": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 404 Client Error: Not Found for url: https://www.hastingscontemporary.org/exhibitions/event-category/exhibitions/",
+   "method": "auto"
+  },
+  "hayward": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 403 Client Error: Forbidden for url: https://www.southbankcentre.co.uk/whats-on/art-exhibitions",
+   "method": "auto"
+  },
+  "henry-moore": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 404 Client Error: Not Found for url: https://henry-moore.org/whats-on/",
+   "method": "auto"
+  },
+  "holburne": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (9 items before date filter, method=links)",
+   "method": "links"
+  },
+  "ikon": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (10 items before date filter, method=links)",
+   "method": "links"
+  },
+  "kettles-yard": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: HTTPSConnectionPool(host='www.kettlesyard.co.uk', port=443): Max retries exceeded with url: /whats-on/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.kettlesyard.co.uk'. (_ssl.c:1011)\")))",
+   "method": "auto"
+  },
+  "lightbox": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (18 items before date filter, method=links)",
+   "method": "links"
+  },
+  "mk-gallery": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links)",
+   "method": "links"
+  },
+  "modern-art-oxford": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (7 items before date filter, method=links)",
+   "method": "links"
+  },
+  "national-gallery": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (9 items before date filter, method=links)",
+   "method": "links"
+  },
+  "newlands-house": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links)",
+   "method": "links"
+  },
+  "npg": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 403 Client Error: Forbidden for url: https://www.npg.org.uk/whatson/exhibitions",
+   "method": "auto"
+  },
+  "pallant-house": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 403 Client Error: Forbidden for url: https://pallant.org.uk/whats-on/",
+   "method": "auto"
+  },
+  "photographers-gallery": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (7 items before date filter, method=links)",
+   "method": "links"
+  },
+  "royal-academy": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (9 items before date filter, method=links)",
+   "method": "links"
+  },
+  "saatchi": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 404 Client Error: Not Found for url: https://www.saatchigallery.com/exhibitions",
+   "method": "auto"
+  },
+  "sainsbury-centre": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 405 Client Error: Not Allowed for url: https://www.sainsburycentre.ac.uk/whats-on/",
+   "method": "auto"
+  },
+  "serpentine": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (16 items before date filter, method=links)",
+   "method": "links"
+  },
+  "south-london-gallery": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (3 items before date filter, method=links)",
+   "method": "links"
+  },
+  "southampton-city-art-gallery": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (12 items before date filter, method=links)",
+   "method": "links"
+  },
+  "spike-island": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (13 items before date filter, method=links)",
+   "method": "links"
+  },
+  "tate-britain": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (3 items before date filter, method=links)",
+   "method": "links"
+  },
+  "tate-modern": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
+   "method": "links"
+  },
+  "towner": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (14 items before date filter, method=links)",
+   "method": "links"
+  },
+  "turner-contemporary": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (17 items before date filter, method=links)",
+   "method": "links"
+  },
+  "two-temple-place": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
+   "method": "links"
+  },
+  "va": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
+   "method": "links"
+  },
+  "victoria-art-gallery": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "listings page: 403 Client Error: Forbidden for url: https://www.victoriagal.org.uk/whats-on",
+   "method": "auto"
+  },
+  "wallace": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (2 items before date filter, method=links)",
+   "method": "links"
+  },
+  "watts-gallery": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
+   "method": "links"
+  },
+  "whitechapel": {
+   "consecutive_failures": 1,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links)",
+   "method": "links"
+  }
+ },
+ "listing_cache": {},
+ "pages": {
+  "https://barber.org.uk/event/andreiionitaandflorianmitrea/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/andreiionitaandflorianmitrea/",
+   "date_text": null,
+   "description": "BBC New Generation Artist Andrei Ioniță and his duo partner Florian Mitrea present a programme which includes the world premiere performance of Sauli Zinovjev’s Trial & Error.",
+   "end": "2027-02-05",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers5.jpg",
+   "precision": "day",
+   "start": "2027-02-05",
+   "title": "Lunchtime Concert | Andrei Ioniță and Florian Mitrea"
+  },
+  "https://barber.org.uk/event/barber-baby-ludlow-castle-from-the-north-west-with-the-river-teme/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/barber-baby-ludlow-castle-from-the-north-west-with-the-river-teme/",
+   "date_text": null,
+   "description": "Experience the magic of live music with your baby inspired by work from the Barber Collection: JMW Turner’s painting of Ludlow Castle.",
+   "end": "2026-12-17",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/08/BB-Ludlow-castle-1024x664.png",
+   "precision": "day",
+   "start": "2026-12-17",
+   "title": "FULLY BOOKED Barber Baby | Ludlow Castle, from the North West, with the River Teme"
+  },
+  "https://barber.org.uk/event/borodinquartet/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/borodinquartet/",
+   "date_text": null,
+   "description": "Evening concert with leading string quartet Borodin Quartet performing music by Haydn, Debussy and Shostakovich.",
+   "end": "2027-01-27",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers3.jpg",
+   "precision": "day",
+   "start": "2027-01-27",
+   "title": "Evening Concert | Borodin Quartet"
+  },
+  "https://barber.org.uk/event/ceciliaensemble/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/ceciliaensemble/",
+   "date_text": null,
+   "description": "Cecilia Ensemble invite audiences to encounter music not only as art, but as dialogue: thoughtful, dynamic, and inclusive.",
+   "end": "2027-01-15",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers.jpg",
+   "precision": "day",
+   "start": "2027-01-15",
+   "title": "Lunchtime Concert | Cecilia Ensemble"
+  },
+  "https://barber.org.uk/event/celebratingjoubert/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/celebratingjoubert/",
+   "date_text": null,
+   "description": "Pianist Mark Bebbington presents a programme celebrating the music of John Joubert to mark the centenary of the composer's birth.",
+   "end": "2027-03-19",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers14.jpg",
+   "precision": "day",
+   "start": "2027-03-19",
+   "title": "Lunchtime Concert | Celebrating Joubert"
+  },
+  "https://barber.org.uk/event/dudleyinternationalpianocompetition/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/dudleyinternationalpianocompetition/",
+   "date_text": null,
+   "description": "Join the finalists of the Dudley International Piano Competition as they each present 45 minute recitals with repertoire of their own choice.",
+   "end": "2027-05-23",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/11/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers2-DUDLEY.jpg",
+   "precision": "day",
+   "start": "2027-05-23",
+   "title": "Dudley International Piano Competition"
+  },
+  "https://barber.org.uk/event/erikabaikoff/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/erikabaikoff/",
+   "date_text": null,
+   "description": "BBC New Generation Artist, soprano Erika Baikoff takes centre stage with this captivating trio of musicians.",
+   "end": "2027-03-05",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers12.jpg",
+   "precision": "day",
+   "start": "2027-03-05",
+   "title": "Lunchtime Concert | Erika Baikoff, Keval Shah and Yoanna Prodanova"
+  },
+  "https://barber.org.uk/event/fantasiaorchestra/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/fantasiaorchestra/",
+   "date_text": null,
+   "description": "Evening concert with Fantasia Orchestra featuring cellist Guy Johnston and Dame Sheila Hancock narrating a programme of music celebrating the British Isles.",
+   "end": "2027-02-24",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers10.jpg",
+   "precision": "day",
+   "start": "2027-02-24",
+   "title": "Evening Concert | Fantasia Orchestra: ‘A British Isles Fantasia’"
+  },
+  "https://barber.org.uk/event/helenedgarandlinjingtang/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/helenedgarandlinjingtang/",
+   "date_text": null,
+   "description": "University of Birmingham PhD student Linjing Tang is joined by CBSO cellist Helen Edgar to perform two English cello sonatas.",
+   "end": "2027-03-12",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers13.jpg",
+   "precision": "day",
+   "start": "2027-03-12",
+   "title": "Lunchtime Concert | Helen Edgar and Linjing Tang"
+  },
+  "https://barber.org.uk/event/maxoxnight/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/maxoxnight/",
+   "date_text": null,
+   "description": "For this Our City of Stories gig we focus on Dave Sear's work as an orchestrator with his take on music from LA trio, Max Ox.",
+   "end": "2027-03-24",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/11/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers-MAX.jpg",
+   "precision": "day",
+   "start": "2027-03-24",
+   "title": "Our City of Stories | Max Ox Night"
+  },
+  "https://barber.org.uk/event/nationalisminmusicpart1/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/nationalisminmusicpart1/",
+   "date_text": null,
+   "description": "Across two lecture-recitals pianist Kenneth Hamilton presents music in a colourful variety of national styles.",
+   "end": "2027-01-29",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers4.jpg",
+   "precision": "day",
+   "start": "2027-01-29",
+   "title": "Lunchtime Concert | Nationalism in Music (Part 1)"
+  },
+  "https://barber.org.uk/event/nationalisminmusicpart2/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/nationalisminmusicpart2/",
+   "date_text": null,
+   "description": "Perennially popular pianist Kenneth Hamilton presents music in a colourful variety of national styles, in the second of his annual lecture-recitals.",
+   "end": "2027-02-12",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers7.jpg",
+   "precision": "day",
+   "start": "2027-02-12",
+   "title": "Lunchtime Concert | Nationalism in Music (Part 2)"
+  },
+  "https://barber.org.uk/event/paullewis/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/paullewis/",
+   "date_text": null,
+   "description": "Evening concert with pianist Paul Lewis performing music by Mozart, Mendelssohn and Copland.",
+   "end": "2027-02-10",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-CG-Sept-Dec-26-Barber-1090px-website-headers16.jpg",
+   "precision": "day",
+   "start": "2027-02-10",
+   "title": "Evening Concert | Paul Lewis – piano"
+  },
+  "https://barber.org.uk/event/peterdonohoe/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/peterdonohoe/",
+   "date_text": null,
+   "description": "Eminent British pianist Peter Donohoe gives an afternoon recital in aid of Dudley International Piano Competition.",
+   "end": "2027-05-09",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers15.jpg",
+   "precision": "day",
+   "start": "2027-05-09",
+   "title": "Guest Concert | Peter Donohoe"
+  },
+  "https://barber.org.uk/event/sterlingelliott/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/sterlingelliott/",
+   "date_text": null,
+   "description": "BBC New Generation Artist Sterling Elliott makes his return to the Barber Lunchtime series with his duo partner Joseph Havlat.",
+   "end": "2027-02-26",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers11.jpg",
+   "precision": "day",
+   "start": "2027-02-26",
+   "title": "Lunchtime Concert | Sterling Elliott and Joseph Havlat"
+  },
+  "https://barber.org.uk/event/thebutterflylands/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/thebutterflylands/",
+   "date_text": null,
+   "description": "Live music, interaction, and storytelling! Join us for an interactive musical celebration of migration to the West Midlands.",
+   "end": "2027-02-20",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers9.jpg",
+   "precision": "day",
+   "start": "2027-02-20",
+   "title": "Family Concert | The Butterfly Lands"
+  },
+  "https://barber.org.uk/event/tothedistantbeloved/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/tothedistantbeloved/",
+   "date_text": null,
+   "description": "Tenor Philippe Durrant and Oxford Song founder-director and pianist Sholto Kynoch present a programme including Britten’s Purcell realisations, as well as Beethoven’s solitary, heartfelt song-cycle An die ferne Geliebte.",
+   "end": "2027-02-19",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers8.jpg",
+   "precision": "day",
+   "start": "2027-02-19",
+   "title": "Lunchtime Concert | To The Distant Beloved"
+  },
+  "https://barber.org.uk/event/venetianvespers/": {
+   "artist": null,
+   "canonical": "https://barber.org.uk/event/venetianvespers/",
+   "date_text": null,
+   "description": "Enjoy fifty minutes of Renaissance splendour as Ex Cathedra’s talented Scholars Ensemble and instrumentalists from the Royal Birmingham Conservatoire and University of Birmingham perform polychoral music from Venice.",
+   "end": "2027-01-22",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-Concerts-Jan-March-2027-Barber-1090px-website-headers2.jpg",
+   "precision": "day",
+   "start": "2027-01-22",
+   "title": "Lunchtime Concert | Venetian Vespers"
+  },
+  "https://gainsborough.org/event/collagraph-masterclass-with-katherine-jones-ra-3/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/collagraph-masterclass-with-katherine-jones-ra-3/",
+   "date_text": null,
+   "description": "Join Katherine Jones RA, an artist celebrated for her unique fusion of painting and traditional printmaking, for this one-day workshop.",
+   "end": "2027-05-08",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2026/12/Collagraph_FullyBooked-1024x819.jpg",
+   "precision": "day",
+   "start": "2027-05-08",
+   "title": "Collagraph Masterclass with Katherine Jones RA"
+  },
+  "https://gainsborough.org/event/georg-wilson/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/georg-wilson/",
+   "date_text": null,
+   "description": "One of British painting’s most exciting new artists, Georg Wilson (b. 1998), will present paintings inspired by the Gainsborough's House collection, its surrounding countryside and the history and folklore of the English landscape. Wilson’s practice follows the changing seasons, incorporating the seasonal flora ...",
+   "end": "2027-04-18",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2026/07/Georg-Wilson-1024x819.jpg",
+   "precision": "day",
+   "start": "2026-11-08",
+   "title": "Georg Wilson: The Ancient Pulse of Germ and Birth"
+  },
+  "https://gainsborough.org/event/glenn-brown-brilliant-trees/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/glenn-brown-brilliant-trees/",
+   "date_text": null,
+   "description": "This autumn, Gainsborough’s House will present a major exhibition of paintings by the internationally acclaimed contemporary artist, Glenn Brown CBE (b. 1966). Beginning with a deep admiration for historical art, Glenn Brown is renowned for incorporating art-historical references into his paintings and drawings. ...",
+   "end": "2027-04-18",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2026/07/Glenn-Brown-1024x819.jpg",
+   "precision": "day",
+   "start": "2026-11-08",
+   "title": "Glenn Brown: Anatomy of Trees"
+  },
+  "https://gainsborough.org/event/helaine-blumenfeld-obe/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/helaine-blumenfeld-obe/",
+   "date_text": null,
+   "description": "Thomas Gainsborough and Helaine Blumenfeld, though separated by time, meet in their poetic sensibility, rhythmic fluidity of form, in dream-like imagery and the universal language of beauty. When the art historian Michael Rosenthal described Gainsborough as \"one of the most technically proficient and, at the same t ...",
+   "end": "2027-10-31",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2025/01/image00000005-scaled-e1746543020612-1024x819.jpeg",
+   "precision": "day",
+   "start": "2025-05-03",
+   "title": "Helaine Blumenfeld: Tree of Life"
+  },
+  "https://gainsborough.org/event/life-drawing-with-sue-marsdon-3-april-2027/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/life-drawing-with-sue-marsdon-3-april-2027/",
+   "date_text": null,
+   "description": "Enjoy a full day of life drawing at Gainsborough's House with lots of different poses throughout the day.",
+   "end": "2027-04-03",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2025/12/LifeDrawing3-1024x819.jpg",
+   "precision": "day",
+   "start": "2027-04-03",
+   "title": "Life Drawing with Sue Marsdon – 3 April 2027"
+  },
+  "https://gainsborough.org/event/life-drawing-with-sue-marsdon-6-february-2027/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/life-drawing-with-sue-marsdon-6-february-2027/",
+   "date_text": null,
+   "description": "Enjoy a full day of life drawing at Gainsborough's House with lots of different poses throughout the day.",
+   "end": "2027-02-06",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2025/12/LifeDrawing4-1024x819.jpg",
+   "precision": "day",
+   "start": "2027-02-06",
+   "title": "Life Drawing with Sue Marsdon – 6 February 2027"
+  },
+  "https://gainsborough.org/event/life-drawing-with-sue-marsdon-6-march-2027/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/life-drawing-with-sue-marsdon-6-march-2027/",
+   "date_text": null,
+   "description": "Enjoy a full day of life drawing at Gainsborough's House with lots of different poses throughout the day.",
+   "end": "2027-03-06",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2024/02/LifeDrawing2-1024x819.png",
+   "precision": "day",
+   "start": "2027-03-06",
+   "title": "Life Drawing with Sue Marsdon – 6 March 2027"
+  },
+  "https://gainsborough.org/event/life-drawing-with-sue-marsdon-8-may-2027/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/life-drawing-with-sue-marsdon-8-may-2027/",
+   "date_text": null,
+   "description": "Enjoy a full day of life drawing at Gainsborough's House with lots of different poses throughout the day.",
+   "end": "2027-05-08",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2023/11/Screenshot-2023-11-30-at-15.55.17-e1701359850565-1024x820.png",
+   "precision": "day",
+   "start": "2027-05-08",
+   "title": "Life Drawing with Sue Marsdon – 8 May 2027"
+  },
+  "https://gainsborough.org/event/midweek-treat-two-for-one-admission/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/midweek-treat-two-for-one-admission/",
+   "date_text": null,
+   "description": "Visit Gainsborough’s House between 7–23 December 2026 on a Monday, Tuesday or Wednesday and enjoy two tickets for the price of one.",
+   "end": "2026-12-23",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2026/12/2For1-1024x819.jpg",
+   "precision": "day",
+   "start": "2026-12-07",
+   "title": "Midweek Treat: Two for One Admission"
+  },
+  "https://gainsborough.org/event/monica-poole/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/monica-poole/",
+   "date_text": null,
+   "description": "This autumn, Gainsborough’s House will hold the first monographic exhibition in the UK in more than 30 years dedicated to the wood engravings of Monica Poole (1921–2003). Monica Poole: Nature’s Dark Beauty will feature over 20 wood engravings, showcasing the exquisite detail that has secured her place as one ...",
+   "end": "2027-04-18",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2026/07/Monica-Poole-1024x819.jpg",
+   "precision": "day",
+   "start": "2026-11-08",
+   "title": "Monica Poole: Nature’s Dark Beauty"
+  },
+  "https://gainsborough.org/event/panel-discussion/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/panel-discussion/",
+   "date_text": null,
+   "description": "Join us for a special panel discussion with artists Glenn Brown, Georg Wilson and Anne Desmet RA.",
+   "end": "2027-02-13",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2026/11/PanelDiscussion-1-1024x819.jpg",
+   "precision": "day",
+   "start": "2027-02-13",
+   "title": "Panel Discussion"
+  },
+  "https://gainsborough.org/event/wood-engraving-masterclass-with-anne-desmet-ra-2/": {
+   "artist": "Organization",
+   "canonical": "https://gainsborough.org/event/wood-engraving-masterclass-with-anne-desmet-ra-2/",
+   "date_text": null,
+   "description": "On this two–day course, you will learn the art of wood engraving from recognised expert, Anne Desmet RA.",
+   "end": "2027-04-11",
+   "fetched": "2026-12-14",
+   "image": "https://gainsborough.org/wp-content/uploads/2026/12/WoodEngraving-1024x819.jpg",
+   "precision": "day",
+   "start": "2027-04-10",
+   "title": "Wood Engraving Masterclass with Anne Desmet RA"
+  }
+ }
+}
