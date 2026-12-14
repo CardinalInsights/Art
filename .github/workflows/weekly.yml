@@ -26,7 +26,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
 
@@ -37,6 +37,10 @@ jobs:
           cache-dependency-path: scraper/requirements.txt
 
       - run: pip install -r scraper/requirements.txt
+
+      # Headless browser for sites that refuse plain requests or build their pages with JavaScript
+      - name: Install browser
+        run: python -m playwright install --with-deps chromium
 
       - name: Scan galleries
         env:
