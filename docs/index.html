@@ -30,21 +30,36 @@
   </section>
 
   <div class="controls" role="search">
-    <div class="chips" id="regions" aria-label="Filter by region"></div>
-    <label class="field">
-      <span>Travel</span>
-      <select id="travel">
-        <option value="999">Any distance</option>
-        <option value="0">London only</option>
-        <option value="60">Up to 1 hour</option>
-        <option value="90">Up to 1½ hours</option>
-        <option value="120">Up to 2 hours</option>
-      </select>
-    </label>
-    <label class="field search">
-      <span class="sr">Search</span>
-      <input id="q" type="search" placeholder="Search artist, show or gallery" autocomplete="off">
-    </label>
+    <div class="row">
+      <span class="label">Where</span>
+      <div class="chips" id="regions" aria-label="Filter by region"></div>
+      <label class="field">
+        <span class="sr">Travel time</span>
+        <select id="travel">
+          <option value="999">Any distance</option>
+          <option value="0">London only</option>
+          <option value="60">Up to 1 hour away</option>
+          <option value="90">Up to 1½ hours away</option>
+          <option value="120">Up to 2 hours away</option>
+        </select>
+      </label>
+    </div>
+    <div class="row">
+      <span class="label">Period</span>
+      <div class="chips" id="periods" aria-label="Filter by period"></div>
+    </div>
+    <div class="row">
+      <span class="label">Medium</span>
+      <div class="chips" id="mediums" aria-label="Filter by medium"></div>
+    </div>
+    <div class="row">
+      <span class="label"></span>
+      <label class="field search">
+        <span class="sr">Search</span>
+        <input id="q" type="search" placeholder="Search artist, show or gallery" autocomplete="off">
+      </label>
+      <button type="button" class="reset" id="reset" hidden>Clear filters</button>
+    </div>
   </div>
 
   <section aria-labelledby="now-h">
@@ -77,6 +92,7 @@
       <p class="artist"></p>
       <h3 class="title"></h3>
       <p class="where"></p>
+      <p class="tags"></p>
       <p class="dates"></p>
     </div>
   </a>

@@ -4,7 +4,9 @@
 #        (use it for talks/events that slipped through, or to remove an image on request:
 #         see `edit` below for the image case).
 # edit:  keyed by exhibition URL (exact); any field given replaces the scraped value.
-#        Fields: title, artist, start, end (YYYY-MM-DD), image (URL, or "" for none), url
+#        Fields: title, artist, start, end (YYYY-MM-DD), image (URL, or "" for none), url,
+#                period, medium (a value or a list; values as shown on the page's filters, e.g.
+#                period: [20th century], medium: [Painting, Drawing & print])
 # add:   exhibitions the scraper misses. gallery must be an id from galleries.yaml.
 
 hide: []
@@ -15,6 +17,7 @@ edit: {}
 #    artist: Jane Example
 #    end: 2027-05-31
 #    image: ""
+#    medium: [Sculpture]
 
 add: []
 #  - gallery: charleston

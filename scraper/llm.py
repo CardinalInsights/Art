@@ -84,17 +84,16 @@ def _call(prompt: str, max_tokens: int = 4000) -> str | None:
         raise LLMError(msg)
     data = r.json()
     usage = data.get("usage", {})
-    _call.tokens_in += usage.get("input_tokens", 0)
-    _call.tokens_out += usage.get("output_tokens", 0)
+    _tokens[0] += usage.get("input_tokens", 0)
+    _tokens[1] += usage.get("output_tokens", 0)
     return "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
 
 
-_call.tokens_in = 0
-_call.tokens_out = 0
+_tokens = [0, 0]
 
 
 def usage() -> tuple[int, int]:
-    return _call.tokens_in, _call.tokens_out
+    return _tokens[0], _tokens[1]
 
 
 def _json(text: str | None):
@@ -121,3 +120,49 @@ def extract_detail(page: str, gallery: dict, today: str) -> dict | None:
     out = _json(_call(DETAIL_PROMPT.format(
         gallery=gallery["name"], town=gallery["town"], today=today, page=page[:12000]), max_tokens=600))
     return out if isinstance(out, dict) else None
+
+
+# ------------------------------------------------------------------ categories
+PERIODS = ["21st century", "20th century", "Before 1900"]
+MEDIUMS = ["Painting", "Sculpture", "Photography", "Drawing & print", "Craft & design",
+           "Film & installation", "History & antiquities"]
+
+CLASSIFY_PROMPT = """Tag each art exhibition below for a gallery-listings website. Use your knowledge of the
+artists and of art history; the descriptions may be short.
+
+period: when the works on show were made (1-2 values): {periods}
+  Use "21st century" for living artists working now. A show pairing old and new work gets both.
+medium: the main kinds of work on show (1-2 values): {mediums}
+  "Drawing & print" = drawings, prints, works on paper, illustration.
+  "Craft & design" = ceramics, textiles, glass, furniture, fashion, wallpaper, architecture, design.
+  "Film & installation" = video, film, installation, sound, performance, digital or immersive work.
+  "History & antiquities" = archaeology, ancient or historical objects, social history.
+  A broad mixed or group show takes the two most prominent.
+
+Return ONLY a JSON object mapping each id to {{"period": [...], "medium": [...]}}, using only the values above.
+
+EXHIBITIONS:
+{items}"""
+
+
+def classify(batch: list[dict]) -> dict:
+    """batch: [{id, title, artist, gallery, description}] -> {id: {period: [...], medium: [...]}}"""
+    lines = []
+    for b in batch:
+        bits = [f'id={b["id"]}', f'title="{b["title"]}"']
+        if b.get("artist"):
+            bits.append(f'artist="{b["artist"]}"')
+        bits.append(f'gallery="{b["gallery"]}"')
+        if b.get("description"):
+            bits.append(f'about="{b["description"][:300]}"')
+        lines.append("- " + "; ".join(bits))
+    out = _json(_call(CLASSIFY_PROMPT.format(periods=", ".join(PERIODS), mediums=", ".join(MEDIUMS),
+                                             items="\n".join(lines)), max_tokens=3000))
+    if not isinstance(out, dict):
+        return {}
+    clean = {}
+    for k, v in out.items():
+        if isinstance(v, dict):
+            clean[k] = {"period": [p for p in v.get("period") or [] if p in PERIODS][:2],
+                        "medium": [m for m in v.get("medium") or [] if m in MEDIUMS][:2]}
+    return clean

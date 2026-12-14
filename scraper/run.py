@@ -64,7 +64,8 @@ class Browser:
                 self.browser = self.pw.chromium.launch()
                 self.ctx = self.browser.new_context(locale="en-GB", viewport={"width": 1280, "height": 1600})
             except Exception as e:  # noqa: BLE001
-                self.unavailable = f"browser not available ({e.__class__.__name__})"
+                first = (str(e).strip().splitlines() or [""])[0][:200]
+                self.unavailable = f"browser not available ({e.__class__.__name__}: {first})"
                 raise RuntimeError(self.unavailable) from e
         page = self.ctx.new_page()
         try:
@@ -297,7 +298,9 @@ def scan_gallery(g: dict, f: Fetcher, state: dict, use_llm: bool, max_age: int) 
         ex = {
             "gallery": g["id"],
             "title": title,
-            "artist": extract.clean(pick(it.get("artist"), ai.get("artist"), det.get("artist"), guess_artist(title))),
+            # Only guess an artist from the title when no AI has looked at it (AI may have decided "none").
+            "artist": extract.clean(pick(it.get("artist"), ai.get("artist"), det.get("artist"),
+                                         guess_artist(title) if it.get("source") != "ai" and not ai else None)),
             "start": as_iso(pick(it.get("start"), ai.get("start"), det.get("start"))),
             "end": as_iso(pick(it.get("end"), ai.get("end"), det.get("end"))),
             "precision": pick(it.get("precision") if has_dates(it) else None,
@@ -308,11 +311,56 @@ def scan_gallery(g: dict, f: Fetcher, state: dict, use_llm: bool, max_age: int) 
             "image": pick(det.get("image"), it.get("image")),
             "source": it.get("source", used),
             "kind": it.get("kind"),
+            "_desc": det.get("description"),
         }
+        if (ex["artist"] or "").lower() in ("organization", "organisation", "person"):
+            ex["artist"] = None
         if ex["title"] and extract.is_probably_exhibition(ex):
             ex.pop("kind", None)
             out.append(ex)
     return out, None, used
+
+
+# ------------------------------------------------------------------ categories
+def _as_list(v) -> list:
+    if not v:
+        return []
+    return [v] if isinstance(v, str) else list(v)
+
+
+def categorise(final: list[dict], state: dict, use_llm: bool, galleries: list[dict]) -> None:
+    """Give each exhibition 'period' and 'medium' tags. AI results are cached for good;
+    keyword guesses are redone (and upgraded to AI) on later runs."""
+    cats = state.setdefault("categories", {})
+    names = {g["id"]: g["name"] for g in galleries}
+    todo = [e for e in final if not (e.get("period") or e.get("medium"))      # overrides win
+            and cats.get(e["id"], {}).get("by") != "ai"]
+    if todo and use_llm and llm.available():
+        for i in range(0, len(todo), 25):
+            batch = todo[i:i + 25]
+            try:
+                res = llm.classify([{"id": e["id"], "title": e["title"], "artist": e.get("artist"),
+                                     "gallery": names.get(e["gallery"], e["gallery"]),
+                                     "description": e.get("_desc")} for e in batch])
+            except llm.LLMError as err:
+                print(f"    ! AI categories failed: {err}", flush=True)
+                break
+            for e in batch:
+                r = res.get(e["id"])
+                if r and (r["period"] or r["medium"]):
+                    cats[e["id"]] = {**r, "by": "ai"}
+    for e in final:
+        if e.get("period") or e.get("medium"):           # set by overrides.yaml
+            e["period"], e["medium"] = _as_list(e.get("period")), _as_list(e.get("medium"))
+            continue
+        c = cats.get(e["id"])
+        if not c:
+            c = {**extract.guess_categories(e), "by": "keywords"}
+            cats[e["id"]] = c
+        e["period"], e["medium"] = c["period"], c["medium"]
+    # Forget categories for exhibitions that have gone.
+    live = {e["id"] for e in final}
+    state["categories"] = {k: v for k, v in cats.items() if k in live}
 
 
 # ------------------------------------------------------------------ main
@@ -375,7 +423,8 @@ def main() -> int:
         if a.get("gallery") in gids and a.get("title"):
             all_ex.append({"gallery": a["gallery"], "title": a["title"], "artist": a.get("artist"),
                            "start": as_iso(a.get("start")), "end": as_iso(a.get("end")), "precision": "day",
-                           "date_text": None, "url": a.get("url") or "", "image": a.get("image"), "source": "manual"})
+                           "date_text": None, "url": a.get("url") or "", "image": a.get("image"), "source": "manual",
+                           "period": _as_list(a.get("period")), "medium": _as_list(a.get("medium"))})
 
     # De-duplicate: by URL, then by gallery + title; prefer the record with more information.
     def score(e):
@@ -398,6 +447,9 @@ def main() -> int:
         first_seen.setdefault(e["id"], TODAY.isoformat())
         e["first_seen"] = first_seen[e["id"]]
     final.sort(key=lambda e: (e.get("start") or "0000", e["title"]))
+    categorise(final, state, use_llm, galleries)
+    for e in final:
+        e.pop("_desc", None)
 
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),

@@ -5,10 +5,12 @@
   var CLOSING_SOON_DAYS = 21;
   var NEW_DAYS = 8;
   var REGIONS = ["London", "South East", "West & Midlands", "East"];
+  var PERIODS = ["21st century", "20th century", "Before 1900"];
+  var MEDIUMS = ["Painting", "Sculpture", "Photography", "Drawing & print", "Craft & design", "Film & installation", "History & antiquities"];
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   var MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
-  var state = { region: "All", travel: 999, q: "" };
+  var state = { region: "All", period: "All", medium: "All", travel: 999, q: "" };
   var data = null, galleries = {};
 
   // Dates are compared as YYYY-MM-DD strings in the visitor's local time.
@@ -61,6 +63,7 @@
     node.querySelector(".artist").textContent = e.artist && e.artist !== e.title ? e.artist : "";
     node.querySelector(".title").textContent = e.title;
     node.querySelector(".where").textContent = [g.name, g.town].filter(Boolean).join(", ");
+    node.querySelector(".tags").textContent = (e.medium || []).concat(e.period || []).join(" · ");
     node.querySelector(".dates").textContent = fmtRange(e);
     var badges = node.querySelector(".badges");
     function badge(text, cls) { var b = document.createElement("span"); b.className = "badge" + (cls ? " " + cls : ""); b.textContent = text; badges.appendChild(b); }
@@ -83,6 +86,8 @@
     var g = galleries[e.gallery] || {};
     if (state.region !== "All" && g.region !== state.region) return false;
     if ((g.travel_mins || 0) > state.travel) return false;
+    if (state.period !== "All" && (e.period || []).indexOf(state.period) === -1) return false;
+    if (state.medium !== "All" && (e.medium || []).indexOf(state.medium) === -1) return false;
     if (state.q) {
       var hay = [e.title, e.artist, g.name, g.town].join(" ").toLowerCase();
       if (state.q.split(/\s+/).some(function (w) { return hay.indexOf(w) === -1; })) return false;
@@ -124,20 +129,60 @@
     document.getElementById("up-count").textContent = up.length + (up.length === 1 ? " exhibition" : " exhibitions") + " in the next 12 months";
   }
 
-  function chips() {
-    var el = document.getElementById("regions");
-    ["All"].concat(REGIONS).forEach(function (r) {
+  function isDefault() {
+    return state.region === "All" && state.period === "All" && state.medium === "All" && state.travel === 999 && !state.q;
+  }
+
+  // One row of single-choice chips. Values with no exhibitions are left out; counts cover the whole listing.
+  function chipRow(id, key, values, countOf) {
+    var el = document.getElementById(id);
+    el.innerHTML = "";
+    var shown = ["All"].concat(values.filter(function (v) { return countOf(v) > 0; }));
+    shown.forEach(function (v) {
       var b = document.createElement("button");
       b.type = "button";
       b.className = "chip";
-      b.textContent = r;
-      b.setAttribute("aria-pressed", String(r === state.region));
+      b.dataset.value = v;
+      b.textContent = v;
+      if (v !== "All") {
+        var n = document.createElement("span");
+        n.className = "n";
+        n.textContent = countOf(v);
+        b.appendChild(n);
+      }
+      b.setAttribute("aria-pressed", String(state[key] === v));
       b.addEventListener("click", function () {
-        state.region = r;
-        el.querySelectorAll(".chip").forEach(function (c) { c.setAttribute("aria-pressed", String(c.textContent === r)); });
+        state[key] = v;
+        syncChips();
         render();
       });
       el.appendChild(b);
+    });
+  }
+
+  function syncChips() {
+    [["regions", "region"], ["periods", "period"], ["mediums", "medium"]].forEach(function (p) {
+      document.getElementById(p[0]).querySelectorAll(".chip").forEach(function (c) {
+        c.setAttribute("aria-pressed", String(c.dataset.value === state[p[1]]));
+      });
+    });
+    document.getElementById("reset").hidden = isDefault();
+  }
+
+  function chips() {
+    var live = data.exhibitions.filter(function (e) { return status(e); });
+    function count(fn) { return function (v) { return live.filter(function (e) { return fn(e, v); }).length; }; }
+    chipRow("regions", "region", REGIONS, count(function (e, v) { return (galleries[e.gallery] || {}).region === v; }));
+    chipRow("periods", "period", PERIODS, count(function (e, v) { return (e.period || []).indexOf(v) !== -1; }));
+    chipRow("mediums", "medium", MEDIUMS, count(function (e, v) { return (e.medium || []).indexOf(v) !== -1; }));
+    document.getElementById("reset").addEventListener("click", function () {
+      state.region = state.period = state.medium = "All";
+      state.travel = 999;
+      state.q = "";
+      document.getElementById("travel").value = "999";
+      document.getElementById("q").value = "";
+      syncChips();
+      render();
     });
   }
 
@@ -148,11 +193,11 @@
     var d = new Date(data.generated_at);
     document.getElementById("updated").textContent = "Last updated " + d.getDate() + " " + MONTHS_LONG[d.getMonth()] + " " + d.getFullYear() + ".";
     chips();
-    document.getElementById("travel").addEventListener("change", function (ev) { state.travel = +ev.target.value; render(); });
+    document.getElementById("travel").addEventListener("change", function (ev) { state.travel = +ev.target.value; syncChips(); render(); });
     var t;
     document.getElementById("q").addEventListener("input", function (ev) {
       clearTimeout(t);
-      t = setTimeout(function () { state.q = ev.target.value.trim().toLowerCase(); render(); }, 120);
+      t = setTimeout(function () { state.q = ev.target.value.trim().toLowerCase(); syncChips(); render(); }, 120);
     });
     render();
   }

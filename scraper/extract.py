@@ -59,10 +59,12 @@ def _performer(ev):
     for key in ("performer", "workFeatured", "creator", "contributor"):
         for p in _as_list(ev.get(key)):
             if isinstance(p, dict):
+                if str(p.get("@type", "")).lower() in ("organization", "place", "localbusiness", "museum"):
+                    continue
                 n = p.get("name")
                 if isinstance(n, str):
                     names.append(n)
-            elif isinstance(p, str):
+            elif isinstance(p, str) and p.lower() not in ("organization", "person", "performer"):
                 names.append(p)
         if names:
             break
@@ -257,3 +259,27 @@ def is_probably_exhibition(ex: dict) -> bool:
         except ValueError:
             pass
     return True
+
+
+# Free fallback for categories when the AI step isn't available: keyword matches only.
+MEDIUM_WORDS = [
+    ("Photography", r"photograph|photo|camera|lens"),
+    ("Sculpture", r"sculpt|bronze|carving|carved"),
+    ("Drawing & print", r"drawing|drawn|print|etching|woodcut|engraving|illustrat|works on paper|watercolou?r"),
+    ("Craft & design", r"design|ceramic|pottery|textile|tapestr|fashion|wallpaper|furniture|glass|craft|architect|enamel|jewel"),
+    ("Film & installation", r"\bfilm|video|installation|moving image|sound|immersive|digital"),
+    ("Painting", r"paint"),
+    ("History & antiquities", r"ancient|antiquit|archaeolog|empire|roman|egypt|medieval|museum's story"),
+]
+
+
+def guess_categories(ex: dict) -> dict:
+    text = " ".join(filter(None, [ex.get("title"), ex.get("_desc")])).lower()
+    medium = [m for m, rx in MEDIUM_WORDS if re.search(rx, text)][:2]
+    period = []
+    for y in re.findall(r"\b(1[0-9]{3}|20[0-9]{2})s?\b", text):
+        y = int(y)
+        p = "21st century" if y >= 2000 else "20th century" if y >= 1900 else "Before 1900"
+        if p not in period:
+            period.append(p)
+    return {"period": period[:2], "medium": medium}
