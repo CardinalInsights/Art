@@ -1,0 +1,91 @@
+name: Weekly exhibition scan
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"        # Mondays 05:17 UTC
+  workflow_dispatch:             # "Run workflow" button on the Actions tab
+    inputs:
+      only:
+        description: "Only scan these gallery ids (space-separated, blank = all)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths: ["galleries.yaml", "overrides.yaml", "docs/**", "scraper/**"]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+
+      - run: pip install -r scraper/requirements.txt
+
+      - name: Scan galleries
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          ONLY: ${{ github.event.inputs.only }}
+        run: |
+          if [ -n "$ONLY" ]; then
+            python scraper/run.py --only $ONLY
+          else
+            python scraper/run.py
+          fi
+
+      # Committing every run (the timestamp always changes) also stops GitHub
+      # switching the schedule off after 60 days without repository activity.
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data data
+          git commit -m "Exhibition scan $(date -u +%F)" || echo "Nothing to commit"
+          git pull --rebase --autostash
+          git push
+
+      - name: Raise an issue for galleries that keep failing
+        if: hashFiles('data/alerts.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create scraper-alert --color B60205 --description "Gallery scan problems" --force
+          num=$(gh issue list --label scraper-alert --state open --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file data/alerts.md
+          else
+            gh issue create --title "Gallery scan: sites needing attention" --label scraper-alert --body-file data/alerts.md
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: scan
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
