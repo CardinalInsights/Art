@@ -1,97 +1,221 @@
 {
  "first_seen": {
+  "004ff9fe9f6f": "2026-12-14",
+  "01b6d3c7722b": "2026-12-14",
   "023ca4115327": "2026-12-14",
+  "027afdb80f07": "2026-12-14",
   "0a420e514954": "2026-12-14",
   "0bc232e43135": "2026-12-14",
   "0bde9d6d65ec": "2026-12-14",
+  "0cdf7b8e50b1": "2026-12-14",
   "0d7c780ef6ea": "2026-12-14",
+  "11277c85531b": "2026-12-14",
+  "12916a0bd423": "2026-12-14",
+  "13c57af485fd": "2026-12-14",
+  "16349bd1cabc": "2026-12-14",
+  "17a85fac9efa": "2026-12-14",
+  "1c1e9bb8e8a5": "2026-12-14",
   "1d990f17315d": "2026-12-14",
+  "1dea4af1be8c": "2026-12-14",
+  "1e5c19542502": "2026-12-14",
+  "1edc55043219": "2026-12-14",
+  "228a6788f815": "2026-12-14",
+  "22e1ce0158d5": "2026-12-14",
+  "27562cbe71cb": "2026-12-14",
+  "2855ca862237": "2026-12-14",
   "29dcc8bde6b8": "2026-12-14",
+  "2ee7949bdee0": "2026-12-14",
+  "2ef8cb324372": "2026-12-14",
+  "30df48dc362b": "2026-12-14",
+  "31b7733a7191": "2026-12-14",
+  "32bf47226744": "2026-12-14",
+  "3333fa822211": "2026-12-14",
+  "34a07d2dad8b": "2026-12-14",
+  "374b31976e38": "2026-12-14",
+  "37cd45ef7697": "2026-12-14",
+  "3cd6877bbd7a": "2026-12-14",
+  "3e89cf3ffd8c": "2026-12-14",
+  "3f9b31797ee3": "2026-12-14",
+  "42060f7c5840": "2026-12-14",
+  "42b28d4b168b": "2026-12-14",
+  "43d4ee5a6c59": "2026-12-14",
+  "440de82af57d": "2026-12-14",
+  "4538b2291f28": "2026-12-14",
+  "45ce103198c2": "2026-12-14",
+  "472f02be7ce9": "2026-12-14",
+  "480819655e8c": "2026-12-14",
   "49d81561f890": "2026-12-14",
+  "4ebe42161d62": "2026-12-14",
+  "52231e1e699a": "2026-12-14",
+  "54e8a71151bd": "2026-12-14",
+  "572943214dcf": "2026-12-14",
+  "576e86329b99": "2026-12-14",
   "593f0b467632": "2026-12-14",
+  "59a9487e551e": "2026-12-14",
+  "5a60c91c5977": "2026-12-14",
+  "5cd3fe01974b": "2026-12-14",
+  "5fc3dd37427f": "2026-12-14",
+  "61ea0070696a": "2026-12-14",
   "627923707572": "2026-12-14",
+  "6598dfa74a38": "2026-12-14",
   "67854827ef23": "2026-12-14",
+  "69d58b32bbca": "2026-12-14",
+  "6a32a964c33b": "2026-12-14",
+  "6bce8528ed3a": "2026-12-14",
+  "6ce998dd5501": "2026-12-14",
+  "6d7d7da5bcb9": "2026-12-14",
   "6e42ac9567bc": "2026-12-14",
   "700ab459d92e": "2026-12-14",
+  "70e831c15496": "2026-12-14",
+  "711b8c05f49a": "2026-12-14",
+  "71a142d45617": "2026-12-14",
+  "72833aa20387": "2026-12-14",
+  "78f4218e45f0": "2026-12-14",
+  "79dd441a82d2": "2026-12-14",
+  "7f3965455f25": "2026-12-14",
+  "81977a347c14": "2026-12-14",
   "81f80c1f6c90": "2026-12-14",
+  "835cc788b642": "2026-12-14",
+  "840c665ac915": "2026-12-14",
   "85a57cfbdae1": "2026-12-14",
+  "870801373297": "2026-12-14",
+  "874675a2ff89": "2026-12-14",
+  "89e25f01a986": "2026-12-14",
+  "8b5d10677fa8": "2026-12-14",
+  "8bdad59a4619": "2026-12-14",
+  "8d2713707ab9": "2026-12-14",
+  "8db99d936c8b": "2026-12-14",
+  "8eaebec2219c": "2026-12-14",
+  "8f7ddd1b0246": "2026-12-14",
+  "91a7ae347c9f": "2026-12-14",
+  "945e2ddec600": "2026-12-14",
+  "9c961d1baea3": "2026-12-14",
+  "9fcdeac4e554": "2026-12-14",
+  "a203dd7dd8be": "2026-12-14",
+  "a46a29057dc7": "2026-12-14",
+  "a73a34687c65": "2026-12-14",
   "ac5542741391": "2026-12-14",
   "ad9a73b3ae47": "2026-12-14",
+  "adf3edb39298": "2026-12-14",
+  "af81910f6621": "2026-12-14",
   "b0078ab4d65f": "2026-12-14",
+  "b35bb727bbda": "2026-12-14",
+  "b4336b311226": "2026-12-14",
+  "b56754cc6511": "2026-12-14",
+  "b77c9682d604": "2026-12-14",
   "b93deb9960fd": "2026-12-14",
+  "b9bea0aa365d": "2026-12-14",
+  "ba25dce6f449": "2026-12-14",
+  "ba55e768f050": "2026-12-14",
+  "bb8dec3f3640": "2026-12-14",
+  "bb9c5dc3be22": "2026-12-14",
+  "bc25ccb625b9": "2026-12-14",
   "c915347c7fbc": "2026-12-14",
+  "c93d173fad6e": "2026-12-14",
+  "c9819e31cf02": "2026-12-14",
   "caf8f21d8908": "2026-12-14",
+  "ce545e83d939": "2026-12-14",
   "d3be85ecdf8b": "2026-12-14",
+  "d49041cc0dad": "2026-12-14",
   "d57e0f4ca173": "2026-12-14",
+  "d6524a116b02": "2026-12-14",
+  "d66274f76714": "2026-12-14",
   "d6b6868fd145": "2026-12-14",
+  "d7f8ff4ecca6": "2026-12-14",
+  "d875331002bd": "2026-12-14",
+  "d8f460915076": "2026-12-14",
   "d8f7cc08ef06": "2026-12-14",
+  "d99144d05fa4": "2026-12-14",
+  "dc17b96f5743": "2026-12-14",
+  "dd4d00865ee9": "2026-12-14",
+  "deacbaca6d69": "2026-12-14",
+  "e181edb0c2a4": "2026-12-14",
+  "e3b1584262f8": "2026-12-14",
   "e7c91e8cc15a": "2026-12-14",
+  "e922c0ff9a94": "2026-12-14",
+  "e986a7722e7f": "2026-12-14",
+  "ec4dc209bdd5": "2026-12-14",
+  "ed5c3b9111a3": "2026-12-14",
   "ee2c9825eb2a": "2026-12-14",
   "ee4ef4d486cc": "2026-12-14",
+  "eeca2ab64b5a": "2026-12-14",
+  "f25d8573d554": "2026-12-14",
+  "f297485dcad7": "2026-12-14",
+  "f33fc2961fc9": "2026-12-14",
+  "f45f3ed68cfa": "2026-12-14",
+  "f4c5c0886db0": "2026-12-14",
   "f71cdc6eda02": "2026-12-14",
+  "fcaca40ea548": "2026-12-14",
   "fd2942408097": "2026-12-14"
  },
  "health": {
   "arnolfini": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (23 items before date filter, method=links)",
-   "method": "links"
-  },
-  "ashmolean": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "listings page: 404 Client Error: Not Found for url: https://www.ashmolean.org/whats-on",
-   "method": "auto"
-  },
-  "barber": {
    "consecutive_failures": 0,
-   "last_count": 18,
+   "last_count": 5,
    "last_error": null,
    "last_ok": "2026-12-14",
-   "method": "jsonld"
+   "method": "ai"
   },
-  "barbican": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (11 items before date filter, method=links)",
-   "method": "links"
+  "ashmolean": {
+   "consecutive_failures": 0,
+   "last_count": 3,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
-  "british-museum": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "listings page: 403 Client Error: Forbidden for url: https://www.britishmuseum.org/exhibitions",
-   "method": "auto"
-  },
-  "camden-art-centre": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (3 items before date filter, method=links)",
-   "method": "links"
-  },
-  "charleston": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (9 items before date filter, method=links)",
-   "method": "links"
-  },
-  "compton-verney": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (13 items before date filter, method=links)",
-   "method": "links"
-  },
-  "courtauld": {
+  "barber": {
    "consecutive_failures": 1,
    "last_count": 0,
    "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links)",
+   "last_ok": "2026-12-14",
    "method": "links"
   },
-  "de-la-warr": {
-   "consecutive_failures": 1,
+  "barbican": {
+   "consecutive_failures": 0,
+   "last_count": 5,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
+  },
+  "british-museum": {
+   "consecutive_failures": 2,
    "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
-   "method": "links"
+   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "method": "-"
+  },
+  "camden-art-centre": {
+   "consecutive_failures": 0,
+   "last_count": 1,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
+  },
+  "charleston": {
+   "consecutive_failures": 2,
+   "last_count": 0,
+   "last_error": "no current/upcoming exhibitions found (9 items before date filter, method=ai)",
+   "method": "ai"
+  },
+  "compton-verney": {
+   "consecutive_failures": 0,
+   "last_count": 8,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
+  },
+  "courtauld": {
+   "consecutive_failures": 0,
+   "last_count": 1,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
+  },
+  "de-la-warr": {
+   "consecutive_failures": 0,
+   "last_count": 4,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "ditchling": {
    "consecutive_failures": 1,
@@ -100,225 +224,1944 @@
    "method": "auto"
   },
   "dulwich": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_count": 0,
-   "last_error": "listings page: 403 Client Error: Forbidden for url: https://www.dulwichpicturegallery.org.uk/whats-on/exhibitions/",
-   "method": "auto"
+   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "method": "-"
   },
   "estorick": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 2,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "firstsite": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (1 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 4,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "fitzwilliam": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "listings page: 404 Client Error: Not Found for url: https://fitzmuseum.cam.ac.uk/whats-on",
-   "method": "auto"
+   "consecutive_failures": 0,
+   "last_count": 6,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "gainsboroughs-house": {
    "consecutive_failures": 0,
-   "last_count": 12,
+   "last_count": 4,
    "last_error": null,
    "last_ok": "2026-12-14",
    "method": "jsonld"
   },
   "hastings-contemporary": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "listings page: 404 Client Error: Not Found for url: https://www.hastingscontemporary.org/exhibitions/event-category/exhibitions/",
-   "method": "auto"
+   "consecutive_failures": 0,
+   "last_count": 2,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "hayward": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_count": 0,
-   "last_error": "listings page: 403 Client Error: Forbidden for url: https://www.southbankcentre.co.uk/whats-on/art-exhibitions",
-   "method": "auto"
+   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "method": "-"
   },
   "henry-moore": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "listings page: 404 Client Error: Not Found for url: https://henry-moore.org/whats-on/",
-   "method": "auto"
+   "consecutive_failures": 0,
+   "last_count": 1,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "links"
   },
   "holburne": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (9 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 5,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "ikon": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (10 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 6,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "kettles-yard": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_count": 0,
-   "last_error": "listings page: HTTPSConnectionPool(host='www.kettlesyard.co.uk', port=443): Max retries exceeded with url: /whats-on/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.kettlesyard.co.uk'. (_ssl.c:1011)\")))",
-   "method": "auto"
+   "last_error": "listings page: certificate problem; browser retry failed: browser not available (Error)",
+   "method": "-"
   },
   "lightbox": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (18 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 4,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "mk-gallery": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 1,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "modern-art-oxford": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (7 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 2,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "national-gallery": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (9 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 8,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "newlands-house": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links)",
-   "method": "links"
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=ai)",
+   "method": "ai"
   },
   "npg": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_count": 0,
-   "last_error": "listings page: 403 Client Error: Forbidden for url: https://www.npg.org.uk/whatson/exhibitions",
-   "method": "auto"
+   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "method": "-"
   },
   "pallant-house": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_count": 0,
-   "last_error": "listings page: 403 Client Error: Forbidden for url: https://pallant.org.uk/whats-on/",
-   "method": "auto"
+   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "method": "-"
   },
   "photographers-gallery": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (7 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 5,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "royal-academy": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (9 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 5,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "saatchi": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "listings page: 404 Client Error: Not Found for url: https://www.saatchigallery.com/exhibitions",
-   "method": "auto"
+   "consecutive_failures": 0,
+   "last_count": 1,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "sainsbury-centre": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_count": 0,
-   "last_error": "listings page: 405 Client Error: Not Allowed for url: https://www.sainsburycentre.ac.uk/whats-on/",
-   "method": "auto"
+   "last_error": "listings page: HTTP 405; browser retry failed: browser not available (Error)",
+   "method": "-"
   },
   "serpentine": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (16 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 7,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "south-london-gallery": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (3 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 1,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "southampton-city-art-gallery": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (12 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 4,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "spike-island": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (13 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 5,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "tate-britain": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (3 items before date filter, method=links)",
+   "consecutive_failures": 0,
+   "last_count": 3,
+   "last_error": null,
+   "last_ok": "2026-12-14",
    "method": "links"
   },
   "tate-modern": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
+   "consecutive_failures": 0,
+   "last_count": 2,
+   "last_error": null,
+   "last_ok": "2026-12-14",
    "method": "links"
   },
   "towner": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (14 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 3,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "turner-contemporary": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (17 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 4,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "two-temple-place": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 1,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "va": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
-   "method": "links"
+   "consecutive_failures": 0,
+   "last_count": 2,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "victoria-art-gallery": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_count": 0,
-   "last_error": "listings page: 403 Client Error: Forbidden for url: https://www.victoriagal.org.uk/whats-on",
-   "method": "auto"
+   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "method": "-"
   },
   "wallace": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (2 items before date filter, method=links)",
-   "method": "links"
-  },
-  "watts-gallery": {
-   "consecutive_failures": 1,
-   "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (4 items before date filter, method=links)",
-   "method": "links"
-  },
-  "whitechapel": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_count": 0,
    "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links)",
    "method": "links"
+  },
+  "watts-gallery": {
+   "consecutive_failures": 0,
+   "last_count": 2,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
+  },
+  "whitechapel": {
+   "consecutive_failures": 0,
+   "last_count": 4,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   }
  },
- "listing_cache": {},
+ "listing_cache": {
+  "arnolfini": {
+   "hash": "025c9fdbf7262c9736b8692a1711e8b356617245",
+   "items": [
+    {
+     "artist": "Joy Gregory",
+     "date_text": "17 October 2026 – 07 February 2027",
+     "end": "2027-02-07",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-17",
+     "title": "Joy Gregory: Catching Flies with Honey",
+     "url": "https://arnolfini.org.uk/whatson/joygregory/"
+    },
+    {
+     "artist": null,
+     "date_text": "31 October 2026 – 31 January 2027",
+     "end": "2027-01-31",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-31",
+     "title": "Prison Mobile Library Project",
+     "url": "https://arnolfini.org.uk/whatson/prison-mobile-library-project/"
+    },
+    {
+     "artist": "Michaela Yearwood-Dan",
+     "date_text": "27 February – 23 May 2027",
+     "end": "2027-05-23",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-02-27",
+     "title": "Michaela Yearwood-Dan: The Practice of Liberation",
+     "url": "https://arnolfini.org.uk/whatson/michaela-yearwood-dan-the-practice-of-liberation/"
+    },
+    {
+     "artist": null,
+     "date_text": "19 June – 19 September 2027",
+     "end": "2027-09-19",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-06-19",
+     "title": "British Art Show 10: A Chorus of Strangers",
+     "url": "https://arnolfini.org.uk/whatson/british-art-show-10-a-chorus-of-strangers-exhibition/"
+    },
+    {
+     "artist": null,
+     "date_text": "19 June – 19 September 2027",
+     "end": "2027-09-19",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-06-19",
+     "title": "Bristol Fringe 2027",
+     "url": "https://arnolfini.org.uk/whatson/bristol-fringe-2027/"
+    }
+   ]
+  },
+  "ashmolean": {
+   "hash": "f9bbc6af7d5bc57a617d9c1f3edea12f0dc6fb6a",
+   "items": [
+    {
+     "artist": null,
+     "date_text": "Exhibition open 8 Oct 2026 – 11 Apr 2027",
+     "end": "2027-04-11",
+     "image": "https://www.ashmolean.org/sites/default/files/styles/listing_landscape_image/public/ashmolean/images/media/aphrodite-headers-lelyvenus.jpg?itok=1M1ab-LF",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-08",
+     "title": "APHRODITE: THE MAKING OF A GODDESS",
+     "url": "https://www.ashmolean.org/exhibition/aphrodite-the-making-of-a-goddess"
+    },
+    {
+     "artist": "Garry Fabian Miller",
+     "date_text": "Open until 13 Jun 2027",
+     "end": "2027-06-13",
+     "image": "https://www.ashmolean.org/sites/default/files/styles/listing_landscape_image/public/ashmolean/images/media/garry-fabian-miller-moon-1728px.jpg?itok=iIrrPhNl",
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "ASHMOLEAN NOW: GARRY FABIAN MILLER – Between the Moon and the Hawthorn",
+     "url": "https://www.ashmolean.org/exhibition/ashmolean-now-garry-fabian-miller"
+    },
+    {
+     "artist": null,
+     "date_text": "Open until 7 Mar 2027. Chinese Paintings Gallery 11, ground floor.",
+     "end": "2027-03-07",
+     "image": "https://www.ashmolean.org/sites/default/files/styles/listing_tile_text_displayed_image/public/ashmolean/images/event/brother_sister_other_1284px.jpg?itok=CPOMcmv6",
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "SISTERS, BROTHERS, OTHERS",
+     "url": "https://www.ashmolean.org/exhibition/sisters-brothers-others-nationality-and-20th-century-chinese-art"
+    },
+    {
+     "artist": null,
+     "date_text": "Free exhibition; dates not stated in listing",
+     "end": null,
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Jain Art in India",
+     "url": null
+    }
+   ]
+  },
+  "barber": {
+   "hash": "aa0283f5606afdb2b68fa3c87d7fbab88b05ccff",
+   "items": []
+  },
+  "barbican": {
+   "hash": "9c54395ba97eb7b38ff89a51e8824c7cba1bb0c8",
+   "items": [
+    {
+     "artist": null,
+     "date_text": "Mon 10 Feb 2025 – Fri 1 Jan 2027",
+     "end": "2027-01-01",
+     "image": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2023-04/DSC_2433%20%281%29.jpg?itok=Kvpxbujv",
+     "precision": "day",
+     "source": "ai",
+     "start": "2025-02-10",
+     "title": "Concrete and Clay: Archiving the Barbican",
+     "url": "https://www.barbican.org.uk/whats-on/2025/event/concrete-and-clay-archiving-the-barbican"
+    },
+    {
+     "artist": "Yuko Mohri",
+     "date_text": "Thu 1 Oct 2026 – Sun 24 Jan 2027",
+     "end": "2027-01-24",
+     "image": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-11/14..jpg?h=19b9624e&itok=A2eQ48WU",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-01",
+     "title": "Yuko Mohri: In Concert",
+     "url": "https://www.barbican.org.uk/whats-on/2026/event/yuko-mohri-in-concert"
+    },
+    {
+     "artist": "Robert Ryman",
+     "date_text": "Fri 9 Oct 2026 – Sun 28 Feb 2027",
+     "end": "2027-02-28",
+     "image": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-11/12.%20Robert%20Ryman%20The%20Real%20Thing%2C%20Installation%20view%2C%20Barbican%20Art%20Gallery.%20%28c%29%20Thomas%20Adank%20and%20Barbican%20Centre.jpg?h=9d2fd4d9&itok=ZBpxfjU_",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-09",
+     "title": "Robert Ryman: The Real Thing",
+     "url": "https://www.barbican.org.uk/whats-on/2026/event/robert-ryman-the-real-thing"
+    },
+    {
+     "artist": null,
+     "date_text": "Mon 25 Jan – Mon 3 May 2027",
+     "end": "2027-05-03",
+     "image": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-10/Copy%20of%20BLM4.jpg?itok=l4hGISwt",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-01-25",
+     "title": "Uprising in the Wake",
+     "url": "https://www.barbican.org.uk/whats-on/2027/event/uprising-in-the-wake"
+    },
+    {
+     "artist": "Dayanita Singh",
+     "date_text": "Wed 10 Mar – Sun 23 May 2027",
+     "end": "2027-05-23",
+     "image": "https://www.barbican.org.uk/sites/default/files/styles/event_listing_small_jpg/public/images/2026-09/Ustad%20Museum.jpg?h=fa336cb8&itok=13K5yhci",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-03-10",
+     "title": "Dayanita Singh",
+     "url": "https://www.barbican.org.uk/whats-on/2027/event/dayanita-singh"
+    },
+    {
+     "artist": null,
+     "date_text": "Thu 15 Apr — Sun 29 Aug 2027",
+     "end": "2027-08-29",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-04-15",
+     "title": "Characters of Fashion",
+     "url": "https://www.barbican.org.uk/whats-on/2027/event/characters-of-fashion"
+    }
+   ]
+  },
+  "camden-art-centre": {
+   "hash": "aafd5c92e32d89754ea5134207179f0d8fc0b1b7",
+   "items": [
+    {
+     "artist": null,
+     "date_text": "11 Sep 2026–17 Jan 2027",
+     "end": "2027-01-17",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-09-11",
+     "title": "A hard line to bend",
+     "url": "https://camdenartcentre.org/whats-on/a-hard-line-to-bend?elevation=Headline"
+    }
+   ]
+  },
+  "charleston": {
+   "hash": "0a477b6e7526f21a5aa3abd67c5ff2e48c934f82",
+   "items": [
+    {
+     "artist": null,
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": null,
+     "source": "ai",
+     "start": null,
+     "title": "Bloomsbury and the Stage",
+     "url": "https://www.charleston.org.uk/exhibition/bloomsbury__the_stage/"
+    },
+    {
+     "artist": null,
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": null,
+     "source": "ai",
+     "start": null,
+     "title": "Act II",
+     "url": "https://www.charleston.org.uk/exhibition/act-ii/"
+    },
+    {
+     "artist": "Hayley Barker",
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": null,
+     "source": "ai",
+     "start": null,
+     "title": "Hayley Barker",
+     "url": "https://www.charleston.org.uk/exhibition/hayley-barker/"
+    },
+    {
+     "artist": "Ethel Sands",
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": null,
+     "source": "ai",
+     "start": null,
+     "title": "Ethel Sands",
+     "url": "https://www.charleston.org.uk/exhibition/ethel-sands/"
+    },
+    {
+     "artist": null,
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": null,
+     "source": "ai",
+     "start": null,
+     "title": "Reimagined Paths",
+     "url": "https://www.charleston.org.uk/exhibition/reimagined-paths/"
+    },
+    {
+     "artist": null,
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": null,
+     "source": "ai",
+     "start": null,
+     "title": "On Being Ill",
+     "url": "https://www.charleston.org.uk/exhibition/on-being-ill-3/"
+    },
+    {
+     "artist": null,
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": null,
+     "source": "ai",
+     "start": null,
+     "title": "Mad Bloomsbury",
+     "url": "https://www.charleston.org.uk/exhibition/mad-bloomsbury/"
+    },
+    {
+     "artist": "Quentin Bell",
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": null,
+     "source": "ai",
+     "start": null,
+     "title": "Quentin Bell",
+     "url": "https://www.charleston.org.uk/exhibition/quentin-bell/"
+    },
+    {
+     "artist": "Olivia Sterling",
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": null,
+     "source": "ai",
+     "start": null,
+     "title": "Olivia Sterling",
+     "url": "https://www.charleston.org.uk/exhibition/olivia-sterling/"
+    }
+   ]
+  },
+  "compton-verney": {
+   "hash": "a6419e8691b72d912a8201afd4f45f7c6e201a32",
+   "items": [
+    {
+     "artist": "Raqib Shaw",
+     "date_text": "Sat 19 Sep 26 – Sun 21 Feb 27",
+     "end": "2027-02-21",
+     "image": "https://images.comptonverney.org.uk/uploads/2026/06/Raqib-Shaw-Echoes-Over-Arabia-III-2025-acrylic-liner-and-enamel-on-birch-wood.-Photo-Eva-Herzog-Courtesy-of-the-artist-and-Thaddaeus-Ropac-Gal-3-scaled-aspect-ratio-2-1.jpg?resize=16%2C10&gravity",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-09-19",
+     "title": "Raqib Shaw: night sonnets",
+     "url": "https://www.comptonverney.org.uk/whats-on/raqib-shaw/"
+    },
+    {
+     "artist": "Enid Marx",
+     "date_text": "Sat 18 Jul 26 – Sun 3 Jan 27",
+     "end": "2027-01-03",
+     "image": "https://images.comptonverney.org.uk/uploads/2026/06/Enid-Marx-Watermelon-pumpkin-and-cucumber-1950s-three-colour-linocut-on-paper-Compton-Verney-photo-by-Jamie-Woodley-scaled-aspect-ratio-2-1.jpg?resize=16%2C10&gravity",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-07-18",
+     "title": "The Pattern of Life: Enid Marx and Modern British Design",
+     "url": "https://www.comptonverney.org.uk/whats-on/enid-marx/"
+    },
+    {
+     "artist": null,
+     "date_text": "From Thu 21 Nov 2024",
+     "end": null,
+     "image": "https://images.comptonverney.org.uk/uploads/2024/11/Two-Women_after-treatment_unframed-aspect-ratio-2-1.jpg?resize=16%2C10&gravity",
+     "precision": "day",
+     "source": "ai",
+     "start": "2024-11-21",
+     "title": "Two Women Wearing Cosmetic Patches",
+     "url": "https://www.comptonverney.org.uk/whats-on/two-women-wearing-cosmetic-patches/"
+    },
+    {
+     "artist": null,
+     "date_text": "Wednesday 13 January - Sunday 28 February 2027",
+     "end": "2027-02-28",
+     "image": "https://images.comptonverney.org.uk/uploads/2026/09/4-aspect-ratio-2-1.png?resize=16%2C10&gravity",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-01-13",
+     "title": "Returning Currents: A Ritual for Many Futures",
+     "url": "https://www.comptonverney.org.uk/whats-on/returning-currents-a-ritual-for-many-futures/"
+    },
+    {
+     "artist": "Carla Accardi",
+     "date_text": "Sat 23 Jan – Sun 13 Jun 2027",
+     "end": "2027-06-13",
+     "image": "https://images.comptonverney.org.uk/uploads/2026/11/1957_Accardi-nello-studio_1957-foto-Libero-Ferretti-HR_for-web-scaled-aspect-ratio-2-1.jpg?resize=16%2C10&gravity",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-01-23",
+     "title": "Carla Accardi: Abstraction and Activism",
+     "url": "https://www.comptonverney.org.uk/whats-on/carla-accardi/"
+    },
+    {
+     "artist": "Eve Arnold",
+     "date_text": "Sat 13 Mar – Sun 5 Sep 2027",
+     "end": "2027-09-05",
+     "image": "https://images.comptonverney.org.uk/uploads/2026/10/LON44095-scaled-aspect-ratio-2-1.jpg?resize=16%2C10&gravity",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-03-13",
+     "title": "Eve Arnold: The World Through Her Lens",
+     "url": "https://www.comptonverney.org.uk/whats-on/eve-arnold-the-world-through-her-lens/"
+    },
+    {
+     "artist": "Joan Miró",
+     "date_text": "Sat 3 Jul 2027 – Sun 9 Jan 2028",
+     "end": "2028-01-09",
+     "image": "https://images.comptonverney.org.uk/uploads/2026/10/J-MIRO-Querelle-damoureux3-aspect-ratio-2-1-1.jpg?resize=16%2C10&gravity",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-07-03",
+     "title": "The Mystical World of Joan Miró",
+     "url": "https://www.comptonverney.org.uk/whats-on/the-mystical-world-of-joan-miro/"
+    },
+    {
+     "artist": "Canaletto",
+     "date_text": "Sat 25 Sep 2027 – Sun 20 Feb 2028",
+     "end": "2028-02-20",
+     "image": "https://images.comptonverney.org.uk/uploads/2026/10/CVCSC-0355.S-Canaletto-The-Grand-Walk-Vauxhall-Gardens-Compton-Verney-aspect-ratio-2-1.jpg?resize=16%2C10&gravity",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-09-25",
+     "title": "Canaletto's Pleasure Gardens: Polite Society, Hidden Scandal",
+     "url": "https://www.comptonverney.org.uk/whats-on/canalettos-pleasure-gardens-polite-society-hidden-scandal/"
+    }
+   ]
+  },
+  "courtauld": {
+   "hash": "8924266fc89d6335e69535c318249e1eed1943fa",
+   "items": [
+    {
+     "artist": "Salman Toor",
+     "date_text": "2 October 2026 – 10 January 2027",
+     "end": "2027-01-10",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-02",
+     "title": "Salman Toor: Someone Like You",
+     "url": "https://courtauld.ac.uk/whats-on/exh-salman-toor-someone-like-you/"
+    }
+   ]
+  },
+  "de-la-warr": {
+   "hash": "02aa975e2a7ab815feaba086b2ad11c7d5e1c1a2",
+   "items": [
+    {
+     "artist": "Tschabalala Self",
+     "date_text": "Wednesday 19 April 2023 – Wednesday 31 March 2027",
+     "end": "2027-03-31",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2023-04-19",
+     "title": "Tschabalala Self: Seated",
+     "url": "https://www.dlwp.com/exhibition/tschabalala-self-seated/"
+    },
+    {
+     "artist": "Gordon Matta-Clark",
+     "date_text": "Saturday 10 October 2026 – Sunday 21 February 2027",
+     "end": "2027-02-21",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-10",
+     "title": "Gordon Matta-Clark: Discrete Violations",
+     "url": "https://www.dlwp.com/exhibition/gordon-matta-clark-discrete-violations/"
+    },
+    {
+     "artist": "Prem Sahib",
+     "date_text": "Saturday 10 October 2026 – Sunday 21 February 2027",
+     "end": "2027-02-21",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-10",
+     "title": "Prem Sahib: Chamber",
+     "url": "https://www.dlwp.com/exhibition/prem-sahib/"
+    },
+    {
+     "artist": null,
+     "date_text": "Wednesday 2 December – Thursday 24 December",
+     "end": "2026-12-24",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-12-02",
+     "title": "Light Play",
+     "url": "https://www.dlwp.com/event/light-play/"
+    }
+   ]
+  },
+  "estorick": {
+   "hash": "23eb39513eea1a21fbce4575fb5d87947fdbfbcc",
+   "items": [
+    {
+     "artist": "Wanda Wulz and Marion Wulz",
+     "date_text": "16 September 2026 - 20 December 2026",
+     "end": "2026-12-20",
+     "image": "https://www.estorickcollection.com/img/asset/bWFpbi9pbWcvRXhoaWJpdGlvbnMvV3Vsei8xLmpwZw==?w=600&fit=crop&s=9356228a0eef4b915801c519e3b9026d",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-09-16",
+     "title": "Wanda and Marion Wulz: Avant-garde Photography in 20th-Century Italy",
+     "url": "https://www.estorickcollection.com/exhibitions/wanda-and-marion-wulz-avant-garde-photography-in-20th-century-italy"
+    },
+    {
+     "artist": "Tino Stefanoni",
+     "date_text": "28 October 2026 - 20 December 2026",
+     "end": "2026-12-20",
+     "image": "https://www.estorickcollection.com/img/asset/bWFpbi9pbWcvRXhoaWJpdGlvbnMvMjgtc2VuemEtdGl0b2xvLTI4LS0tMjV4MzUtLS0xOTg0LS0tYWNyaWxpY2ktc3UtdGVsYS5qcGc=?w=600&fit=crop&s=37cab53ba473e8f57bea0e5572567f43",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-28",
+     "title": "Tino Stefanoni: Between Vision and Memory",
+     "url": "https://www.estorickcollection.com/exhibitions/tino-stefanoni-between-vision-and-memory"
+    }
+   ]
+  },
+  "firstsite": {
+   "hash": "62ab5e32d4117e9a90d79fbc8c01d8e625595a1b",
+   "items": [
+    {
+     "artist": "Tim Noble & Sue Webster",
+     "date_text": "Thursday 09 November 2023 - Sunday 26 September 2027",
+     "end": "2027-09-26",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2023-11-09",
+     "title": "Tim Noble & Sue Webster: Love and Hate at Firstsite",
+     "url": "https://firstsite.uk/event/tim-noble-sue-webster-love-and-hate-at-firstsite/"
+    },
+    {
+     "artist": "Simon Carter",
+     "date_text": "Saturday 19 September 2026 - Sunday 17 January 2027",
+     "end": "2027-01-17",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-09-19",
+     "title": "Simon Carter: From the Landscape",
+     "url": "https://firstsite.uk/event/exhibition-simon-carter-from-the-landscape/"
+    },
+    {
+     "artist": "Polly Braden",
+     "date_text": "Saturday 10 October 2026 - Sunday 28 February 2027",
+     "end": "2027-02-28",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-10",
+     "title": "Polly Braden: Against the Tide",
+     "url": "https://firstsite.uk/event/exhibition-against-the-tide/"
+    },
+    {
+     "artist": "Jo Chapman and Molly Thomson",
+     "date_text": "Saturday 14 November 2026 - Sunday 31 January 2027",
+     "end": "2027-01-31",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-11-14",
+     "title": "Jo Chapman and Molly Thomson: Chance Encounters",
+     "url": "https://firstsite.uk/event/exhibition-jo-chapman-and-molly-thomson-chance-encounters/"
+    }
+   ]
+  },
+  "fitzwilliam": {
+   "hash": "6c900bdf47a2c5c395c55e5f6e514ae37867ff7b",
+   "items": [
+    {
+     "artist": "William Morris; Pre-Raphaelite artists",
+     "date_text": "23 October 2026",
+     "end": null,
+     "image": "https://content.fitz.ms/fitz-website/assets/1920-WEBHEADER-HR_Tate_N04999.jpg?key=exhibition",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-23",
+     "title": "A Call to Art: William Morris and the Pre-Raphaelites",
+     "url": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/a-call-to-art-william-morris-and-the-pre-raphaelites"
+    },
+    {
+     "artist": null,
+     "date_text": "15 April 2025",
+     "end": null,
+     "image": "https://content.fitz.ms/fitz-website/assets/FITZ - GALLERY 6 REHANG - PROCESSED VIDEO STILLS - 1.jpg?key=exhibition",
+     "precision": "day",
+     "source": "ai",
+     "start": "2025-04-15",
+     "title": "Essence and Presence",
+     "url": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/essence-and-presence"
+    },
+    {
+     "artist": null,
+     "date_text": "20 October 2026",
+     "end": null,
+     "image": "https://content.fitz.ms/fitz-website/assets/An-Enamel-Revolution-WEBSITE-HEADER-1920x1620.jpg?key=exhibition",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-20",
+     "title": "An Enamel Revolution: China and the World",
+     "url": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/an-enamel-revolution-china-and-the-world"
+    },
+    {
+     "artist": null,
+     "date_text": "8 September 2026",
+     "end": null,
+     "image": "https://content.fitz.ms/fitz-website/assets/MS-380_24_201611_amt49_mas-WEBSITE-HEADER-1560x1320.jpg?key=exhibition",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-09-08",
+     "title": "A Mughal Songbook: Art, Music and Empire",
+     "url": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/a-mughal-songbook-art-music-and-empire"
+    },
+    {
+     "artist": "Frank Bowling",
+     "date_text": "27 March 2026",
+     "end": null,
+     "image": "https://content.fitz.ms/fitz-website/assets/260127-KW-TFM-Frank-Bowling_web-image-crop_REV02_72dpi-version-two.jpg?key=exhibition",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-03-27",
+     "title": "Frank Bowling: Seeking the Sublime",
+     "url": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/frank-bowling-seeking-the-sublime"
+    },
+    {
+     "artist": "John Constable",
+     "date_text": "22 October 2027",
+     "end": null,
+     "image": "https://content.fitz.ms/fitz-website/assets/WEB-HEADER-CONSTABLE-1920x1620.jpg?key=exhibition",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-10-22",
+     "title": "Constable: Mindscapes",
+     "url": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/constable-mindscapes"
+    }
+   ]
+  },
+  "hastings-contemporary": {
+   "hash": "f167d9a20bfbadd7b04139550d5494f9ec670b21",
+   "items": [
+    {
+     "artist": null,
+     "date_text": "26 September 2026 – 11 April 2027",
+     "end": "2027-04-11",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-09-26",
+     "title": "EDGE: Where the Land Meets the Sea",
+     "url": "https://www.hastingscontemporary.org/events/edge/"
+    },
+    {
+     "artist": "Miroslava Večeřová",
+     "date_text": "11 November 2026 – 3 January 2027",
+     "end": "2027-01-03",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-11-11",
+     "title": "Every Second Breath",
+     "url": "https://www.hastingscontemporary.org/events/miroslava-vecerova/"
+    }
+   ]
+  },
+  "henry-moore": {
+   "hash": "891a6600b24609d8340ce1c68a36402712d1e4cd",
+   "items": []
+  },
+  "holburne": {
+   "hash": "f1e5e48058a14d9ba015392701becf19628b205e",
+   "items": [
+    {
+     "artist": "Richard Slee",
+     "date_text": "25 September 2026 – 10 January 2027",
+     "end": "2027-01-10",
+     "image": "https://holburne.org/wp-content/uploads/2026/06/Holburne_Oct26-13-1024x683.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-09-25",
+     "title": "Richard Slee: Sunlit Uplands and Withdrawing Rooms",
+     "url": "https://holburne.org/whats-on/exhibitions/richard-slee-sunlit-uplands-and-withdrawing-rooms/"
+    },
+    {
+     "artist": "Eric Ravilious",
+     "date_text": "3 October 2026 – 10 January 2027",
+     "end": "2027-01-10",
+     "image": "https://holburne.org/wp-content/uploads/2026/04/er-westbury-horse-towner.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-03",
+     "title": "Ancient Landscape, Modern Times: Eric Ravilious and the Artists of the Chalk Downs",
+     "url": "https://holburne.org/whats-on/exhibitions/ancient-landscapes-modern-times-eric-ravilious-and-the-artists-of-the-chalk-downs/"
+    },
+    {
+     "artist": "Clare Woods",
+     "date_text": "23 January 2027 – 9 May 2027",
+     "end": "2027-05-09",
+     "image": "https://holburne.org/wp-content/uploads/2026/10/The-Overlook-h-50-cm-x-70-cm-1024x728.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-01-23",
+     "title": "Clare Woods: The Unmutable",
+     "url": "https://holburne.org/whats-on/exhibitions/clare-woods-the-unmutable/"
+    },
+    {
+     "artist": "Peter Randall-Page",
+     "date_text": "28 January 2027 – 3 May 2027",
+     "end": "2027-05-03",
+     "image": "https://holburne.org/wp-content/uploads/2026/10/Playing-God.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-01-28",
+     "title": "Playing God: New Sculpture by Peter Randall-Page",
+     "url": "https://holburne.org/whats-on/exhibitions/peter-randall-page-playing-god/"
+    },
+    {
+     "artist": "William De Morgan",
+     "date_text": "30 January 2027 – 9 May 2027",
+     "end": "2027-05-09",
+     "image": "https://holburne.org/wp-content/uploads/2026/10/William-De-Morgan-Dragon-Charger-c1880-1-1024x683.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-01-30",
+     "title": "William De Morgan and his Fantastical Creatures",
+     "url": "https://holburne.org/whats-on/exhibitions/william-de-morgan-and-his-fantastical-creatures/"
+    }
+   ]
+  },
+  "ikon": {
+   "hash": "6b070a4d1585f8294c618dacd0fbf146f464fade",
+   "items": [
+    {
+     "artist": "Balraj Khanna",
+     "date_text": "30.09.2026 – 21.02.2027",
+     "end": "2027-02-21",
+     "image": "https://cms.ikon-gallery.org/wp-content/uploads/2025/11/1.Balraj-Khanna-Lines-of-Flight-installation-view-Ikon-Gallery-2026-Image-courtesy-Ikon-Photo-Ashley-Carr-3600x2400.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-09-30",
+     "title": "Lines of Flight",
+     "url": "https://www.ikon-gallery.org/exhibition/balraj-khanna"
+    },
+    {
+     "artist": null,
+     "date_text": "29.10.2026 – 28.02.2027",
+     "end": "2027-02-28",
+     "image": "https://cms.ikon-gallery.org/wp-content/uploads/2025/09/02_BAB-2026-Main-KV-Banner-1366x768-px-3600x2025.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-29",
+     "title": "Angels and Mara",
+     "url": "https://www.ikon-gallery.org/exhibition/angels-and-mara"
+    },
+    {
+     "artist": "Robert Zhao Renhui",
+     "date_text": "17.03.2027 – 31.05.2027",
+     "end": "2027-05-31",
+     "image": "https://cms.ikon-gallery.org/wp-content/uploads/2026/10/A-Gorani-from-Hydropotes-in-獐-I-2026.-Courtesy-of-the-artist-and-ShanghART-Gallery-3600x3600.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-03-17",
+     "title": "A Gorani, from Hydropotes, in 獐",
+     "url": "https://www.ikon-gallery.org/exhibition/robert-zhao-renhui-a-gorani-from-hydropotes-in-%e7%8d%90"
+    },
+    {
+     "artist": "Angelina May Davis",
+     "date_text": "17.03.2027 – 31.05.2027",
+     "end": "2027-05-31",
+     "image": "https://cms.ikon-gallery.org/wp-content/uploads/2026/10/Angelina-May-Davis.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-03-17",
+     "title": "Model England",
+     "url": "https://www.ikon-gallery.org/exhibition/angelina-may-davis-model-england"
+    },
+    {
+     "artist": null,
+     "date_text": "23.06.2027 – 05.09.2027",
+     "end": "2027-09-05",
+     "image": "https://cms.ikon-gallery.org/wp-content/uploads/2026/10/Ikon_Late-Sept-2026_Tod-Jones-3600x2644.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-06-23",
+     "title": "VG Award 2027",
+     "url": "https://www.ikon-gallery.org/exhibition/vg-award-2027"
+    },
+    {
+     "artist": "Sunil Gupta",
+     "date_text": "29.09.2027 – 16.01.2028",
+     "end": "2028-01-16",
+     "image": "https://cms.ikon-gallery.org/wp-content/uploads/2026/10/SUNILGUPTA__7505396.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-09-29",
+     "title": "Life With A Camera: 1970 - Now",
+     "url": "https://www.ikon-gallery.org/exhibition/sunil-gupta-life-with-a-camera-1970-now"
+    }
+   ]
+  },
+  "lightbox": {
+   "hash": "413e459a6b67a7fb8b97cf1f3828d34525e3ccbc",
+   "items": [
+    {
+     "artist": "Khadija Cecile Niang",
+     "date_text": "10 October - 03 January 2027",
+     "end": "2027-01-03",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-10",
+     "title": "Khadija Cecile Niang: There are people who belong to the sea",
+     "url": "https://www.thelightbox.org.uk/whats-on/ingram-prize-solo-show-2026"
+    },
+    {
+     "artist": null,
+     "date_text": "14 November - 31 January 2027",
+     "end": "2027-01-31",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-11-14",
+     "title": "People Watching",
+     "url": "https://www.thelightbox.org.uk/whats-on/ingram-collection-people-watching"
+    },
+    {
+     "artist": null,
+     "date_text": "01 December - 31 December 2026",
+     "end": "2026-12-31",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-12-01",
+     "title": "Woking's Story",
+     "url": "https://www.thelightbox.org.uk/whats-on/wokings-story"
+    },
+    {
+     "artist": "Joan Miró",
+     "date_text": "09 January - 28 March 2027",
+     "end": "2027-03-28",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-01-09",
+     "title": "Joan Miró: Painting and Poetry",
+     "url": "https://www.thelightbox.org.uk/whats-on/joan-miro-painting-and-poetry"
+    }
+   ]
+  },
+  "mk-gallery": {
+   "hash": "ed6c1a385548e039f6685402b8add3295459d04a",
+   "items": [
+    {
+     "artist": "L.S. Lowry",
+     "date_text": "24 October 2026 - 28 February 2027",
+     "end": "2027-02-28",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-24",
+     "title": "L.S. Lowry The Theatre of Life",
+     "url": "https://mkgallery.org/event/l-s-lowry-the-battle-of-life/"
+    }
+   ]
+  },
+  "modern-art-oxford": {
+   "hash": "3e853d4970152c0d0b2cfe32961c2059ae1502fa",
+   "items": [
+    {
+     "artist": "Mike Nelson",
+     "date_text": "3 October 2026 - 11 April 2027",
+     "end": "2027-04-11",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-03",
+     "title": "Mike Nelson: Double Negative (The Clown)",
+     "url": "https://www.modernartoxford.org.uk/whats-on/mike-nelson-double-negative-the-clown"
+    },
+    {
+     "artist": null,
+     "date_text": "5 December 2026 - 21 March 2027",
+     "end": "2027-03-21",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-12-05",
+     "title": "Vital Commons: Practice/s for Uncertain Times",
+     "url": "https://www.modernartoxford.org.uk/whats-on/vital-commons-practice-s-for-uncertain-times"
+    }
+   ]
+  },
+  "national-gallery": {
+   "hash": "89693f31b5b2cfcaeac4bf5ad755b3a5d0c3fb3f",
+   "items": [
+    {
+     "artist": "Pierre-Auguste Renoir",
+     "date_text": "Until 31 January 2027",
+     "end": "2027-01-31",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Renoir and Love",
+     "url": "https://www.nationalgallery.org.uk/exhibitions/renoir-and-love"
+    },
+    {
+     "artist": "Yinka Shonibare; Thomas Gainsborough",
+     "date_text": "Until 7 February 2027",
+     "end": "2027-02-07",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Yinka Shonibare and Thomas Gainsborough: A Conversation",
+     "url": "https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation"
+    },
+    {
+     "artist": "Jan van Eyck",
+     "date_text": "Until 11 April 2027",
+     "end": "2027-04-11",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Van Eyck: The Portraits",
+     "url": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits"
+    },
+    {
+     "artist": "Catharina van Hemessen",
+     "date_text": "4 March – 30 May 2027",
+     "end": "2027-05-30",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-03-04",
+     "title": "Catharina van Hemessen: Signature Works",
+     "url": "https://www.nationalgallery.org.uk/exhibitions/catharina-van-hemessen"
+    },
+    {
+     "artist": null,
+     "date_text": "18 March 2027 – 1 August 2027",
+     "end": "2027-08-01",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-03-18",
+     "title": "German Expressionism: Modern Painting 1900–1918",
+     "url": "https://www.nationalgallery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918"
+    },
+    {
+     "artist": null,
+     "date_text": "22 May – 5 September 2027",
+     "end": "2027-09-05",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-05-22",
+     "title": "Collected: Centuries of art, saved and shared",
+     "url": "https://www.nationalgallery.org.uk/exhibitions/collected"
+    },
+    {
+     "artist": "Helen Frankenthaler; Jacopo Bassano",
+     "date_text": "17 June – 5 September 2027",
+     "end": "2027-09-05",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-06-17",
+     "title": "Frankenthaler and Bassano",
+     "url": "https://www.nationalgallery.org.uk/exhibitions/frankenthaler-and-bassano"
+    },
+    {
+     "artist": "Piero della Francesca",
+     "date_text": "2 October 2027 – 30 January 2028",
+     "end": "2028-01-30",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-10-02",
+     "title": "Piero della Francesca",
+     "url": "https://www.nationalgallery.org.uk/exhibitions/piero-della-francesca"
+    }
+   ]
+  },
+  "newlands-house": {
+   "hash": "2b257845d8a820e72465c362ab1af8b4155dcdd3",
+   "items": [
+    {
+     "artist": "Peter Beard",
+     "date_text": "7 November – 28 February 2027",
+     "end": "2027-02-28",
+     "image": "https://newlandshouse.gallery/app/uploads/2026/10/peter-exhibitoin-banner-1.png",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-11-07",
+     "title": "Peter Beard: A Walk on the Wild Side",
+     "url": "https://newlandshouse.gallery/?post_type=exhibitions&p=4377"
+    }
+   ]
+  },
+  "photographers-gallery": {
+   "hash": "137e7a123bf6ed68c5b09f17c137bbee72dd5051",
+   "items": [
+    {
+     "artist": "NINAGAWA Mika",
+     "date_text": "19 Jun 2026 - 01 Jun 2027",
+     "end": "2027-06-01",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-06-19",
+     "title": "NINAGAWA Mika: Captive Blooms",
+     "url": "https://thephotographersgallery.org.uk/whats-on/ninagawa-mika-captive-blooms"
+    },
+    {
+     "artist": null,
+     "date_text": "14 Oct 2026 - 21 Feb 2027",
+     "end": "2027-02-21",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-14",
+     "title": "Snap Happy! How Children Became Photographers",
+     "url": "https://thephotographersgallery.org.uk/whats-on/snap-happy-how-children-became-photographers"
+    },
+    {
+     "artist": "Sanlé Sory",
+     "date_text": "14 Oct 2026 - 21 Feb 2027",
+     "end": "2027-02-21",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-14",
+     "title": "Sanlé Sory: Colour Years",
+     "url": "https://thephotographersgallery.org.uk/whats-on/sanle-sory-colour-years"
+    },
+    {
+     "artist": "Juno Calypso",
+     "date_text": "26 Nov 2026 - 24 Jan 2027",
+     "end": "2027-01-24",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-11-26",
+     "title": "Juno Calypso: Empty Pleasures",
+     "url": "https://thephotographersgallery.org.uk/whats-on/juno-calypso-empty-pleasures"
+    },
+    {
+     "artist": "William Eggleston",
+     "date_text": "14 Oct 2026 - 21 Feb 2027",
+     "end": "2027-02-21",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-14",
+     "title": "William Eggleston: All that goes unnoticed",
+     "url": "https://thephotographersgallery.org.uk/whats-on/william-eggleston-all-goes-unnoticed"
+    }
+   ]
+  },
+  "royal-academy": {
+   "hash": "53f88a33f4ccbf7803ac8d99fb71b17e57f8300c",
+   "items": [
+    {
+     "artist": null,
+     "date_text": "2 October 2026 - 31 January 2027",
+     "end": "2027-01-31",
+     "image": "https://cdn.royalacademy.org.uk/images/00tadbpgz65wqiib.jpg?width=480&ratio=4:3&format=auto",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-02",
+     "title": "Painting the French Riviera",
+     "url": "https://www.royalacademy.org.uk/exhibition/painting-the-french-riviera"
+    },
+    {
+     "artist": null,
+     "date_text": "21 November 2026 - 14 March 2027",
+     "end": "2027-03-14",
+     "image": "https://cdn.royalacademy.org.uk/images/mowtxgru5f50youlm.jpg?width=480&ratio=4:3&format=auto",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-11-21",
+     "title": "Peggy Guggenheim in London",
+     "url": "https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london"
+    },
+    {
+     "artist": "Rembrandt",
+     "date_text": "9 April - 19 September 2027",
+     "end": "2027-09-19",
+     "image": "https://cdn.royalacademy.org.uk/images/mwovrxh51xunju0pge.jpg?width=480&ratio=4:3&format=auto",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-04-09",
+     "title": "Rembrandt",
+     "url": "https://www.royalacademy.org.uk/exhibition/rembrandt"
+    },
+    {
+     "artist": null,
+     "date_text": "20 November 2026 - 10 January 2027",
+     "end": "2027-01-10",
+     "image": "https://cdn.royalacademy.org.uk/images/mrma0q5y1fxgjao71.jpg?width=480&ratio=4:3&format=auto",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-11-20",
+     "title": "SEQUENCE",
+     "url": "https://www.royalacademy.org.uk/exhibition/raschools-show-sequence"
+    },
+    {
+     "artist": null,
+     "date_text": "13 July - 29 August 2027",
+     "end": "2027-08-29",
+     "image": "https://cdn.royalacademy.org.uk/images/00tadbhlohzn1n0l.jpg?width=480&ratio=4:3&format=auto",
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-07-13",
+     "title": "Young Artists' Summer Show 2027",
+     "url": "https://www.royalacademy.org.uk/exhibition/young-artists-summer-show-2027"
+    }
+   ]
+  },
+  "saatchi": {
+   "hash": "1ac1b753d01ebfb9a6fd122b3d4de033df06e9ef",
+   "items": [
+    {
+     "artist": null,
+     "date_text": "Opening this November",
+     "end": null,
+     "image": null,
+     "precision": "month",
+     "source": "ai",
+     "start": "2026-11-01",
+     "title": "BEYOND THE STREETS",
+     "url": "https://www.saatchigallery.com/exhibition/beyond-the-streets"
+    },
+    {
+     "artist": "Ian Curtis",
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Ian Curtis: Insight",
+     "url": null
+    },
+    {
+     "artist": null,
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Good Eye Projects",
+     "url": null
+    },
+    {
+     "artist": "John Boaz",
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Rivers of Living Water",
+     "url": null
+    },
+    {
+     "artist": null,
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Deadly Prey",
+     "url": null
+    },
+    {
+     "artist": "Charlotte Colbert",
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Conversations with Strangers",
+     "url": null
+    },
+    {
+     "artist": "Jillian Edelstein",
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "One Story at a Time",
+     "url": null
+    }
+   ]
+  },
+  "serpentine": {
+   "hash": "c5f4e27d553c91b16503f03abecf06a238e718f9",
+   "items": [
+    {
+     "artist": "Justin Caguiat",
+     "date_text": "Until 10 January 2027",
+     "end": "2027-01-10",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Justin Caguiat: Change Ringing",
+     "url": "https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ringing/"
+    },
+    {
+     "artist": "Amar Kanwar",
+     "date_text": "Until 7 March 2027",
+     "end": "2027-03-07",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Amar Kanwar",
+     "url": "https://www.serpentinegalleries.org/whats-on/amar-kanwar-exhibition/"
+    },
+    {
+     "artist": "Pierre Alechinsky",
+     "date_text": "11 February - 18 April 2027",
+     "end": "2027-04-18",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-02-11",
+     "title": "Alechinsky: In Paperland",
+     "url": "https://www.serpentinegalleries.org/whats-on/pierre-alechinksy/"
+    },
+    {
+     "artist": "Matt Copson",
+     "date_text": "29 April - 22 August 2027",
+     "end": "2027-08-22",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-04-29",
+     "title": "Matt Copson",
+     "url": "https://www.serpentinegalleries.org/whats-on/matt-copson/"
+    },
+    {
+     "artist": "Adrian Piper",
+     "date_text": "26 May - 5 September 2027",
+     "end": "2027-09-05",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-05-26",
+     "title": "Adrian Piper, I'm This Space: Selected Works 1967 - 2027",
+     "url": "https://www.serpentinegalleries.org/whats-on/adrian-piper-im-this-space-selected-works-1967-2027/"
+    },
+    {
+     "artist": "Gozo Yoshimasu",
+     "date_text": "24 September 2027 - January 2028",
+     "end": "2028-01-31",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-09-24",
+     "title": "Serpentine x The Flag Foundation Prize: Gozo Yoshimasu",
+     "url": "https://www.serpentinegalleries.org/whats-on/serpentine-x-the-flag-foundation-prize-gozo-yoshimasu/"
+    },
+    {
+     "artist": "Lisa Brice",
+     "date_text": "8 October 2027 - 6 February 2028",
+     "end": "2028-02-06",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-10-08",
+     "title": "Lisa Brice",
+     "url": "https://www.serpentinegalleries.org/whats-on/lisa-brice/"
+    }
+   ]
+  },
+  "south-london-gallery": {
+   "hash": "aadf4be27c93048ae0ca5d842a3a4da5f5929f56",
+   "items": [
+    {
+     "artist": "Kang Seung Lee",
+     "date_text": "11 Dec 2026 - 28 Mar 2027",
+     "end": "2027-03-28",
+     "image": "https://www.southlondongallery.org/wp-content/uploads/2026/10/South-London-Gallery-Kang-Seung-Lee-Low-Res-9-960x639.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-12-11",
+     "title": "Kang Seung Lee: Weeds of Cultivation",
+     "url": "https://www.southlondongallery.org/exhibitions/kang-seung-lee-weeds-of-cultivation/"
+    }
+   ]
+  },
+  "southampton-city-art-gallery": {
+   "hash": "47408517edc8594d9c543d805caaf9fcf4a5e201",
+   "items": [
+    {
+     "artist": null,
+     "date_text": "17 Oct 2026 - 31 Jan 2027",
+     "end": "2027-01-31",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-17",
+     "title": "The Keepers: COMMON-ING",
+     "url": "https://southamptoncityartgallery.com/whats-on/the-keepers-common-ing/"
+    },
+    {
+     "artist": null,
+     "date_text": "26 Sep 2026 - 21 Feb 2027",
+     "end": "2027-02-21",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-09-26",
+     "title": "Art Then! British Painting, Sculpture and Drawing, 1910–1960",
+     "url": "https://southamptoncityartgallery.com/whats-on/art-then-british-painting-sculpture-and-drawing-1910-1960/"
+    },
+    {
+     "artist": "Jeremy Gardiner",
+     "date_text": "30 Oct 2026 - 11 Apr 2027",
+     "end": "2027-04-11",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-30",
+     "title": "Jeremy Gardiner: Strata",
+     "url": "https://southamptoncityartgallery.com/whats-on/jeremy-gardiner-strata/"
+    },
+    {
+     "artist": null,
+     "date_text": "3 Apr 2027 - 30 May 2027",
+     "end": "2027-05-30",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-04-03",
+     "title": "Postcards from Inside Southampton",
+     "url": "https://southamptoncityartgallery.com/whats-on/postcards-from-inside-southampton/"
+    }
+   ]
+  },
+  "spike-island": {
+   "hash": "bce0a9eaaa48701080e6e485eb12973cb6f2f759",
+   "items": [
+    {
+     "artist": "Beverly Buchanan",
+     "date_text": "Saturday 26 September 2026 to Sunday 31 January 2027",
+     "end": "2027-01-31",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-09-26",
+     "title": "Beverly Buchanan: Weathering",
+     "url": "https://www.spikeisland.org.uk/programme/exhibitions/beverly-buchanan/"
+    },
+    {
+     "artist": "Özgür Kar",
+     "date_text": "Saturday 20 February to Sunday 23 May 2027",
+     "end": "2027-05-23",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-02-20",
+     "title": "Özgür Kar: Rock Bottom",
+     "url": "https://www.spikeisland.org.uk/programme/exhibitions/ozgur-kar/"
+    },
+    {
+     "artist": null,
+     "date_text": "Saturday 19 June to Sunday 19 September 2027",
+     "end": "2027-09-19",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-06-19",
+     "title": "British Art Show 10: A Chorus of Strangers",
+     "url": "https://www.spikeisland.org.uk/programme/exhibitions/british-art-show-10/"
+    },
+    {
+     "artist": "Elif Saydam",
+     "date_text": "Saturday 9 October 2027 to Sunday 16 January 2028",
+     "end": "2028-01-16",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-10-09",
+     "title": "Elif Saydam: Solo exhibition",
+     "url": "https://www.spikeisland.org.uk/programme/exhibitions/elif-saydam/"
+    },
+    {
+     "artist": "Nour Mobarak",
+     "date_text": "Saturday 9 October 2027 to Sunday 16 January 2028",
+     "end": "2028-01-16",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-10-09",
+     "title": "Nour Mobarak: Solo exhibition",
+     "url": "https://www.spikeisland.org.uk/programme/exhibitions/nour-mobarak/"
+    },
+    {
+     "artist": "Siobhan Liddell",
+     "date_text": "Saturday 5 February to Sunday 7 May 2028",
+     "end": "2028-05-07",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2028-02-05",
+     "title": "Siobhan Liddell: Solo exhibition",
+     "url": "https://www.spikeisland.org.uk/programme/exhibitions/siobhan-liddell/"
+    }
+   ]
+  },
+  "tate-britain": {
+   "hash": "53d2ac22ca7f2fd8500dd7c2c15290e24a17fdcd",
+   "items": []
+  },
+  "tate-modern": {
+   "hash": "1807bfdc9625894df274c18b58a68c2ea8b77569",
+   "items": []
+  },
+  "towner": {
+   "hash": "c36c5186879a247ce8430421b5e54c4e807f2ad5",
+   "items": [
+    {
+     "artist": "Eric Ravilious",
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": "month",
+     "source": "ai",
+     "start": null,
+     "title": "The Ravilious Collection",
+     "url": "https://townereastbourne.org.uk/whats-on/the-ravilious-collection"
+    },
+    {
+     "artist": "Michaela Yearwood-Dan",
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": "month",
+     "source": "ai",
+     "start": null,
+     "title": "Michaela Yearwood-Dan: The Practice of Liberation",
+     "url": "https://townereastbourne.org.uk/whats-on/michaela-yearwood-dan"
+    },
+    {
+     "artist": "Ryan Gander",
+     "date_text": null,
+     "end": null,
+     "image": null,
+     "precision": "month",
+     "source": "ai",
+     "start": null,
+     "title": "Maybe: Ryan Gander",
+     "url": "https://townereastbourne.org.uk/whats-on/maybe-ryan-gander"
+    }
+   ]
+  },
+  "turner-contemporary": {
+   "hash": "8705fda8fa1dd9aca06d3255c2e4a122f152d733",
+   "items": [
+    {
+     "artist": "Sophie Calle",
+     "date_text": "Sat 3 Oct 2026–Sun 24 Jan 2027",
+     "end": "2027-01-24",
+     "image": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Exhibitions/Sophie-Calle/SCA_A075142_534287.4500xmax-huge_expanded_2026-08-12-140039_vqbd.jpg?w=425&h=637&auto=compress%2Cformat&fit=crop&crop=focalpoint&fp-x=0.4657&fp-y=0.3345&dm=1789557737&s=d3db0a9c78f9bd65372f96d9ccb5d7c8",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-03",
+     "title": "Sophie Calle: Something Missing?",
+     "url": "https://turnercontemporary.org/whats-on/exhibitions/sophie-calle-something-missing"
+    },
+    {
+     "artist": "Nicole Eisenman",
+     "date_text": "Sat 14 Nov 2026–Sun 11 Apr 2027",
+     "end": "2027-04-11",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-11-14",
+     "title": "Nicole Eisenman: Perpetual Motion Machine with Museum Piece con Gas",
+     "url": "https://turnercontemporary.org/whats-on/exhibitions/nicole-eisenman-perpetual-motion-machine-with-museum-piece-con-gas"
+    },
+    {
+     "artist": "JMW Turner",
+     "date_text": "Apr 2025–2027",
+     "end": "2027-12-31",
+     "image": null,
+     "precision": "month",
+     "source": "ai",
+     "start": "2025-04-01",
+     "title": "JMW Turner: Breaking Waves",
+     "url": "https://turnercontemporary.org/whats-on/exhibitions/turner-250-breaking-waves"
+    },
+    {
+     "artist": "Antony Gormley",
+     "date_text": "Since 2017",
+     "end": null,
+     "image": null,
+     "precision": "month",
+     "source": "ai",
+     "start": "2017-01-01",
+     "title": "Antony Gormley: Another Time",
+     "url": "https://turnercontemporary.org/whats-on/exhibitions/another-time"
+    },
+    {
+     "artist": null,
+     "date_text": "Sat 22 Nov 2025–2027",
+     "end": "2027-12-31",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2025-11-22",
+     "title": "The Drawing Studio",
+     "url": "https://turnercontemporary.org/whats-on/exhibitions/the-drawing-studio"
+    }
+   ]
+  },
+  "two-temple-place": {
+   "hash": "e561ba580be435db12d8037aa42a0c8f5f9d3250",
+   "items": [
+    {
+     "artist": null,
+     "date_text": "23rd January 2027 - 18th April 2027",
+     "end": "2027-04-18",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-01-23",
+     "title": "Gathering Rest",
+     "url": "https://twotempleplace.org/exhibitions/gathering-rest/"
+    }
+   ]
+  },
+  "va": {
+   "hash": "c17db2f1ac3c676ff6c2fe3dbc7467243a03cee4",
+   "items": [
+    {
+     "artist": null,
+     "date_text": "Closes Sunday, 10 January 2027",
+     "end": "2027-01-10",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Rising Voices: Contemporary Art from Asia, Australia and the Pacific",
+     "url": "https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific"
+    },
+    {
+     "artist": null,
+     "date_text": "Closes Sunday, 9 May 2027",
+     "end": "2027-05-09",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "Constantinople to Istanbul: One City, Two Empires",
+     "url": "https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires"
+    },
+    {
+     "artist": null,
+     "date_text": "Opens Saturday, 13 March 2027",
+     "end": null,
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-03-13",
+     "title": "Punk to Pop",
+     "url": "https://www.vam.ac.uk/exhibitions/punk-to-pop"
+    }
+   ]
+  },
+  "wallace": {
+   "hash": "a86af8a50f3abfdc469c10e1635c72fc3da6c7df",
+   "items": []
+  },
+  "watts-gallery": {
+   "hash": "20c0cef99e084f60ff0816c56f0be44750897aa3",
+   "items": [
+    {
+     "artist": "G.F. Watts",
+     "date_text": "Until 31 December 2027",
+     "end": "2027-12-31",
+     "image": "https://watts-gall.transforms.svdcdn.com/production/Collections/G-F-Watts/COMWG.178-Evening-Landscape.jpg?w=556&h=556&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.4371&fp-y=0.688&dm=1653468953&s=e4841e307f38e84ad0e2f3e30ba30d79",
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "'England's Michelangelo'",
+     "url": "https://wattsgallery.org.uk/exhibitions/collection-exhibition"
+    },
+    {
+     "artist": "William Morris",
+     "date_text": "Until 10 January 2027",
+     "end": "2027-01-10",
+     "image": "https://watts-gall.transforms.svdcdn.com/production/Art/Exhibitions/William-Morris/DCMW216818_zoom.jpg?w=556&h=556&q=100&auto=format&fit=crop&dm=1781178426&s=00e1f4fe45c95eb8849756da4d9ddfe4",
+     "precision": "day",
+     "source": "ai",
+     "start": null,
+     "title": "The Art of Wallpaper: Morris & Co.",
+     "url": "https://wattsgallery.org.uk/exhibitions/william-morris-the-art-of-wallpaper"
+    }
+   ]
+  },
+  "whitechapel": {
+   "hash": "d66cbe1d7adfc1b22b1aab0f66a8af2b0dc4b4c3",
+   "items": [
+    {
+     "artist": "Cecilia Vicuña",
+     "date_text": "7 Oct - 14 Feb 2027",
+     "end": "2027-02-14",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-07",
+     "title": "Cecilia Vicuña: Living Threads",
+     "url": "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna/"
+    },
+    {
+     "artist": "Cecilia Vicuña",
+     "date_text": "7 Oct - 14 Feb 2027",
+     "end": "2027-02-14",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-07",
+     "title": "Cecilia Vicuña: Foraging Quipu",
+     "url": "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna-foraging-quipu/"
+    },
+    {
+     "artist": null,
+     "date_text": "7 Oct - 17 Jan 2027",
+     "end": "2027-01-17",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-10-07",
+     "title": "Screen Portraits: Whitechapel Gallery Artists – Part 2",
+     "url": "https://www.whitechapelgallery.org/exhibitions/screen-portraits-whitechapel-gallery-artists-part-2/"
+    },
+    {
+     "artist": null,
+     "date_text": "17 Mar - 5 Sep 2027",
+     "end": "2027-09-05",
+     "image": null,
+     "precision": "day",
+     "source": "ai",
+     "start": "2027-03-17",
+     "title": "Through Holes in the Clouds",
+     "url": "https://www.whitechapelgallery.org/exhibitions/through-holes-in-the-clouds/"
+    }
+   ]
+  }
+ },
  "pages": {
+  "https://arnolfini.org.uk/whatson/bristol-fringe-2027/": {
+   "artist": null,
+   "canonical": "https://arnolfini.org.uk/whatson/bristol-fringe-2027/",
+   "date_text": "19 June - 19 September 2027",
+   "description": "Be part of Bristol’s cultural summer Bristol’s cultural scene will take centre stage next summer as the city welcomes British Art Show 10 (BAS10): A Chorus of Strangers. Alongside the...",
+   "end": "2027-09-19",
+   "fetched": "2026-12-14",
+   "image": "https://arnolfini.org.uk/app/uploads/2026/11/Polly-Braden-Against-the-Tide-2026-preview-images.-Courtesy-of-the-artist-and-Arnolfini.-Photography-by-Dan-Weill-7-1024x683.jpg",
+   "precision": "day",
+   "start": "2027-06-19",
+   "title": "Bristol Fringe 2027"
+  },
+  "https://arnolfini.org.uk/whatson/british-art-show-10-a-chorus-of-strangers-exhibition/": {
+   "artist": null,
+   "canonical": "https://arnolfini.org.uk/whatson/british-art-show-10-a-chorus-of-strangers-exhibition/",
+   "date_text": "19 June - 19 September 2027",
+   "description": "The landmark 10th edition of British Art Show is coming to Bristol in summer 2027",
+   "end": "2027-09-19",
+   "fetched": "2026-12-14",
+   "image": "https://arnolfini.org.uk/app/uploads/2026/11/Roger-Hiorns.-Untitled-2005-10.-Installation-view-British-Art-Show-7-2010-11.-A-Hayward-Gallery-Touring-exhibition-organised-in-collaboration-with-galleries-across-the-cities-of-Nottingham-London--1024x773.jpg",
+   "precision": "day",
+   "start": "2027-06-19",
+   "title": "British Art Show 10: A Chorus of Strangers"
+  },
+  "https://arnolfini.org.uk/whatson/joygregory/": {
+   "artist": null,
+   "canonical": "https://arnolfini.org.uk/whatson/joygregory/",
+   "date_text": "17 October 2026 - 07 February 2027",
+   "description": "Autoportrait, Joy Gregory, 1989 – 1990 Silver Gelatin Lith Print © 2025 Joy Gregory. All rights reserved, DACS.",
+   "end": "2027-02-07",
+   "fetched": "2026-12-14",
+   "image": "https://arnolfini.org.uk/app/uploads/2025/12/Joy-Gregory-Catching-Flies-with-Honey-2026-Installation-View-at-Arnolfini.-Courtesy-of-the-artist-and-Arnolfini.-Photography-by-Dan-Weill.-18-1024x683.jpg",
+   "precision": "day",
+   "start": "2026-10-17",
+   "title": "Joy Gregory: Catching Flies with Honey"
+  },
+  "https://arnolfini.org.uk/whatson/michaela-yearwood-dan-the-practice-of-liberation/": {
+   "artist": null,
+   "canonical": "https://arnolfini.org.uk/whatson/michaela-yearwood-dan-the-practice-of-liberation/",
+   "date_text": "27 February - 23 May 2027",
+   "description": "Arnolfini presents Michaela Yearwood-Dan’s first UK institutional solo exhibition, incorporating painting, drawing, ceramics, furniture and sound",
+   "end": "2027-05-23",
+   "fetched": "2026-12-14",
+   "image": "https://arnolfini.org.uk/app/uploads/2026/03/Passio_DenizGuzel_web-.jpg",
+   "precision": "day",
+   "start": "2027-02-27",
+   "title": "Michaela Yearwood-Dan: The Practice of Liberation"
+  },
+  "https://arnolfini.org.uk/whatson/prison-mobile-library-project/": {
+   "artist": null,
+   "canonical": "https://arnolfini.org.uk/whatson/prison-mobile-library-project/",
+   "date_text": "31 October 2026 - 31 January 2027",
+   "description": "What stories are missing from prison library shelves? Every prison has a library, but how many of its books have been written by people with direct experience of incarceration? The...",
+   "end": "2027-01-31",
+   "fetched": "2026-12-14",
+   "image": "https://arnolfini.org.uk/app/uploads/2026/10/4I0A9835.jpg",
+   "precision": "day",
+   "start": "2026-10-31",
+   "title": "Prison Mobile Library Project"
+  },
   "https://barber.org.uk/event/andreiionitaandflorianmitrea/": {
    "artist": null,
    "canonical": "https://barber.org.uk/event/andreiionitaandflorianmitrea/",
@@ -535,6 +2378,234 @@
    "start": "2027-01-22",
    "title": "Lunchtime Concert | Venetian Vespers"
   },
+  "https://barber.org.uk/exhibitions/current/": {
+   "ai": {
+    "artist": null,
+    "date_text": null,
+    "end": null,
+    "is_exhibition": false,
+    "precision": "day",
+    "start": null,
+    "title": "Current exhibitions"
+   },
+   "artist": null,
+   "canonical": "https://barber.org.uk/exhibitions/current/",
+   "date_text": null,
+   "description": "Online | Fragments of Devotion A Sensory History of Illuminated Manuscript Cuttings Learn more Offsite | The Barber in London: Highlights from a Remarkable Collection Exhibition at The Courtauld, London Learn more Offsite | Inventing Post-Impressionism: works from the Barber Institute of Fine Arts Exhibition at Charleston in Firle Learn more Current exhibitions Please note: ... Read more",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": null,
+   "start": null,
+   "title": "Current exhibitions"
+  },
+  "https://barber.org.uk/whats-on/list/": {
+   "ai": {
+    "artist": null,
+    "date_text": null,
+    "end": null,
+    "is_exhibition": false,
+    "precision": "day",
+    "start": null,
+    "title": "Barber Institute events listing (concerts and events)"
+   },
+   "artist": "Organization",
+   "canonical": "https://barber.org.uk/events/",
+   "date_text": null,
+   "description": null,
+   "end": "2026-12-11",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-CG-Sept-Dec-26-Barber-1090px-website-headers14.jpg",
+   "precision": "day",
+   "start": "2026-12-11",
+   "title": "What's on"
+  },
+  "https://barber.org.uk/whats-on/month/": {
+   "ai": {
+    "artist": null,
+    "date_text": null,
+    "end": null,
+    "is_exhibition": false,
+    "precision": "day",
+    "start": null,
+    "title": "Calendar of Events"
+   },
+   "artist": null,
+   "canonical": "https://barber.org.uk/events/",
+   "date_text": null,
+   "description": null,
+   "end": "2026-12-11",
+   "fetched": "2026-12-14",
+   "image": "https://barber.org.uk/wp-content/uploads/2026/06/UoB-CG-Sept-Dec-26-Barber-1090px-website-headers14.jpg",
+   "precision": "day",
+   "start": "2026-12-11",
+   "title": "What's on"
+  },
+  "https://barber.org.uk/whats-on/today/": {
+   "ai": {
+    "artist": null,
+    "date_text": null,
+    "end": null,
+    "is_exhibition": false,
+    "precision": "day",
+    "start": null,
+    "title": "No events found"
+   },
+   "artist": null,
+   "canonical": "https://barber.org.uk/events/",
+   "date_text": null,
+   "description": null,
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": null,
+   "start": null,
+   "title": "What's on"
+  },
+  "https://camdenartcentre.org/whats-on/a-hard-line-to-bend?elevation=Headline": {
+   "artist": "Liz Larner",
+   "canonical": "https://camdenartcentre.org/whats-on/a-hard-line-to-bend",
+   "date_text": null,
+   "description": "From clay to plastic, ancient myths to outer space, discover the radical sculpture of Liz Larner.",
+   "end": "2027-01-17",
+   "fetched": "2026-12-14",
+   "image": "https://camdenartcentre.s3.eu-west-2.amazonaws.com/uploads/2026/07/Installation-view-Liz-Larner-A-hard-line-to-bend.-Camden-Art-Centre-2026.-Photo-Rob-Harris-LR-89.jpg",
+   "precision": "day",
+   "start": "2026-09-11",
+   "title": "Liz Larner"
+  },
+  "https://courtauld.ac.uk/whats-on/exh-salman-toor-someone-like-you/": {
+   "artist": null,
+   "canonical": "https://courtauld.ac.uk/whats-on/exh-salman-toor-someone-like-you/",
+   "date_text": "2 October 2026 – 10 January 2027",
+   "description": "This major exhibition is the first solo exhibition in Europe of the celebrated New York-based painter Salman Toor (b.1983).",
+   "end": "2027-01-10",
+   "fetched": "2026-12-14",
+   "image": "https://courtauld.ac.uk/wp-content/uploads/2025/09/toor-social.jpg",
+   "precision": "day",
+   "start": "2026-10-02",
+   "title": "Salman Toor: Someone Like You"
+  },
+  "https://firstsite.uk/event/exhibition-against-the-tide/": {
+   "artist": null,
+   "canonical": "https://firstsite.uk/event/exhibition-against-the-tide/",
+   "date_text": "Saturday 10 October 2026 - Sunday 28 February 2027",
+   "description": "From ambition and creativity to isolation and inequality, explore intimate photographs and first-hand accounts documenting what life is really like for young people growing up in some of the most deprived and often forgotten places across England.",
+   "end": "2027-02-28",
+   "fetched": "2026-12-14",
+   "image": "https://firstsite.uk/wp-content/uploads/2026/09/PollyBraden_Millicent_2025-07162025_Against_the_tide__PollyBraden_B0014464-Millicent_-small.jpg",
+   "precision": "day",
+   "start": "2026-10-10",
+   "title": "Polly Braden: Against the Tide"
+  },
+  "https://firstsite.uk/event/exhibition-jo-chapman-and-molly-thomson-chance-encounters/": {
+   "artist": null,
+   "canonical": "https://firstsite.uk/event/exhibition-jo-chapman-and-molly-thomson-chance-encounters/",
+   "date_text": "Saturday 14 November 2026 - Sunday 31 January 2027",
+   "description": "Chance Encounters brings together Jo Chapman and Molly Thomson, two artists whose works reveal the intelligence of making in very different ways.",
+   "end": "2027-01-31",
+   "fetched": "2026-12-14",
+   "image": "https://firstsite.uk/wp-content/uploads/2026/10/Jo-Chapman-and-Molly-Thomson_-Chance-Encounters.jpg",
+   "precision": "day",
+   "start": "2026-11-14",
+   "title": "Jo Chapman and Molly Thomson: Chance Encounters"
+  },
+  "https://firstsite.uk/event/exhibition-simon-carter-from-the-landscape/": {
+   "artist": null,
+   "canonical": "https://firstsite.uk/event/exhibition-simon-carter-from-the-landscape/",
+   "date_text": "Saturday 19 September 2026 - Sunday 17 January 2027",
+   "description": "Lose yourself inside a giant painting as Simon Carter transforms our gallery into an immersive landscape inspired by the Essex coast.",
+   "end": "2027-01-17",
+   "fetched": "2026-12-14",
+   "image": "https://firstsite.uk/wp-content/uploads/2026/08/JayneLloyd_Firstsite_SimonCarter_FromTheLandscape_7790.jpg",
+   "precision": "day",
+   "start": "2026-09-19",
+   "title": "Simon Carter: From the Landscape"
+  },
+  "https://firstsite.uk/event/tim-noble-sue-webster-love-and-hate-at-firstsite/": {
+   "artist": null,
+   "canonical": "https://firstsite.uk/event/tim-noble-sue-webster-love-and-hate-at-firstsite/",
+   "date_text": "Thursday 09 November 2023 - Sunday 26 September 2027",
+   "description": "Experience seven bright and vibrant artworks in this exhibition by Tim Noble & Sue Webster at Firstsite gallery in Colchester",
+   "end": "2027-09-26",
+   "fetched": "2026-12-14",
+   "image": "https://firstsite.uk/wp-content/uploads/2024/01/Lucy-Harwood-Bold-impressions-1142-Resized-1024x750.jpg",
+   "precision": "day",
+   "start": "2023-11-09",
+   "title": "Tim Noble & Sue Webster: Love and Hate at Firstsite"
+  },
+  "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/a-call-to-art-william-morris-and-the-pre-raphaelites": {
+   "artist": null,
+   "canonical": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/a-call-to-art-william-morris-and-the-pre-raphaelites",
+   "date_text": "23 October 2026 – 3 May 2027",
+   "description": "William Morris A Call To Art Pre-Raphaelites display exhibition Fitzwilliam Museum",
+   "end": "2027-05-03",
+   "fetched": "2026-12-14",
+   "image": "https://content.fitz.ms/fitz-website/assets/1920-WEBHEADER-HR_Tate_N04999.jpg?key=banner",
+   "precision": "day",
+   "start": "2026-10-23",
+   "title": "A Call to Art: William Morris and the Pre-Raphaelites"
+  },
+  "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/a-mughal-songbook-art-music-and-empire": {
+   "artist": null,
+   "canonical": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/a-mughal-songbook-art-music-and-empire",
+   "date_text": "8 September 2026 – 7 March 2027",
+   "description": "A Mughal Songbook: Art, Music and Empire",
+   "end": "2027-03-07",
+   "fetched": "2026-12-14",
+   "image": "https://content.fitz.ms/fitz-website/assets/MS-380_24_201611_amt49_mas-WEBSITE-HEADER-1560x1320.jpg?key=banner",
+   "precision": "day",
+   "start": "2026-09-08",
+   "title": "A Mughal Songbook: Art, Music and Empire"
+  },
+  "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/an-enamel-revolution-china-and-the-world": {
+   "artist": null,
+   "canonical": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/an-enamel-revolution-china-and-the-world",
+   "date_text": "20 October 2026 – 21 February 2027",
+   "description": "Enamels, Enamelling, Enamel, China and the World, An Enamel Revolution, Chinese history",
+   "end": "2027-02-21",
+   "fetched": "2026-12-14",
+   "image": "https://content.fitz.ms/fitz-website/assets/An-Enamel-Revolution-WEBSITE-HEADER-1920x1620.jpg?key=banner",
+   "precision": "day",
+   "start": "2026-10-20",
+   "title": "An Enamel Revolution: China and the World"
+  },
+  "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/constable-mindscapes": {
+   "artist": null,
+   "canonical": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/constable-mindscapes",
+   "date_text": "22 October 2027 – 7 May 2028",
+   "description": "John Constable exhibition Fitzwilliam Museum Mindscapes",
+   "end": "2028-05-07",
+   "fetched": "2026-12-14",
+   "image": "https://content.fitz.ms/fitz-website/assets/WEB-HEADER-CONSTABLE-1920x1620.jpg?key=banner",
+   "precision": "day",
+   "start": "2027-10-22",
+   "title": "Constable: Mindscapes"
+  },
+  "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/essence-and-presence": {
+   "artist": null,
+   "canonical": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/essence-and-presence",
+   "date_text": null,
+   "description": "Essence and Presence display at the Fitzwilliam Museum, Cambridge",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://content.fitz.ms/fitz-website/assets/FITZ - GALLERY 6 REHANG - PROCESSED VIDEO STILLS - 1.jpg?key=banner",
+   "precision": null,
+   "start": null,
+   "title": "Essence and Presence"
+  },
+  "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/frank-bowling-seeking-the-sublime": {
+   "artist": null,
+   "canonical": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/frank-bowling-seeking-the-sublime",
+   "date_text": "27 March 2026 – 17 January 2027",
+   "description": "Experience the vivid colours and bold vision of contemporary British painter Frank Bowling.",
+   "end": "2027-01-17",
+   "fetched": "2026-12-14",
+   "image": "https://content.fitz.ms/fitz-website/assets/260127-KW-TFM-Frank-Bowling_web-image-crop_REV02_72dpi-version-two.jpg?key=banner",
+   "precision": "day",
+   "start": "2026-03-27",
+   "title": "Frank Bowling: Seeking the Sublime"
+  },
   "https://gainsborough.org/event/collagraph-masterclass-with-katherine-jones-ra-3/": {
    "artist": "Organization",
    "canonical": "https://gainsborough.org/event/collagraph-masterclass-with-katherine-jones-ra-3/",
@@ -678,6 +2749,1500 @@
    "precision": "day",
    "start": "2027-04-10",
    "title": "Wood Engraving Masterclass with Anne Desmet RA"
+  },
+  "https://henry-moore.org/whats-on/sagarika-sundaram-reservoir/": {
+   "ai": {
+    "artist": "Sagarika Sundaram",
+    "date_text": "30 September 2026 – 10 January 2027",
+    "end": "2027-01-10",
+    "is_exhibition": true,
+    "precision": "day",
+    "start": "2026-09-30",
+    "title": "Sagarika Sundaram: Reservoir"
+   },
+   "artist": null,
+   "canonical": "https://henry-moore.org/whats-on/sagarika-sundaram-reservoir/",
+   "date_text": "30 September 2026 – 10 January 2027",
+   "description": "Discover the distinctive work of Sagarika Sundaram as she explores the sculptural possibilities of wool and felt in monumental, immersive and colourful ways.",
+   "end": "2027-01-10",
+   "fetched": "2026-12-14",
+   "image": "https://images.henry-moore.org/uploads/2026/01/Henry-Moore-Institute-Sagarika-Sundaram-Reservoir-Installation-View-Low-Res-9.jpg?resize=640%2C400&gravity",
+   "precision": "day",
+   "start": "2026-09-30",
+   "title": "Sagarika Sundaram: Reservoir"
+  },
+  "https://holburne.org/whats-on/exhibitions/ancient-landscapes-modern-times-eric-ravilious-and-the-artists-of-the-chalk-downs/": {
+   "artist": null,
+   "canonical": "https://holburne.org/whats-on/exhibitions/ancient-landscapes-modern-times-eric-ravilious-and-the-artists-of-the-chalk-downs/",
+   "date_text": "3 October 2026 – 10 January 2027",
+   "description": "Our autumn exhibition explores the relationship between a group of modern British artists and the chalklands of southern England.",
+   "end": "2027-01-10",
+   "fetched": "2026-12-14",
+   "image": "https://holburne.org/wp-content/uploads/2026/04/er-westbury-horse-towner.jpg",
+   "precision": "day",
+   "start": "2026-10-03",
+   "title": "Ancient Landscape, Modern Times: Eric Ravilious and the Artists of the Chalk Downs"
+  },
+  "https://holburne.org/whats-on/exhibitions/clare-woods-the-unmutable/": {
+   "artist": null,
+   "canonical": "https://holburne.org/whats-on/exhibitions/clare-woods-the-unmutable/",
+   "date_text": "23 January 2027 – 9 May 2027",
+   "description": "A new body of still-life paintings by artist Clare Woods inspired by the Holburne’s eclectic permanent collection.",
+   "end": "2027-05-09",
+   "fetched": "2026-12-14",
+   "image": "https://holburne.org/wp-content/uploads/2026/10/The-Overlook-h-50-cm-x-70-cm-scaled.jpg",
+   "precision": "day",
+   "start": "2027-01-23",
+   "title": "Clare Woods: The Unmutable"
+  },
+  "https://holburne.org/whats-on/exhibitions/peter-randall-page-playing-god/": {
+   "artist": null,
+   "canonical": "https://holburne.org/whats-on/exhibitions/peter-randall-page-playing-god/",
+   "date_text": "28 January 2027 – 3 May 2027",
+   "description": "Showcasing one of Britain's foremost sculptors through a major installation inside the museum and beyond in the gardens.",
+   "end": "2027-05-03",
+   "fetched": "2026-12-14",
+   "image": "https://holburne.org/wp-content/uploads/2026/10/Playing-God.jpg",
+   "precision": "day",
+   "start": "2027-01-28",
+   "title": "Playing God: New Sculpture by Peter Randall-Page"
+  },
+  "https://holburne.org/whats-on/exhibitions/richard-slee-sunlit-uplands-and-withdrawing-rooms/": {
+   "artist": null,
+   "canonical": "https://holburne.org/whats-on/exhibitions/richard-slee-sunlit-uplands-and-withdrawing-rooms/",
+   "date_text": "25 September 2026 – 10 January 2027",
+   "description": "The Holburne is proud to present one of Britain’s most important contemporary ceramic artists, Richard Slee.",
+   "end": "2027-01-10",
+   "fetched": "2026-12-14",
+   "image": "https://holburne.org/wp-content/uploads/2026/06/Holburne_Oct26-13-scaled.jpg",
+   "precision": "day",
+   "start": "2026-09-25",
+   "title": "Richard Slee: Sunlit Uplands and Withdrawing Rooms"
+  },
+  "https://holburne.org/whats-on/exhibitions/william-de-morgan-and-his-fantastical-creatures/": {
+   "artist": null,
+   "canonical": "https://holburne.org/whats-on/exhibitions/william-de-morgan-and-his-fantastical-creatures/",
+   "date_text": "30 January 2027 – 9 May 2027",
+   "description": "A major new exhibition brings together over 50 examples of richly decorated ceramics of the Arts and Crafts movement.",
+   "end": "2027-05-09",
+   "fetched": "2026-12-14",
+   "image": "https://holburne.org/wp-content/uploads/2026/10/William-De-Morgan-Dragon-Charger-c1880-1-scaled.jpg",
+   "precision": "day",
+   "start": "2027-01-30",
+   "title": "William De Morgan and his Fantastical Creatures"
+  },
+  "https://mkgallery.org/event/l-s-lowry-the-battle-of-life/": {
+   "artist": null,
+   "canonical": "https://mkgallery.org/event/l-s-lowry-the-battle-of-life/",
+   "date_text": "24 October 2026 - 28 February 2027",
+   "description": "‘This is a show to convert any remaining Lowry sceptics and make lifelong fans double down.‘ – The Times, ★★★★★ ‘At last, a show that proves LS Lowry was no ‘cloth-capped nincompoop’ – The Telegraph, ★★★★ This solo exhibition of the work of Laurence Stephen Lowry (1887 – 1976) marks the 50th anniversary of the […]",
+   "end": "2027-02-28",
+   "fetched": "2026-12-14",
+   "image": "https://mkgallery.org/wp-content/uploads/2026/02/3.-L.S.-Lowry-Level-Crossing-1946-Oil-on-canvas-The-Lowry-Collection-Salford-©-The-Lowry-Collection-Salford-1-scaled.jpg",
+   "precision": "day",
+   "start": "2026-10-24",
+   "title": "(Pre-booking essential) L.S. Lowry The Theatre of Life"
+  },
+  "https://newlandshouse.gallery/?post_type=exhibitions&p=4377": {
+   "artist": null,
+   "canonical": "https://newlandshouse.gallery/exhibitions/peter-beard-a-walk-on-the-wild-side/",
+   "date_text": "07 November to 28 February 2027",
+   "description": "Newlands House is a new gallery space dedicated to the great artists of the 20th century, specialising in modern and contemporary art, photography and design in Petworth, West Sussex. Leading art world auctioneer, Simon de Pury, is Artistic Director and the curatorial driving force behind the programme, which will include events, educational activities and talks with prolific artists, curators and thought leaders.",
+   "end": "2027-02-28",
+   "fetched": "2026-12-14",
+   "image": "https://newlandshouse.gallery/app/uploads/2020/05/share_fb.jpg",
+   "precision": "day",
+   "start": "2026-11-07",
+   "title": "NewlandsHouse.Gallery"
+  },
+  "https://southamptoncityartgallery.com/whats-on/art-then-british-painting-sculpture-and-drawing-1910-1960/": {
+   "artist": null,
+   "canonical": "https://southamptoncityartgallery.com/whats-on/art-then-british-painting-sculpture-and-drawing-1910-1960/",
+   "date_text": "26 September 2026 – 21 February 2027",
+   "description": null,
+   "end": "2027-02-21",
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": "day",
+   "start": "2026-09-26",
+   "title": "Art Then!"
+  },
+  "https://southamptoncityartgallery.com/whats-on/jeremy-gardiner-strata/": {
+   "artist": null,
+   "canonical": "https://southamptoncityartgallery.com/whats-on/jeremy-gardiner-strata/",
+   "date_text": null,
+   "description": null,
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": null,
+   "start": null,
+   "title": "Jeremy Gardiner: Strata"
+  },
+  "https://southamptoncityartgallery.com/whats-on/postcards-from-inside-southampton/": {
+   "artist": null,
+   "canonical": "https://southamptoncityartgallery.com/whats-on/postcards-from-inside-southampton/",
+   "date_text": "3 April – 30 May 2027",
+   "description": null,
+   "end": "2027-05-30",
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": "day",
+   "start": "2027-04-03",
+   "title": "Postcards from Inside Southampton"
+  },
+  "https://southamptoncityartgallery.com/whats-on/the-keepers-common-ing/": {
+   "artist": null,
+   "canonical": "https://southamptoncityartgallery.com/whats-on/the-keepers-common-ing/",
+   "date_text": "17 October 2026 – 31 January 2027",
+   "description": null,
+   "end": "2027-01-31",
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": "day",
+   "start": "2026-10-17",
+   "title": "The Keepers: COMMON-ING"
+  },
+  "https://thephotographersgallery.org.uk/whats-on/juno-calypso-empty-pleasures": {
+   "artist": null,
+   "canonical": "https://thephotographersgallery.org.uk/whats-on/juno-calypso-empty-pleasures",
+   "date_text": "Thu 26 Nov 2026 - Sun 24 Jan 2027",
+   "description": "Juno Calypso combines",
+   "end": "2027-01-24",
+   "fetched": "2026-12-14",
+   "image": "https://thephotographersgallery.org.uk/sites/default/files/styles/meta_facebook/public/images/banner%20image%20for%20website%20%28juno%20calypso%29.jpg.webp?itok=cbbQo9EV",
+   "precision": "day",
+   "start": "2026-11-26",
+   "title": "Juno Calypso: Empty Pleasures"
+  },
+  "https://thephotographersgallery.org.uk/whats-on/ninagawa-mika-captive-blooms": {
+   "artist": null,
+   "canonical": "https://thephotographersgallery.org.uk/whats-on/ninagawa-mika-captive-blooms",
+   "date_text": "Fri 19 Jun 2026 - Tue 01 Jun 2027",
+   "description": "Discover large-scale works by NINAGAWA Mika in a free outdoor exhibition in Soho Photography Quarter",
+   "end": "2027-06-01",
+   "fetched": "2026-12-14",
+   "image": "https://thephotographersgallery.org.uk/sites/default/files/styles/meta_facebook/public/images/banner%20image%20for%20website%20SPQ%20kat%20elliott%29_0.jpg.webp?itok=0E3XrJyT",
+   "precision": "day",
+   "start": "2026-06-19",
+   "title": "NINAGAWA Mika: Captive Blooms"
+  },
+  "https://thephotographersgallery.org.uk/whats-on/sanle-sory-colour-years": {
+   "artist": null,
+   "canonical": "https://thephotographersgallery.org.uk/whats-on/sanle-sory-colour-years",
+   "date_text": "Wed 14 Oct 2026 - Sun 21 Feb 2027",
+   "description": "Bringing together San",
+   "end": "2027-02-21",
+   "fetched": "2026-12-14",
+   "image": "https://thephotographersgallery.org.uk/sites/default/files/styles/meta_facebook/public/images/banner%20image%20for%20website%20sanle%20sory.png.webp?itok=nGYvQq6H",
+   "precision": "day",
+   "start": "2026-10-14",
+   "title": "Sanlé Sory: Colour Years"
+  },
+  "https://thephotographersgallery.org.uk/whats-on/snap-happy-how-children-became-photographers": {
+   "artist": null,
+   "canonical": "https://thephotographersgallery.org.uk/whats-on/snap-happy-how-children-became-photographers",
+   "date_text": "Wed 14 Oct 2026 - Sun 21 Feb 2027",
+   "description": "Through photographs and arc",
+   "end": "2027-02-21",
+   "fetched": "2026-12-14",
+   "image": "https://thephotographersgallery.org.uk/sites/default/files/styles/meta_facebook/public/images/banner%20image%20for%20website%20%2810%29_1.jpg.webp?itok=YOTNPAst",
+   "precision": "day",
+   "start": "2026-10-14",
+   "title": "Snap Happy! How Children Became Photographers"
+  },
+  "https://thephotographersgallery.org.uk/whats-on/william-eggleston-all-goes-unnoticed": {
+   "artist": null,
+   "canonical": "https://thephotographersgallery.org.uk/whats-on/william-eggleston-all-goes-unnoticed",
+   "date_text": "Wed 14 Oct 2026 - Sun 21 Feb 2027",
+   "description": "Celebrating 50 years since",
+   "end": "2027-02-21",
+   "fetched": "2026-12-14",
+   "image": "https://thephotographersgallery.org.uk/sites/default/files/styles/meta_facebook/public/images/eggleston%20william%20banner%20image%20for%20website%20%287%29.jpg.webp?itok=wk6xYhE9",
+   "precision": "day",
+   "start": "2026-10-14",
+   "title": "William Eggleston: All that goes unnoticed"
+  },
+  "https://townereastbourne.org.uk/whats-on/maybe-ryan-gander": {
+   "artist": null,
+   "canonical": "https://townereastbourne.org.uk/whats-on/maybe-ryan-gander",
+   "date_text": null,
+   "description": "Internationally acclaimed artist Ryan Gander presents Maybe: Ryan Gander, an exhibition explaining the radical power of imagination to reshape our collective…",
+   "end": "2027-04-11",
+   "fetched": "2026-12-14",
+   "image": "https://townereastbourne.org.uk/media/pages/whats-on/maybe-ryan-gander/09121b2d37-1782902142/closed-systems_2024_ryan-gander_02_photography-by-andrea-rossetti-1200x630-crop.jpg",
+   "precision": "day",
+   "start": "2026-11-14",
+   "title": "Maybe: Ryan Gander"
+  },
+  "https://townereastbourne.org.uk/whats-on/michaela-yearwood-dan": {
+   "artist": null,
+   "canonical": "https://townereastbourne.org.uk/whats-on/michaela-yearwood-dan",
+   "date_text": null,
+   "description": "Bringing painting, ceramics and sound together into a multidimensional installation, Michaela Yearwood-Dan creates a powerfully resonant space...",
+   "end": "2027-02-14",
+   "fetched": "2026-12-14",
+   "image": "https://townereastbourne.org.uk/media/pages/whats-on/michaela-yearwood-dan/d2ed796801-1794478024/michaela-yearwood-dan-the-practice-of-liberation-0058-1-1200x630-crop.jpg",
+   "precision": "day",
+   "start": "2026-11-21",
+   "title": "Michaela Yearwood-Dan The Practice of Liberation"
+  },
+  "https://townereastbourne.org.uk/whats-on/the-ravilious-collection": {
+   "artist": null,
+   "canonical": "https://townereastbourne.org.uk/whats-on/the-ravilious-collection",
+   "date_text": null,
+   "description": "This bespoke space features an expanded display of Ravilious’ works from the Towner Collection, showcasing the prodigious output of one of Eastbourne’s most…",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://townereastbourne.org.uk/media/pages/whats-on/the-ravilious-collection/4970756b00-1796219527/towner-art-gallery-the-ravilious-collection-low-res-16-1200x630-crop.jpg",
+   "precision": "day",
+   "start": "2025-09-26",
+   "title": "The Ravilious Collection"
+  },
+  "https://turnercontemporary.org/whats-on/exhibitions/another-time": {
+   "artist": null,
+   "canonical": "https://turnercontemporary.org/whats-on/exhibitions/another-time",
+   "date_text": null,
+   "description": "Sir Antony Gormley’s cast-iron sculpture Another Time was installed on Fulsam Rock near the gallery in 2017. The solitary figure becomes visible three…",
+   "end": "2025-03-26",
+   "fetched": "2026-12-14",
+   "image": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Exhibitions/Another-Time/gormley-home.png?w=1200&h=630&q=82&auto=format&fit=crop&dm=1749579752&s=d41cf2220d80029bbfdb3036d7fc35e1",
+   "precision": "day",
+   "start": "2025-03-26",
+   "title": "Antony Gormley: Another Time"
+  },
+  "https://turnercontemporary.org/whats-on/exhibitions/nicole-eisenman-perpetual-motion-machine-with-museum-piece-con-gas": {
+   "artist": null,
+   "canonical": "https://turnercontemporary.org/whats-on/exhibitions/nicole-eisenman-perpetual-motion-machine-with-museum-piece-con-gas",
+   "date_text": null,
+   "description": "Nicole Eisenman draws on the language of figurative art and her deep knowledge of art history to create incisive, often humorous, observations on…",
+   "end": "2026-11-14",
+   "fetched": "2026-12-14",
+   "image": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Exhibitions/Nicole-Eisenman/5.-Installation-view-of-Nicole-Eisenman_-Perpetual-Motion-Machine-with-Museum-Piece-con-Gas-2026.-Courtesy-the-artist-and-Turner-Contemporary.-Photo_-Thierry-Bal.-©-Turner-Contemporary.JPG?w=1200&h=630&q=82&auto=format&fit=crop&crop=focalpoint&fp-x=0.7132&fp-y=0.5797&dm=1794660670&s=cc7116486b7edd87af9fe2ec5358763c",
+   "precision": "day",
+   "start": "2026-11-14",
+   "title": "Nicole Eisenman: Perpetual Motion Machine with Museum Piece con Gas"
+  },
+  "https://turnercontemporary.org/whats-on/exhibitions/sophie-calle-something-missing": {
+   "artist": null,
+   "canonical": "https://turnercontemporary.org/whats-on/exhibitions/sophie-calle-something-missing",
+   "date_text": null,
+   "description": "This autumn, Turner Contemporary presents Sophie Calle: Something Missing? , the artist’s first institutional exhibition in Britain in over fifteen years.…",
+   "end": "2026-10-03",
+   "fetched": "2026-12-14",
+   "image": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Exhibitions/Sophie-Calle/SCA_A075142_534287.4500xmax-huge_expanded_2026-08-12-140039_vqbd.jpg?w=1200&h=630&q=82&auto=format&fit=crop&crop=focalpoint&fp-x=0.4657&fp-y=0.3345&dm=1789557737&s=0e0da4c560f555bd7324c7cea0cc7b44",
+   "precision": "day",
+   "start": "2026-10-03",
+   "title": "Sophie Calle: Something Missing?"
+  },
+  "https://turnercontemporary.org/whats-on/exhibitions/the-drawing-studio": {
+   "artist": null,
+   "canonical": "https://turnercontemporary.org/whats-on/exhibitions/the-drawing-studio",
+   "date_text": null,
+   "description": "What will you draw? We’ve transformed our Clore Learning Studio into a cabinet of curiosities full of inspiration and surprises to make drawing fun.…",
+   "end": "2025-11-22",
+   "fetched": "2026-12-14",
+   "image": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Learning/The-Drawing-Studio/Sj_DrawingStudio2025_TC19Nov_0332.jpeg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1763725940&s=4775549990e8d30ca5dcba480165b86e",
+   "precision": "day",
+   "start": "2025-11-22",
+   "title": "The Drawing Studio"
+  },
+  "https://turnercontemporary.org/whats-on/exhibitions/turner-250-breaking-waves": {
+   "artist": null,
+   "canonical": "https://turnercontemporary.org/whats-on/exhibitions/turner-250-breaking-waves",
+   "date_text": null,
+   "description": "Join us to see JMW Turner’s oil sketch 'Waves Breaking on a Lee Shore at Margate (Study for ‘Rockets and Blue Lights’)' at Turner.",
+   "end": "2025-04-08",
+   "fetched": "2026-12-14",
+   "image": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Homepage/turner-50.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1749579777&s=9860c074741b86ab9d438cd39279eec0",
+   "precision": "day",
+   "start": "2025-04-08",
+   "title": "JMW Turner: Breaking Waves"
+  },
+  "https://twotempleplace.org/exhibitions/gathering-rest/": {
+   "artist": null,
+   "canonical": "https://twotempleplace.org/exhibitions/gathering-rest/",
+   "date_text": "23rd January 2027 – 18th April 2027",
+   "description": "Two Temple Place, one of London’s hidden architectural gems, hosts exhibitions and events and is owned by the charity The Bulldog Trust.",
+   "end": "2027-04-18",
+   "fetched": "2026-12-14",
+   "image": "https://twotempleplace.org/wp-content/uploads/2017/12/TTP-logo.png",
+   "precision": "day",
+   "start": "2027-01-23",
+   "title": "Gathering Rest"
+  },
+  "https://wattsgallery.org.uk/exhibitions/collection-exhibition": {
+   "artist": null,
+   "canonical": null,
+   "date_text": null,
+   "description": "Discover Watts Gallery's permanent collection exhibition",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://watts-gall.transforms.svdcdn.com/production/Collections/G-F-Watts/COMWG.178-Evening-Landscape.jpg?w=1200&h=628&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.4371&fp-y=0.688&dm=1653468953&s=5bf6869ea66461b9310a80193b192cd4",
+   "precision": null,
+   "start": null,
+   "title": "Watts Gallery"
+  },
+  "https://wattsgallery.org.uk/exhibitions/william-morris-the-art-of-wallpaper": {
+   "artist": null,
+   "canonical": null,
+   "date_text": null,
+   "description": "Explore The Art of Wallpaper: Morris & Co. at Watts Gallery, Surrey - a major William Morris exhibition running May 2026 to January 2027. Book tickets now.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://watts-gall.transforms.svdcdn.com/production/Art/Exhibitions/William-Morris/DCMW216818_zoom.jpg?w=1200&h=628&q=100&auto=format&fit=crop&dm=1781178426&s=4d87778527d5f06f6afbbe8d677d6aad",
+   "precision": null,
+   "start": null,
+   "title": "Watts Gallery"
+  },
+  "https://www.ashmolean.org/exhibition/aphrodite-the-making-of-a-goddess": {
+   "artist": null,
+   "canonical": "https://www.ashmolean.org/exhibition/aphrodite-the-making-of-a-goddess",
+   "date_text": "8 Oct 2026 – 11 Apr 2027",
+   "description": "Step into the world of Aphrodite, the Greek goddess of love, beauty, and desire, in this major exhibition opening 8 Oct 2026.",
+   "end": "2027-04-11",
+   "fetched": "2026-12-14",
+   "image": "https://www.ashmolean.org/sites/default/files/ashmolean/images/media/aphrodite-headers-lelyvenus.jpg",
+   "precision": "day",
+   "start": "2026-10-08",
+   "title": "APHRODITE EXHIBITION"
+  },
+  "https://www.ashmolean.org/exhibition/ashmolean-now-garry-fabian-miller": {
+   "artist": null,
+   "canonical": "https://www.ashmolean.org/exhibition/ashmolean-now-garry-fabian-miller",
+   "date_text": "until 13 Jun 2027",
+   "description": "This contemporary exhibition presents work from photographer Garry Fabian Miller, one of the most progressive figures working today in art photography, set against the work of 19th-century painter Samuel Palmer.",
+   "end": "2027-06-13",
+   "fetched": "2026-12-14",
+   "image": "https://www.ashmolean.org/sites/default/files/ashmolean/images/media/shadow-moon-fabian_ex33.033_2023_shadow-moon_1000px-wide.jpg",
+   "precision": "day",
+   "start": null,
+   "title": "ASHMOLEAN NOW: GARRY FABIAN MILLER"
+  },
+  "https://www.ashmolean.org/exhibition/sisters-brothers-others-nationality-and-20th-century-chinese-art": {
+   "artist": null,
+   "canonical": "https://www.ashmolean.org/exhibition/sisters-brothers-others-nationality-and-20th-century-chinese-art",
+   "date_text": "11 Jul 2026 – 7 Mar 2027",
+   "description": "This free exhibition explores modern art depictions of national identity and ethnic differences in the People's Republic of China.",
+   "end": "2027-03-07",
+   "fetched": "2026-12-14",
+   "image": "https://www.ashmolean.org/sites/default/files/ashmolean/images/event/brother_sister_other_1284px.jpg",
+   "precision": "day",
+   "start": "2026-07-11",
+   "title": "SISTERS, BROTHERS, OTHERS: NATIONALITY AND 20TH-CENTURY CHINESE ART"
+  },
+  "https://www.barbican.org.uk/whats-on/2025/event/concrete-and-clay-archiving-the-barbican": {
+   "artist": null,
+   "canonical": "https://www.barbican.org.uk/whats-on/2025/event/concrete-and-clay-archiving-the-barbican",
+   "date_text": "Mon 10 Feb 2025 — Fri 1 Jan 2027",
+   "description": "This free installation invites visitors to orient themselves in the buildings and their complex, fascinating histories in an exciting new display at the heart of the Barbican’s Foyers.",
+   "end": "2027-01-01",
+   "fetched": "2026-12-14",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2023-04/DSC_2433%20%281%29.jpg.avif?itok=Pm7ykw-0",
+   "precision": "day",
+   "start": "2025-02-10",
+   "title": "Concrete and Clay"
+  },
+  "https://www.barbican.org.uk/whats-on/2026/event/robert-ryman-the-real-thing": {
+   "artist": null,
+   "canonical": "https://www.barbican.org.uk/whats-on/2026/event/robert-ryman-the-real-thing",
+   "date_text": "Fri 9 Oct 2026 — Sun 28 Feb 2027",
+   "description": "‘You have to see the real thing… seeing a real painting is the only way to do it.’",
+   "end": "2027-02-28",
+   "fetched": "2026-12-14",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/12.%20Robert%20Ryman%20The%20Real%20Thing%2C%20Installation%20view%2C%20Barbican%20Art%20Gallery.%20%28c%29%20Thomas%20Adank%20and%20Barbican%20Centre.jpg.avif?itok=nHRN-BLe",
+   "precision": "day",
+   "start": "2026-10-09",
+   "title": "Robert Ryman"
+  },
+  "https://www.barbican.org.uk/whats-on/2026/event/yuko-mohri-in-concert": {
+   "artist": null,
+   "canonical": "https://www.barbican.org.uk/whats-on/2026/event/yuko-mohri-in-concert",
+   "date_text": "Thu 1 Oct 2026 — Sun 24 Jan 2027",
+   "description": "Japanese artist Yuko Mohri transforms The Curve with a new site-responsive commission exploring states of flux and acts of repair via light, sound and kinetic sculpture featuring Barbican objects.",
+   "end": "2027-01-24",
+   "fetched": "2026-12-14",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/14..jpg.avif?itok=b8prZLDL",
+   "precision": "day",
+   "start": "2026-10-01",
+   "title": "Yuko Mohri: In Concert"
+  },
+  "https://www.barbican.org.uk/whats-on/2027/event/characters-of-fashion": {
+   "artist": null,
+   "canonical": "https://www.barbican.org.uk/whats-on/2027/event/characters-of-fashion",
+   "date_text": "Thu 15 Apr — Sun 29 Aug 2027",
+   "description": "Exploring the poetic and prolific dialogue between fashion and literature, in which previously unexplored facets of the intimate lives of authors and their characters come to life.",
+   "end": "2027-08-29",
+   "fetched": "2026-12-14",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/02.%20Characters%20of%20Fashion_0.jpg.avif?itok=-7CocueT",
+   "precision": "day",
+   "start": "2027-04-15",
+   "title": "Characters of Fashion"
+  },
+  "https://www.barbican.org.uk/whats-on/2027/event/dayanita-singh": {
+   "artist": null,
+   "canonical": "https://www.barbican.org.uk/whats-on/2027/event/dayanita-singh",
+   "date_text": "Wed 10 Mar — Sun 23 May 2027",
+   "description": "The photographer transforms The Curve into a shifting landscape of images, reflecting the impact of Indian classical music on her pioneering artistic practice.",
+   "end": "2027-05-23",
+   "fetched": "2026-12-14",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Ustad%20Museum.jpg.avif?itok=FjBvGXdn",
+   "precision": "day",
+   "start": "2027-03-10",
+   "title": "Dayanita Singh"
+  },
+  "https://www.barbican.org.uk/whats-on/2027/event/uprising-in-the-wake": {
+   "artist": null,
+   "canonical": "https://www.barbican.org.uk/whats-on/2027/event/uprising-in-the-wake",
+   "date_text": "Mon 25 Jan — Mon 3 May 2027",
+   "description": "Photography, archival material and sound trace the histories at the heart of the Black British story and London as a site of agitation, solidarity, resistance and collective action.",
+   "end": "2027-05-03",
+   "fetched": "2026-12-14",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-10/Copy%20of%20BLM4.jpg.avif?itok=BPAnev4l",
+   "precision": "day",
+   "start": "2027-01-25",
+   "title": "Uprising in the Wake"
+  },
+  "https://www.charleston.org.uk/exhibition/act-ii/": {
+   "artist": null,
+   "canonical": "https://www.charleston.org.uk/exhibition/act-ii/",
+   "date_text": null,
+   "description": "Presented alongside ‘Bloomsbury and the Stage’, ‘Act II’ brings together contemporary artists drawn to performance, theatre and dance.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.charleston.org.uk/wp-content/uploads/2026/12/Senga-Nengudi-Performance-Piece-1977-silver-gelatin-prints-triptych-photographer-Harmon-Outlaw-scaled-e1796253914786-1200x665.png",
+   "precision": null,
+   "start": null,
+   "title": "Charleston"
+  },
+  "https://www.charleston.org.uk/exhibition/bloomsbury__the_stage/": {
+   "artist": null,
+   "canonical": "https://www.charleston.org.uk/exhibition/bloomsbury__the_stage/",
+   "date_text": null,
+   "description": "Explore how the stage shaped the Bloomsbury group, and how they shaped it in turn.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.charleston.org.uk/wp-content/uploads/2026/12/TateImages_M00376_HighRes-1-915x1200.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Charleston"
+  },
+  "https://www.charleston.org.uk/exhibition/ethel-sands/": {
+   "artist": null,
+   "canonical": "https://www.charleston.org.uk/exhibition/ethel-sands/",
+   "date_text": null,
+   "description": "Explore this first major retrospective of Ethel Sands and her circle, restoring her place in British modern art.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.charleston.org.uk/wp-content/uploads/2026/12/sands-7.jpeg",
+   "precision": null,
+   "start": null,
+   "title": "Charleston"
+  },
+  "https://www.charleston.org.uk/exhibition/hayley-barker/": {
+   "artist": null,
+   "canonical": "https://www.charleston.org.uk/exhibition/hayley-barker/",
+   "date_text": null,
+   "description": "Barker joins Bell and Grant in a line of artists making work in response to Charleston as a place and a home.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.charleston.org.uk/wp-content/uploads/2026/12/Hayley-Barker_Monets-Water-Lilies_2025_08_06_BARKER77075_Photo-Paul-Salveson_PRESS-scaled-e1796224721490-971x1200.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Charleston"
+  },
+  "https://www.charleston.org.uk/exhibition/mad-bloomsbury/": {
+   "artist": null,
+   "canonical": "https://www.charleston.org.uk/exhibition/mad-bloomsbury/",
+   "date_text": null,
+   "description": "Re-examine forgotten and familiar Bloomsbury histories through the lenses of disability, neurodiversity and lived experience in this exhibition",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.charleston.org.uk/wp-content/uploads/2026/07/TateImages_M06852_HighRes-900x1200.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Charleston"
+  },
+  "https://www.charleston.org.uk/exhibition/olivia-sterling/": {
+   "artist": null,
+   "canonical": "https://www.charleston.org.uk/exhibition/olivia-sterling/",
+   "date_text": null,
+   "description": "Responding to Charleston's history, contemporary artist Olivia Sterling's paintings turn a vivid, often playful eye on race, class, gender and domestic life.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.charleston.org.uk/wp-content/uploads/2026/07/DSCF8471-1200x500.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Charleston"
+  },
+  "https://www.charleston.org.uk/exhibition/on-being-ill-3/": {
+   "artist": null,
+   "canonical": "https://www.charleston.org.uk/exhibition/on-being-ill-3/",
+   "date_text": null,
+   "description": "Explore modern and contemporary responses to Virginia Woolf's seminal essay 'On Being Ill' published 100 years ago this year.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.charleston.org.uk/wp-content/uploads/2026/10/LF17-scaled-e1793791317474-1200x1196.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Charleston"
+  },
+  "https://www.charleston.org.uk/exhibition/quentin-bell/": {
+   "artist": null,
+   "canonical": "https://www.charleston.org.uk/exhibition/quentin-bell/",
+   "date_text": null,
+   "description": "The first major exhibition dedicated to Quentin Bell (1910–1996) in almost 30 years, bringing together over 100 works in ceramics, sculpture, works on paper and painted objects.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.charleston.org.uk/wp-content/uploads/2026/07/Untitled-design-6.png",
+   "precision": null,
+   "start": null,
+   "title": "Charleston"
+  },
+  "https://www.charleston.org.uk/exhibition/reimagined-paths/": {
+   "artist": null,
+   "canonical": "https://www.charleston.org.uk/exhibition/reimagined-paths/",
+   "date_text": null,
+   "description": "This exhibition brings together work by a collective of young queer artists aged 18–25 in partnership with the South Downs National Park Authority.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.charleston.org.uk/wp-content/uploads/2026/11/IMG_1208-900x1200.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Charleston"
+  },
+  "https://www.comptonverney.org.uk/whats-on/canalettos-pleasure-gardens-polite-society-hidden-scandal/": {
+   "artist": null,
+   "canonical": "https://www.comptonverney.org.uk/whats-on/canalettos-pleasure-gardens-polite-society-hidden-scandal/",
+   "date_text": "Saturday 25 September 2027 – Sunday 20 February 2028",
+   "description": "With 120 acres of art, nature, and creativity Compton Verney is an extraordinary place to visit; inspiration and imagination, outside and in.",
+   "end": "2028-02-20",
+   "fetched": "2026-12-14",
+   "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
+   "precision": "day",
+   "start": "2027-09-25",
+   "title": "Canaletto’s Pleasure Gardens: Polite Society, Hidden Scandal"
+  },
+  "https://www.comptonverney.org.uk/whats-on/carla-accardi/": {
+   "artist": null,
+   "canonical": "https://www.comptonverney.org.uk/whats-on/carla-accardi/",
+   "date_text": "Saturday 23 January – Sunday 13 June 2027",
+   "description": "With 120 acres of art, nature, and creativity Compton Verney is an extraordinary place to visit; inspiration and imagination, outside and in.",
+   "end": "2027-06-13",
+   "fetched": "2026-12-14",
+   "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
+   "precision": "day",
+   "start": "2027-01-23",
+   "title": "Carla Accardi: Abstraction and Activism"
+  },
+  "https://www.comptonverney.org.uk/whats-on/enid-marx/": {
+   "artist": null,
+   "canonical": "https://www.comptonverney.org.uk/whats-on/enid-marx/",
+   "date_text": "Saturday 18 July 2026 – Sunday 3 January 2027",
+   "description": "Explore the bold patterns of Enid Marx and her creative community in this major exhibition of modern British design at Compton Verney.",
+   "end": "2027-01-03",
+   "fetched": "2026-12-14",
+   "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
+   "precision": "day",
+   "start": "2026-07-18",
+   "title": "The Pattern of Life: Enid Marx and Modern British Design"
+  },
+  "https://www.comptonverney.org.uk/whats-on/eve-arnold-the-world-through-her-lens/": {
+   "artist": null,
+   "canonical": "https://www.comptonverney.org.uk/whats-on/eve-arnold-the-world-through-her-lens/",
+   "date_text": "Saturday 13 March – Sunday 5 September 2027",
+   "description": "With 120 acres of art, nature, and creativity Compton Verney is an extraordinary place to visit; inspiration and imagination, outside and in.",
+   "end": "2027-09-05",
+   "fetched": "2026-12-14",
+   "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
+   "precision": "day",
+   "start": "2027-03-13",
+   "title": "Eve Arnold: The World Through Her Lens"
+  },
+  "https://www.comptonverney.org.uk/whats-on/raqib-shaw/": {
+   "artist": null,
+   "canonical": "https://www.comptonverney.org.uk/whats-on/raqib-shaw/",
+   "date_text": "Saturday 19 September 2026 – Sunday 21 February 2027",
+   "description": "With 120 acres of art, nature, and creativity Compton Verney is an extraordinary place to visit; inspiration and imagination, outside and in.",
+   "end": "2027-02-21",
+   "fetched": "2026-12-14",
+   "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
+   "precision": "day",
+   "start": "2026-09-19",
+   "title": "Raqib Shaw: night sonnets"
+  },
+  "https://www.comptonverney.org.uk/whats-on/returning-currents-a-ritual-for-many-futures/": {
+   "artist": null,
+   "canonical": "https://www.comptonverney.org.uk/whats-on/returning-currents-a-ritual-for-many-futures/",
+   "date_text": "Wed 13 Jan - Sun 28 Feb 2027",
+   "description": "An immersive, interactive installation featuring new interpretations of traditional folk rituals in Warwickshire",
+   "end": "2027-02-28",
+   "fetched": "2026-12-14",
+   "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
+   "precision": "day",
+   "start": "2027-01-13",
+   "title": "Returning Currents A Ritual for Many Futures"
+  },
+  "https://www.comptonverney.org.uk/whats-on/the-mystical-world-of-joan-miro/": {
+   "artist": null,
+   "canonical": "https://www.comptonverney.org.uk/whats-on/the-mystical-world-of-joan-miro/",
+   "date_text": "Saturday 3 July 2027 – Sunday 9 January 2028",
+   "description": "With 120 acres of art, nature, and creativity Compton Verney is an extraordinary place to visit; inspiration and imagination, outside and in.",
+   "end": "2028-01-09",
+   "fetched": "2026-12-14",
+   "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
+   "precision": "day",
+   "start": "2027-07-03",
+   "title": "The Mystical World of Joan Miró"
+  },
+  "https://www.comptonverney.org.uk/whats-on/two-women-wearing-cosmetic-patches/": {
+   "artist": null,
+   "canonical": "https://www.comptonverney.org.uk/whats-on/two-women-wearing-cosmetic-patches/",
+   "date_text": "From Thursday 21 November 2024",
+   "description": "With 120 acres of art, nature, and creativity Compton Verney is an extraordinary place to visit; inspiration and imagination, outside and in.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
+   "precision": "day",
+   "start": "2024-11-21",
+   "title": "Two Women Wearing Cosmetic Patches"
+  },
+  "https://www.dlwp.com/event/light-play/": {
+   "artist": null,
+   "canonical": "https://www.dlwp.com/event/light-play/",
+   "date_text": "Wednesday 2 December 2026 – Thursday 24 December 2026",
+   "description": null,
+   "end": "2026-12-24",
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": "day",
+   "start": "2026-12-02",
+   "title": "Creative Sidley presents: Light Play Exhibition at the Sidley Hub"
+  },
+  "https://www.dlwp.com/exhibition/gordon-matta-clark-discrete-violations/": {
+   "artist": null,
+   "canonical": "https://www.dlwp.com/exhibition/gordon-matta-clark-discrete-violations/",
+   "date_text": "Saturday 10 October 2026 – Sunday 21 February 2027",
+   "description": null,
+   "end": "2027-02-21",
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": "day",
+   "start": "2026-10-10",
+   "title": "Exhibition Gordon Matta-Clark: Discrete Violations First floor gallery"
+  },
+  "https://www.dlwp.com/exhibition/prem-sahib/": {
+   "artist": null,
+   "canonical": "https://www.dlwp.com/exhibition/prem-sahib/",
+   "date_text": "Saturday 10 October 2026 – Sunday 21 February 2027",
+   "description": null,
+   "end": "2027-02-21",
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": "day",
+   "start": "2026-10-10",
+   "title": "Exhibition Prem Sahib: Chamber Ground floor gallery"
+  },
+  "https://www.dlwp.com/exhibition/tschabalala-self-seated/": {
+   "artist": null,
+   "canonical": "https://www.dlwp.com/exhibition/tschabalala-self-seated/",
+   "date_text": "Wednesday 19 April 2023 – Wednesday 31 March 2027",
+   "description": null,
+   "end": "2027-03-31",
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": "day",
+   "start": "2023-04-19",
+   "title": "DLWP Lawns Tschabalala Self: Seated"
+  },
+  "https://www.estorickcollection.com/exhibitions/tino-stefanoni-between-vision-and-memory": {
+   "artist": null,
+   "canonical": null,
+   "date_text": null,
+   "description": null,
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": null,
+   "start": null,
+   "title": "Tino Stefanoni: Between Vision and Memory"
+  },
+  "https://www.estorickcollection.com/exhibitions/wanda-and-marion-wulz-avant-garde-photography-in-20th-century-italy": {
+   "artist": null,
+   "canonical": null,
+   "date_text": null,
+   "description": null,
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": null,
+   "start": null,
+   "title": "Wanda and Marion Wulz: Avant-garde Photography in 20th-Century Italy"
+  },
+  "https://www.hastingscontemporary.org/events/edge/": {
+   "artist": null,
+   "canonical": "https://www.hastingscontemporary.org/events/edge/",
+   "date_text": "26 September 2026 - 11 April 2027",
+   "description": "The edge is a place where terrestrial and marine systems meet: where rivers transport the materials and histories of the...",
+   "end": "2027-04-11",
+   "fetched": "2026-12-14",
+   "image": "https://www.hastingscontemporary.org/wp-content/uploads/2026/01/2_AG-Sand-edge_compressed-scaled.jpg",
+   "precision": "day",
+   "start": "2026-09-26",
+   "title": "Edge"
+  },
+  "https://www.hastingscontemporary.org/events/miroslava-vecerova/": {
+   "artist": null,
+   "canonical": "https://www.hastingscontemporary.org/events/miroslava-vecerova/",
+   "date_text": "11 November 2026 - 3 January 2027",
+   "description": "Born in Prague and based in St Leonards, Miroslava Večeřová works across sculpture, drawing, performance, installation and film. Moving fluidly...",
+   "end": "2027-01-03",
+   "fetched": "2026-12-14",
+   "image": "https://www.hastingscontemporary.org/wp-content/uploads/2026/10/AMICIS1.jpg",
+   "precision": "day",
+   "start": "2026-11-11",
+   "title": "Večeřová"
+  },
+  "https://www.ikon-gallery.org/exhibition/angelina-may-davis-model-england": {
+   "artist": null,
+   "canonical": "https://www.ikon-gallery.org/exhibition/angelina-may-davis-model-england/",
+   "date_text": null,
+   "description": "Ikon presents the institutional debut of Birmingham-based artist Angelina May Davis. Featuring work produced since 2020, alongside new commissions, Mo",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Angelina May Davis"
+  },
+  "https://www.ikon-gallery.org/exhibition/angels-and-mara": {
+   "artist": null,
+   "canonical": "https://www.ikon-gallery.org/exhibition/angels-and-mara/",
+   "date_text": "29 October – 28 February 2027",
+   "description": "Melanie Pocock, Artistic Director (Exhibitions) at Ikon Gallery, is part of the curatorial team for the 5th edition of the Bangkok Art Biennale (BAB).",
+   "end": "2027-02-28",
+   "fetched": "2026-12-14",
+   "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
+   "precision": "day",
+   "start": "2026-10-29",
+   "title": "BANGKOK ART BIENNALE"
+  },
+  "https://www.ikon-gallery.org/exhibition/balraj-khanna": {
+   "artist": null,
+   "canonical": "https://www.ikon-gallery.org/exhibition/balraj-khanna/",
+   "date_text": null,
+   "description": "Ikon presents Lines of Flight, the first major survey exhibition of British–Indian artist Balraj Khanna (1939–2024), bringing together 40 paintings ma",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Balraj Khanna"
+  },
+  "https://www.ikon-gallery.org/exhibition/robert-zhao-renhui-a-gorani-from-hydropotes-in-%e7%8d%90": {
+   "artist": null,
+   "canonical": "https://www.ikon-gallery.org/exhibition/robert-zhao-renhui-a-gorani-from-hydropotes-in-獐/",
+   "date_text": null,
+   "description": "Building on research developed during the artist’s residency at Wigwell Lodge, Derbyshire — supported by Ikon and The Ampersand Foundation — A Gorani,",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Robert Zhao Renhui"
+  },
+  "https://www.ikon-gallery.org/exhibition/sunil-gupta-life-with-a-camera-1970-now": {
+   "artist": null,
+   "canonical": "https://www.ikon-gallery.org/exhibition/sunil-gupta-life-with-a-camera-1970-now/",
+   "date_text": "29 September 2027 – 16 January 2028",
+   "description": "This major survey exhibition by Sunil Gupta (b. 1953, New Delhi) charts his significant contribution to contemporary photography. Life with a Camera:",
+   "end": "2028-01-16",
+   "fetched": "2026-12-14",
+   "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
+   "precision": "day",
+   "start": "2027-09-29",
+   "title": "Sunil Gupta"
+  },
+  "https://www.ikon-gallery.org/exhibition/vg-award-2027": {
+   "artist": null,
+   "canonical": "https://www.ikon-gallery.org/exhibition/vg-award-2027/",
+   "date_text": "23 June – 5 September 2027",
+   "description": "Ikon is honoured to present the VG Award 2027. This major group exhibition platforms a curated selection of work by Midlands-based artists shortlisted",
+   "end": "2027-09-05",
+   "fetched": "2026-12-14",
+   "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
+   "precision": "day",
+   "start": "2027-06-23",
+   "title": "VG AWARD 2027"
+  },
+  "https://www.modernartoxford.org.uk/whats-on/mike-nelson-double-negative-the-clown": {
+   "artist": null,
+   "canonical": "https://www.modernartoxford.org.uk/whats-on/mike-nelson-double-negative-the-clown",
+   "date_text": "3 October 2026 - 11 April 2027",
+   "description": "Mike Nelson returns to Modern Art Oxford with a bold new exhibition reflecting on Triple Bluff Canyon and 22 years of personal, political and cultural change.",
+   "end": "2027-04-11",
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": "day",
+   "start": "2026-10-03",
+   "title": "Mike Nelson: Double Negative (The Clown)"
+  },
+  "https://www.modernartoxford.org.uk/whats-on/vital-commons-practice-s-for-uncertain-times": {
+   "artist": null,
+   "canonical": "https://www.modernartoxford.org.uk/whats-on/vital-commons-practice-s-for-uncertain-times",
+   "date_text": "5 December 2026 - 21 March 2027",
+   "description": "Vital Commons is a new exhibition in Modern Art Oxford's Ground Floor. Three collectives explore how coming together can help us embrace uncertainty and complexity?",
+   "end": "2027-03-21",
+   "fetched": "2026-12-14",
+   "image": null,
+   "precision": "day",
+   "start": "2026-12-05",
+   "title": "Vital Commons: Practice/s for Uncertain Times"
+  },
+  "https://www.nationalgallery.org.uk/exhibitions/catharina-van-hemessen": {
+   "artist": null,
+   "canonical": "https://www.nationalgallery.org.uk/exhibitions/catharina-van-hemessen",
+   "date_text": null,
+   "description": "Meet the Renaissance artist who painted herself into history",
+   "end": "2027-05-30",
+   "fetched": "2026-12-14",
+   "image": "https://www.nationalgallery.org.uk/media/gyznvlvp/catharina-van-hemessen-ng4732-detail-01-exhibition-hero-slideshow-phase-2-2000x1000.jpg?cc=0.11718146923668558,0.008011934804283482,0.16208301453826054,0.023925321947119233&amp;width=800&amp;height=800&amp;v=1dd76aa07fea630",
+   "precision": "day",
+   "start": "2027-03-04",
+   "title": "Catharina van Hemessen: Signature Works"
+  },
+  "https://www.nationalgallery.org.uk/exhibitions/collected": {
+   "artist": null,
+   "canonical": "https://www.nationalgallery.org.uk/exhibitions/collected",
+   "date_text": null,
+   "description": "Discover a treasure trove of rare and remarkable art at the National Gallery's 2027 exhibition, 'Collected'",
+   "end": "2027-09-05",
+   "fetched": "2026-12-14",
+   "image": "https://www.nationalgallery.org.uk/media/gq4banab/collected-square-exhibition-listing-square-phase-1-800-x-800.jpg?width=800&amp;height=800&amp;v=1dd5cab78986840",
+   "precision": "day",
+   "start": "2027-05-22",
+   "title": "Collected"
+  },
+  "https://www.nationalgallery.org.uk/exhibitions/frankenthaler-and-bassano": {
+   "artist": null,
+   "canonical": "https://www.nationalgallery.org.uk/exhibitions/frankenthaler-and-bassano",
+   "date_text": null,
+   "description": "Admire the work of two pioneering artists separated by 400 years, but united by the limitless possibilities of paint.",
+   "end": "2027-09-05",
+   "fetched": "2026-12-14",
+   "image": "https://www.nationalgallery.org.uk/media/wxgdm3hb/exhibition-listing-square-frankenthaler-frankenthaler-001112-800x800.jpg?width=800&amp;height=800&amp;v=1dd5598834351c0",
+   "precision": "day",
+   "start": "2027-06-17",
+   "title": "Frankenthaler and Bassano"
+  },
+  "https://www.nationalgallery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918": {
+   "artist": null,
+   "canonical": "https://www.nationalgallery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918",
+   "date_text": null,
+   "description": "See 50 German Expressionist works from all over the world and uncover an alternative story of art.",
+   "end": "2027-08-01",
+   "fetched": "2026-12-14",
+   "image": "https://www.nationalgallery.org.uk/media/i3oba0p5/german-expressionism-x12754-exhibition-hero-slideshow-phase-1-2000x1000.jpg?cc=0.04485223032878826,-0.0036529122966609587,0.21100918192260315,0.0036529122966609587&amp;width=800&amp;height=800&amp;v=1dd76877f7b4330",
+   "precision": "day",
+   "start": "2027-03-18",
+   "title": "German Expressionism: Modern Painting 1900–1918"
+  },
+  "https://www.nationalgallery.org.uk/exhibitions/piero-della-francesca": {
+   "artist": null,
+   "canonical": "https://www.nationalgallery.org.uk/exhibitions/piero-della-francesca",
+   "date_text": null,
+   "description": "Let Piero draw you in. Artist and scientist, the Italian Renaissance painter Piero della Francesca changed the way we see.",
+   "end": "2028-01-30",
+   "fetched": "2026-12-14",
+   "image": "https://www.nationalgallery.org.uk/media/jakhjeu1/piero-della-francesca-exhibition-listing-square-phase-1-600-x-600.jpg?width=800&amp;height=800&amp;v=1dd62cc78abfa50",
+   "precision": "day",
+   "start": "2027-10-02",
+   "title": "Piero della Francesca"
+  },
+  "https://www.nationalgallery.org.uk/exhibitions/renoir-and-love": {
+   "artist": null,
+   "canonical": "https://www.nationalgallery.org.uk/exhibitions/renoir-and-love",
+   "date_text": null,
+   "description": "Discover Renoir’s gift for showing love, friendship, and everyday emotion in this Impressionist exhibition.",
+   "end": "2027-01-31",
+   "fetched": "2026-12-14",
+   "image": "https://www.nationalgallery.org.uk/media/piomihjm/renoir-exhibition-sc383167-hero-slideshow-phase-2-2000x1000.jpg?cc=0.2500080474962532,0,0.24999195250374678,0&amp;width=800&amp;height=800&amp;v=1dd75e6633bbc50",
+   "precision": "day",
+   "start": "2026-10-03",
+   "title": "Renoir and Love"
+  },
+  "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits": {
+   "artist": null,
+   "canonical": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits",
+   "date_text": null,
+   "description": "For the first time in history, see all of Jan van Eyck’s portraits together. Only once, only at the National Gallery.",
+   "end": "2027-04-11",
+   "fetched": "2026-12-14",
+   "image": "https://www.nationalgallery.org.uk/media/lt0hqug1/van-eyck-ng0222-exhibition-hero-slideshow-phase-2-2000x1000.jpg?cc=0.08538107676048802,-0.0036529122966609587,0.164618923239512,0.0036529122966609587&amp;width=800&amp;height=800&amp;v=1dd76838acae910",
+   "precision": "day",
+   "start": "2026-11-21",
+   "title": "Van Eyck: The Portraits"
+  },
+  "https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation": {
+   "artist": null,
+   "canonical": "https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation",
+   "date_text": null,
+   "description": "From Philadelphia to Gloucestershire, hear the story of a great American artist and his finest painting.",
+   "end": "2027-02-07",
+   "fetched": "2026-12-14",
+   "image": "https://www.nationalgallery.org.uk/media/mr5f1vw1/yinka-exhibition-ngc-39849-v2-hero-slideshow-2000x1000.jpg?cc=0.15624014640627573,0.06413332894761653,0.5403613345848974,0.3290696330347297&amp;width=800&amp;height=800&amp;v=1dd768e4ab71910",
+   "precision": "day",
+   "start": "2026-10-15",
+   "title": "Yinka Shonibare and Thomas Gainsborough: A Conversation"
+  },
+  "https://www.royalacademy.org.uk/exhibition/painting-the-french-riviera": {
+   "artist": null,
+   "canonical": null,
+   "date_text": "2 October 2026 - 31 January 2027",
+   "description": "The story of how the Côte d'Azur dazzled modern art's great innovators.",
+   "end": "2027-01-31",
+   "fetched": "2026-12-14",
+   "image": "https://cdn.royalacademy.org.uk/images/00tadbg01g6et9i2.jpg?width=800&ratio=4:3&format=auto",
+   "precision": "day",
+   "start": "2026-10-02",
+   "title": "Main navigation"
+  },
+  "https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london": {
+   "artist": null,
+   "canonical": null,
+   "date_text": "21 November 2026 - 14 March 2027",
+   "description": "In the late 1930s, Peggy Guggenheim launched an art gallery in Mayfair that shocked the conservative tastes of the British art establishment. This exhibition revisits the gallery that helped redefine London’s contemporary art scene.",
+   "end": "2027-03-14",
+   "fetched": "2026-12-14",
+   "image": "https://cdn.royalacademy.org.uk/images/00tadbpgz65wqiib.jpg?width=800&ratio=4:3&format=auto",
+   "precision": "day",
+   "start": "2026-11-21",
+   "title": "Main navigation"
+  },
+  "https://www.royalacademy.org.uk/exhibition/raschools-show-sequence": {
+   "artist": null,
+   "canonical": null,
+   "date_text": "20 November 2026 - 10 January 2027",
+   "description": "An exhibition of work by RA Schools students Woodsy Bransfield, Seren Metcalfe, Joshua Clague and Elliot Jeffries.",
+   "end": "2027-01-10",
+   "fetched": "2026-12-14",
+   "image": "https://cdn.royalacademy.org.uk/images/mwovrxh51xunju0pge.jpg?width=800&ratio=4:3&format=auto",
+   "precision": "day",
+   "start": "2026-11-20",
+   "title": "Main navigation"
+  },
+  "https://www.royalacademy.org.uk/exhibition/rembrandt": {
+   "artist": null,
+   "canonical": null,
+   "date_text": "9 April - 19 September 2027",
+   "description": "Rembrandt's rule-breaking experiments changed printmaking forever. Printmaking returned the favour by liberating Rembrandt's art.",
+   "end": "2027-09-19",
+   "fetched": "2026-12-14",
+   "image": "https://cdn.royalacademy.org.uk/images/mowtxgru5f50youlm.jpg?width=800&ratio=4:3&format=auto",
+   "precision": "day",
+   "start": "2027-04-09",
+   "title": "Main navigation"
+  },
+  "https://www.royalacademy.org.uk/exhibition/young-artists-summer-show-2027": {
+   "artist": null,
+   "canonical": null,
+   "date_text": "13 July - 29 August 2027",
+   "description": "The Young Artists' Summer Show is an exciting opportunity for students aged 4–18 across the UK to exhibit their artwork online and at the Royal Academy of Arts.",
+   "end": "2027-08-29",
+   "fetched": "2026-12-14",
+   "image": "https://cdn.royalacademy.org.uk/images/mrma0q5y1fxgjao71.jpg?width=800&ratio=4:3&format=auto",
+   "precision": "day",
+   "start": "2027-07-13",
+   "title": "Main navigation"
+  },
+  "https://www.saatchigallery.com/exhibition/beyond-the-streets": {
+   "artist": null,
+   "canonical": "https://www.saatchigallery.com/exhibition/beyond-the-streets",
+   "date_text": "11 November 2026 - 5 May 2027",
+   "description": "Saatchi Gallery » BEYOND THE STREETS 11 November 2026 - 5 May 2027 » BEYOND THE STREETS returns with an all-new exhibition, bringing together new, historic and previously unseen works by leading figures in international street culture. Spanning more than ten rooms and bringing together over 100 international creators, the exhibition features paintings, sculptures, fashion, ephemera, large-scale installations, site-specific interventions, immersive environments, historic works, new commissions, rare archives, and interactive experiences.",
+   "end": "2027-05-05",
+   "fetched": "2026-12-14",
+   "image": "https://www.saatchigallery.com/wp-content/uploads/2023/01/saatchi-logo-black.jpg",
+   "precision": "day",
+   "start": "2026-11-11",
+   "title": "BEYOND THE STREETS"
+  },
+  "https://www.serpentinegalleries.org/whats-on/adrian-piper-im-this-space-selected-works-1967-2027/": {
+   "artist": null,
+   "canonical": "https://www.serpentinegalleries.org/whats-on/adrian-piper-im-this-space-selected-works-1967-2027/",
+   "date_text": null,
+   "description": "Experience Adrian Piper’s use of irony, humour and audience participation to challenge beliefs about the construction of race, gender and truth.",
+   "end": "2027-09-05",
+   "fetched": "2026-12-14",
+   "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/10/Piper2013TPTR_RulesOfTheGame3_REV-300dpi-1-1200x627.jpg",
+   "precision": "day",
+   "start": "2027-05-26",
+   "title": "Adrian Piper, I'm This Space: Selected Works 1967 - 2027"
+  },
+  "https://www.serpentinegalleries.org/whats-on/amar-kanwar-exhibition/": {
+   "artist": null,
+   "canonical": "https://www.serpentinegalleries.org/whats-on/amar-kanwar-exhibition/",
+   "date_text": null,
+   "description": "Slow down, look carefully and reflect. Visit Amar Kanwar's film exhibition at Serpentine North, bringing together new and existing works. A major solo exhibition by Amar Kanwar at Serpentine in London. Free to visit. This site-specific installation brings together new and existing films to transform Serpentine North into a meditative visual and sonic environment.",
+   "end": "2027-03-07",
+   "fetched": "2026-12-14",
+   "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2025/10/lr2-SaM-amar-kanwar-IMG_8453-AA-1200x627.jpg",
+   "precision": "day",
+   "start": "2026-09-23",
+   "title": "Amar Kanwar"
+  },
+  "https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ringing/": {
+   "artist": null,
+   "canonical": "https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ringing/",
+   "date_text": null,
+   "description": "Discover contemporary artist Justin Caguiat in his first major UK exhibition. Book now.",
+   "end": "2027-01-10",
+   "fetched": "2026-12-14",
+   "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/08/2026.10.06_Serp-Justin-Caguiat_003-w-1200x627.jpg",
+   "precision": "day",
+   "start": "2026-10-08",
+   "title": "Justin Caguiat: Change Ringing"
+  },
+  "https://www.serpentinegalleries.org/whats-on/lisa-brice/": {
+   "artist": null,
+   "canonical": "https://www.serpentinegalleries.org/whats-on/lisa-brice/",
+   "date_text": null,
+   "description": "Discover Lisa Brice’s new exhibition at Serpentine, bringing together new and existing paintings that challenge traditional representations of women in art history.",
+   "end": "2028-02-06",
+   "fetched": "2026-12-14",
+   "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/10/HQ29-LB22099P_TBC_2025_high_quality-1200x627.jpeg",
+   "precision": "day",
+   "start": "2027-10-08",
+   "title": "Lisa Brice"
+  },
+  "https://www.serpentinegalleries.org/whats-on/matt-copson/": {
+   "artist": null,
+   "canonical": "https://www.serpentinegalleries.org/whats-on/matt-copson/",
+   "date_text": null,
+   "description": "Step into Matt Copson’s first major solo exhibition in the UK at Serpentine North. Discover Copson’s celebrated work, spanning laser animation, sculpture, animatronics and sound.",
+   "end": "2027-08-22",
+   "fetched": "2026-12-14",
+   "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/10/83.Capture-decran-2021-07-16-a-17.12.12-1130x627.png",
+   "precision": "day",
+   "start": "2027-04-29",
+   "title": "Matt Copson"
+  },
+  "https://www.serpentinegalleries.org/whats-on/pierre-alechinksy/": {
+   "artist": null,
+   "canonical": "https://www.serpentinegalleries.org/whats-on/pierre-alechinksy/",
+   "date_text": null,
+   "description": "In celebration of a radical and experimental artist, this exhibition marks Pierre Alechinsky’s first major solo presentation at a UK public institution in over six decades.",
+   "end": "2027-04-18",
+   "fetched": "2026-12-14",
+   "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/09/9-Central-Park-1200x627.jpg",
+   "precision": "day",
+   "start": "2027-02-11",
+   "title": "Alechinsky: In Paperland"
+  },
+  "https://www.serpentinegalleries.org/whats-on/serpentine-x-the-flag-foundation-prize-gozo-yoshimasu/": {
+   "artist": null,
+   "canonical": "https://www.serpentinegalleries.org/whats-on/serpentine-x-the-flag-foundation-prize-gozo-yoshimasu/",
+   "date_text": null,
+   "description": "Celebrate Gozo Yoshimasu, the inaugural recipient of The FLAG Art Foundation Prize and one of Japan’s most radical and celebrated poets. Serpentine presents a major solo exhibition of Gozo Yoshimasu, one of Japan’s most radical and celebrated figures of poetry.",
+   "end": "2027-01-31",
+   "fetched": "2026-12-14",
+   "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/10/GY_W201A-1200x627.jpg",
+   "precision": "day",
+   "start": "2027-09-24",
+   "title": "Serpentine x The Flag Foundation Prize: Gozo Yoshimasu"
+  },
+  "https://www.southlondongallery.org/exhibitions/kang-seung-lee-weeds-of-cultivation/": {
+   "artist": null,
+   "canonical": "https://www.southlondongallery.org/exhibitions/kang-seung-lee-weeds-of-cultivation/",
+   "date_text": null,
+   "description": "Kang Seung Lee (b. 1978, Seoul) is an artist whose work engages with the lives and legacies of transnational queer figures",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.southlondongallery.org/wp-content/uploads/2026/10/South-London-Gallery-Kang-Seung-Lee-Low-Res-9.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Kang Seung Lee: Weeds of Cultivation 11 Dec 2026 - 28 Mar 2027"
+  },
+  "https://www.spikeisland.org.uk/programme/exhibitions/beverly-buchanan/": {
+   "artist": null,
+   "canonical": "https://www.spikeisland.org.uk/programme/exhibitions/beverly-buchanan/",
+   "date_text": null,
+   "description": "Spike Island presents the first survey of Beverly Buchanan’s (b.1940, Fuquay, NC; d.2015, Ann Arbor, MI) work in Europe.",
+   "end": "2026-12-14",
+   "fetched": "2026-12-14",
+   "image": "https://www.spikeisland.org.uk/wp-content/uploads/2026/01/260928_SI_10-a1-scaled.jpg",
+   "precision": "day",
+   "start": "2026-12-14",
+   "title": "Beverly Buchanan"
+  },
+  "https://www.spikeisland.org.uk/programme/exhibitions/british-art-show-10/": {
+   "artist": null,
+   "canonical": "https://www.spikeisland.org.uk/programme/exhibitions/british-art-show-10/",
+   "date_text": null,
+   "description": "Spike Island will host the British Art Show 10 (BAS10) as part of London's Hayward Gallery 75 year anniversary celebrations.",
+   "end": "2026-12-14",
+   "fetched": "2026-12-14",
+   "image": "https://www.spikeisland.org.uk/wp-content/uploads/2026/07/Installation-view-of-Jack-OBrien-‘The-Reward-at-Camden-Art-Centre-2024.-Photo_-Rob-Harris-1-scaled.jpg",
+   "precision": "day",
+   "start": "2026-12-14",
+   "title": "British Art Show 10"
+  },
+  "https://www.spikeisland.org.uk/programme/exhibitions/elif-saydam/": {
+   "artist": null,
+   "canonical": "https://www.spikeisland.org.uk/programme/exhibitions/elif-saydam/",
+   "date_text": null,
+   "description": "Spike Island presents the first exhibition by painter Elif Saydam (b. 1985) in the UK.",
+   "end": "2026-12-14",
+   "fetched": "2026-12-14",
+   "image": "https://www.spikeisland.org.uk/wp-content/uploads/2026/12/1440x961__0000s_0002_Saydam_option_06-1024x683.png",
+   "precision": "day",
+   "start": "2026-12-14",
+   "title": "Elif Saydam"
+  },
+  "https://www.spikeisland.org.uk/programme/exhibitions/nour-mobarak/": {
+   "artist": null,
+   "canonical": "https://www.spikeisland.org.uk/programme/exhibitions/nour-mobarak/",
+   "date_text": null,
+   "description": "Spike Island presents Nour Mobarak's institutional début in the UK, continuing her exploration of the gallery as a performative instrument.",
+   "end": "2026-12-14",
+   "fetched": "2026-12-14",
+   "image": "https://www.spikeisland.org.uk/wp-content/uploads/2026/12/NourMobarak_The-Renaissance-Society_Courtesy-the-artist-and-Sylvia-Kouvali-Photo-Rachel-Topham-1024x683.png",
+   "precision": "day",
+   "start": "2026-12-14",
+   "title": "Nour Mobarak"
+  },
+  "https://www.spikeisland.org.uk/programme/exhibitions/ozgur-kar/": {
+   "artist": null,
+   "canonical": "https://www.spikeisland.org.uk/programme/exhibitions/ozgur-kar/",
+   "date_text": null,
+   "description": "Spike Island presents Özgür Kar’s (b.1992) institutional solo debut in the UK, intertwining video, sculpture, animation and sound",
+   "end": "2026-12-14",
+   "fetched": "2026-12-14",
+   "image": "https://www.spikeisland.org.uk/wp-content/uploads/2026/01/Ozgur-Kar-at-Kunsthalle-Basel.-Photo-Philipp-Hanger-Kunsthalle-Basel-1024x683.png",
+   "precision": "day",
+   "start": "2026-12-14",
+   "title": "Özgür Kar"
+  },
+  "https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce": {
+   "ai": {
+    "artist": "Sonia Boyce",
+    "date_text": "26 March – 22 August 2027",
+    "end": "2027-08-22",
+    "is_exhibition": true,
+    "precision": "day",
+    "start": "2027-03-26",
+    "title": "Sonia Boyce"
+   },
+   "artist": null,
+   "canonical": "https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce",
+   "date_text": "26 March – 22 August 2027",
+   "description": null,
+   "end": "2027-08-22",
+   "fetched": "2026-12-14",
+   "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Sonia_Boyce_2027_programme_lead_image.width-600.jpg",
+   "precision": "day",
+   "start": "2027-03-26",
+   "title": "Sonia Boyce"
+  },
+  "https://www.tate.org.uk/whats-on/tate-britain/the-90s": {
+   "ai": {
+    "artist": null,
+    "date_text": null,
+    "end": null,
+    "is_exhibition": true,
+    "precision": "month",
+    "start": null,
+    "title": "The 90s: Art and Fashion"
+   },
+   "artist": null,
+   "canonical": "https://www.tate.org.uk/whats-on/tate-britain/the-90s",
+   "date_text": "8 October 2026 – 14 February 2027",
+   "description": null,
+   "end": "2027-02-14",
+   "fetched": "2026-12-14",
+   "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Juergen_Teller_Young_Pink_Kate_London_1998_Jue.width-600.jpg",
+   "precision": "day",
+   "start": "2026-10-08",
+   "title": "The 90 s : Art and Fashion"
+  },
+  "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant": {
+   "ai": {
+    "artist": "Vanessa Bell; Duncan Grant",
+    "date_text": "12 November 2026 – 11 April 2027",
+    "end": "2027-04-11",
+    "is_exhibition": true,
+    "precision": "day",
+    "start": "2026-11-12",
+    "title": "Vanessa Bell & Duncan Grant: Inside Bloomsbury"
+   },
+   "artist": null,
+   "canonical": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
+   "date_text": "12 November 2026 – 11 April 2027",
+   "description": null,
+   "end": "2027-04-11",
+   "fetched": "2026-12-14",
+   "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Tate_Website_-_VBDG_2.width-600.jpg",
+   "precision": "day",
+   "start": "2026-11-12",
+   "title": "Vanessa Bell & Duncan Grant Inside Bloomsbury"
+  },
+  "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta": {
+   "ai": {
+    "artist": "Ana Mendieta",
+    "date_text": null,
+    "end": null,
+    "is_exhibition": true,
+    "precision": "month",
+    "start": null,
+    "title": "Ana Mendieta"
+   },
+   "artist": null,
+   "canonical": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta",
+   "date_text": "14 July 2026 – 17 January 2027",
+   "description": null,
+   "end": "2027-01-17",
+   "fetched": "2026-12-14",
+   "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Ana_Mendieta_lead_img.width-600.jpg",
+   "precision": "day",
+   "start": "2026-07-14",
+   "title": "Ana Mendieta"
+  },
+  "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon": {
+   "ai": {
+    "artist": "Frida Kahlo",
+    "date_text": "2026",
+    "end": null,
+    "is_exhibition": true,
+    "precision": "month",
+    "start": null,
+    "title": "Frida: The Making of an Icon"
+   },
+   "artist": null,
+   "canonical": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
+   "date_text": null,
+   "description": null,
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Frida_Kahlo_lead.width-600.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Frida: The Making of an Icon"
+  },
+  "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc": {
+   "ai": {
+    "artist": "Julio Le Parc",
+    "date_text": null,
+    "end": null,
+    "is_exhibition": true,
+    "precision": "month",
+    "start": null,
+    "title": "Julio Le Parc"
+   },
+   "artist": null,
+   "canonical": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
+   "date_text": "8 June 2026 – 3 May 2027",
+   "description": null,
+   "end": "2027-05-03",
+   "fetched": "2026-12-14",
+   "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Julio_Le_Parc_Instability_19591991_Lent_by_the.width-600.jpg",
+   "precision": "day",
+   "start": "2026-06-08",
+   "title": "Julio Le Parc Light. Colour. Action."
+  },
+  "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic": {
+   "ai": {
+    "artist": null,
+    "date_text": null,
+    "end": null,
+    "is_exhibition": true,
+    "precision": "day",
+    "start": null,
+    "title": "Light and Magic"
+   },
+   "artist": null,
+   "canonical": "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic",
+   "date_text": "Spring 1942",
+   "description": null,
+   "end": "1942-05-31",
+   "fetched": "2026-12-14",
+   "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Fan_Ho_Smoky_World_ID_067_Light_and_Magic.width-600.jpg",
+   "precision": "season",
+   "start": "1942-03-01",
+   "title": "Light and Magic The Birth of Art Photography"
+  },
+  "https://www.thelightbox.org.uk/whats-on/ingram-collection-people-watching": {
+   "artist": null,
+   "canonical": "https://www.thelightbox.org.uk/whats-on/ingram-collection-people-watching",
+   "date_text": null,
+   "description": "Over a hundred years of British portraiture with The Ingram Collection and Lightbox Gallery",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.thelightbox.org.uk/lightbox_gallery.jpg",
+   "precision": null,
+   "start": null,
+   "title": "People Watching"
+  },
+  "https://www.thelightbox.org.uk/whats-on/ingram-prize-solo-show-2026": {
+   "artist": null,
+   "canonical": "https://www.thelightbox.org.uk/whats-on/ingram-prize-solo-show-2026",
+   "date_text": null,
+   "description": "An exhibition of new works by Khadija Cecile Niang alongside selection from The Ingram Collection.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.thelightbox.org.uk/lightbox_gallery.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Khadija Cecile Niang: There are people who belong to the sea"
+  },
+  "https://www.thelightbox.org.uk/whats-on/joan-miro-painting-and-poetry": {
+   "artist": null,
+   "canonical": "https://www.thelightbox.org.uk/whats-on/joan-miro-painting-and-poetry",
+   "date_text": null,
+   "description": "A Hayward Gallery Touring exhibition from Southbank Centre, London",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.thelightbox.org.uk/lightbox_gallery.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Joan Miró: Painting and Poetry"
+  },
+  "https://www.thelightbox.org.uk/whats-on/wokings-story": {
+   "artist": null,
+   "canonical": "https://www.thelightbox.org.uk/whats-on/wokings-story",
+   "date_text": "Wednesday 24 June 2026 to Sunday 18 October 2026",
+   "description": "A Journey Through Time",
+   "end": "2026-10-18",
+   "fetched": "2026-12-14",
+   "image": "https://www.thelightbox.org.uk/lightbox_gallery.jpg",
+   "precision": "day",
+   "start": "2026-06-24",
+   "title": "Woking's Story"
+  },
+  "https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires": {
+   "artist": null,
+   "canonical": "https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires",
+   "date_text": null,
+   "description": "A major UK-first exhibition exploring 1,600 years of extraordinary art and design from one of the world's greatest citys.",
+   "end": "2027-05-09",
+   "fetched": "2026-12-14",
+   "image": "https://assets-cdn.vam.ac.uk/2026/06/09/08/47/24/311426e7-ade9-4233-9ade-5cdd76380163/640.jpg",
+   "precision": "day",
+   "start": "2026-11-07",
+   "title": "Constantinople to Istanbul: One City, Two Empires"
+  },
+  "https://www.vam.ac.uk/exhibitions/punk-to-pop": {
+   "artist": null,
+   "canonical": "https://www.vam.ac.uk/exhibitions/punk-to-pop",
+   "date_text": null,
+   "description": "Celebrating the creative explosion across music and fashion from 1972 – 85.",
+   "end": "2027-03-21",
+   "fetched": "2026-12-14",
+   "image": "https://assets-cdn.vam.ac.uk/2026/07/09/14/13/13/da943287-7c7a-4160-bb52-ad68aa8a5754/640.jpg",
+   "precision": "day",
+   "start": "2027-03-13",
+   "title": "Punk to Pop"
+  },
+  "https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific": {
+   "artist": null,
+   "canonical": "https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific",
+   "date_text": null,
+   "description": "A landmark collaboration between the V&A and the Queensland Art Gallery | Gallery of Modern Art (QAGOMA), Brisbane.",
+   "end": "2027-01-10",
+   "fetched": "2026-12-14",
+   "image": "https://assets-cdn.vam.ac.uk/2025/11/26/11/22/50/6d54d62f-bda5-494c-a9c3-9462a13d9649/640.jpg",
+   "precision": "day",
+   "start": "2026-05-16",
+   "title": "Rising Voices: Contemporary Art from Asia, Australia and the Pacific"
+  },
+  "https://www.wallacecollection.org/explore/explore-in-depth/virtual-exhibitions/": {
+   "ai": {
+    "artist": null,
+    "date_text": null,
+    "end": null,
+    "is_exhibition": false,
+    "precision": "day",
+    "start": null,
+    "title": "Virtual Exhibitions"
+   },
+   "artist": null,
+   "canonical": null,
+   "date_text": null,
+   "description": "Discover two of our most popular exhibitions in virtual reality.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.wallacecollection.org/media/images/Hals_Virtual_Exhibition_brighter.b159ad32.fill-720x720.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Virtual Exhibitions"
+  },
+  "https://www.wallacecollection.org/whats-on/exhibitions-displays/": {
+   "ai": {
+    "artist": null,
+    "date_text": null,
+    "end": null,
+    "is_exhibition": false,
+    "precision": "day",
+    "start": null,
+    "title": "Exhibitions and Displays"
+   },
+   "artist": null,
+   "canonical": null,
+   "date_text": null,
+   "description": "Find out more about exhibitions and displays at the Wallace Collection.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://www.wallacecollection.org/media/images/image-c1740d02-4160-4169-ae97-1994.2e16d0ba.fill-720x720.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Exhibitions and Displays"
+  },
+  "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna-foraging-quipu/": {
+   "artist": null,
+   "canonical": "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna-foraging-quipu/",
+   "date_text": "7 Oct 2026 - 14 Feb 2027",
+   "description": "Foraging Quipu is a large-scale participatory installation by Cecilia Vicuña, bringing together plant matter, found objects and materials gathered by local communities.",
+   "end": "2027-02-14",
+   "fetched": "2026-12-14",
+   "image": "https://www.whitechapelgallery.org/wp-content/uploads/2026/08/Foraging-Quipu-Featured-image-1.png",
+   "precision": "day",
+   "start": "2026-10-07",
+   "title": "Cecilia Vicuña: Foraging Quipu"
+  },
+  "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna/": {
+   "artist": null,
+   "canonical": "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna/",
+   "date_text": "07 October 2026 – 14 February 2027",
+   "description": "The first major UK exhibition of Cecilia Vicuña - one of Latin America’s most internationally renowned artists",
+   "end": "2027-02-14",
+   "fetched": "2026-12-14",
+   "image": "https://www.whitechapelgallery.org/wp-content/uploads/2026/11/CV-Quipu-Install-Header-1024x576.png",
+   "precision": "day",
+   "start": "2026-10-07",
+   "title": "Cecilia Vicuña: Living Threads"
+  },
+  "https://www.whitechapelgallery.org/exhibitions/screen-portraits-whitechapel-gallery-artists-part-2/": {
+   "artist": null,
+   "canonical": "https://www.whitechapelgallery.org/exhibitions/screen-portraits-whitechapel-gallery-artists-part-2/",
+   "date_text": "7 Oct 2026 - 13 Jan 2027",
+   "description": "The second instalment of a special screening series celebrating Whitechapel Gallery's 125th anniversary through artist films.",
+   "end": "2027-01-13",
+   "fetched": "2026-12-14",
+   "image": "https://www.whitechapelgallery.org/wp-content/uploads/2026/09/Gaby-Sahhar-Abstraction-scaled.jpg",
+   "precision": "day",
+   "start": "2026-10-07",
+   "title": "Screen Portraits: Whitechapel Gallery Artists – Part 2"
+  },
+  "https://www.whitechapelgallery.org/exhibitions/through-holes-in-the-clouds/": {
+   "artist": null,
+   "canonical": "https://www.whitechapelgallery.org/exhibitions/through-holes-in-the-clouds/",
+   "date_text": "17 Mar - 5 Sep 2027",
+   "description": null,
+   "end": "2027-09-05",
+   "fetched": "2026-12-14",
+   "image": "https://www.whitechapelgallery.org/wp-content/uploads/2026/10/thitc-frank-bowling-header-1024x576.png",
+   "precision": "day",
+   "start": "2027-03-17",
+   "title": "Through Holes in the Clouds"
   }
  }
 }
