@@ -44,16 +44,66 @@ UA = "CardinalInsights-ArtListings/1.0 (+https://cardinalinsights.co.uk/art{})".
 
 
 # ------------------------------------------------------------------ fetching
+FALLBACK_STATUS = {403, 405, 406, 429, 503}
+
+
+class Browser:
+    """Headless Chromium, used when a site refuses plain requests or builds its listings with JavaScript."""
+
+    def __init__(self):
+        self.pw = self.browser = self.ctx = None
+        self.unavailable: str | None = None
+
+    def get(self, url: str) -> str:
+        if self.unavailable:
+            raise RuntimeError(self.unavailable)
+        if self.ctx is None:
+            try:
+                from playwright.sync_api import sync_playwright
+                self.pw = sync_playwright().start()
+                self.browser = self.pw.chromium.launch()
+                self.ctx = self.browser.new_context(locale="en-GB", viewport={"width": 1280, "height": 1600})
+            except Exception as e:  # noqa: BLE001
+                self.unavailable = f"browser not available ({e.__class__.__name__})"
+                raise RuntimeError(self.unavailable) from e
+        page = self.ctx.new_page()
+        try:
+            resp = page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            try:
+                page.wait_for_load_state("networkidle", timeout=15000)
+            except Exception:  # noqa: BLE001  (busy pages never go idle; what we have is fine)
+                pass
+            status = resp.status if resp else 0
+            if status >= 400:
+                raise RuntimeError(f"{status} even in a browser")
+            return page.content()
+        finally:
+            page.close()
+
+    def close(self):
+        try:
+            if self.browser:
+                self.browser.close()
+            if self.pw:
+                self.pw.stop()
+        except Exception:  # noqa: BLE001
+            pass
+
+
 class Fetcher:
     def __init__(self):
         self.s = requests.Session()
-        self.s.headers.update({"User-Agent": UA, "Accept-Language": "en-GB,en;q=0.8"})
+        self.s.headers.update({"User-Agent": UA, "Accept-Language": "en-GB,en;q=0.8",
+                               "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8"})
         self.last: dict[str, float] = {}
         self.robots: dict[str, RobotFileParser | None] = {}
+        self.browser = Browser()
+        self.browser_hosts: set[str] = set()   # hosts that only work via the browser
         fx = os.environ.get("FIXTURE_DIR")
         self.fixtures = json.loads((Path(fx) / "index.json").read_text()) if fx else None
         self.fixture_dir = Path(fx) if fx else None
         self.count = 0
+        self.browser_count = 0
 
     def _allowed(self, url: str) -> bool:
         host = urlparse(url).scheme + "://" + urlparse(url).netloc
@@ -68,7 +118,22 @@ class Fetcher:
         rp = self.robots[host]
         return rp is None or rp.can_fetch(UA, url)
 
-    def get(self, url: str) -> str:
+    def _pause(self, host: str):
+        wait = DELAY - (time.time() - self.last.get(host, 0))
+        if wait > 0:
+            time.sleep(wait)
+        self.last[host] = time.time()
+
+    def _via_browser(self, url: str, why: str) -> str:
+        try:
+            html = self.browser.get(url)
+        except Exception as e:  # noqa: BLE001
+            raise RuntimeError(f"{why}; browser retry failed: {e}") from e
+        self.browser_count += 1
+        self.browser_hosts.add(urlparse(url).netloc)
+        return html
+
+    def get(self, url: str, browser: bool = False) -> str:
         self.count += 1
         if self.fixtures is not None:
             if url not in self.fixtures:
@@ -77,15 +142,22 @@ class Fetcher:
         if not self._allowed(url):
             raise RuntimeError("blocked by robots.txt")
         host = urlparse(url).netloc
-        wait = DELAY - (time.time() - self.last.get(host, 0))
-        if wait > 0:
-            time.sleep(wait)
-        r = self.s.get(url, timeout=30)
-        self.last[host] = time.time()
-        r.raise_for_status()
+        self._pause(host)
+        if browser or host in self.browser_hosts:
+            return self._via_browser(url, "browser requested")
+        try:
+            r = self.s.get(url, timeout=30)
+        except requests.exceptions.SSLError:
+            return self._via_browser(url, "certificate problem")
+        except requests.RequestException as e:
+            raise RuntimeError(str(e)) from e
+        if r.status_code in FALLBACK_STATUS:
+            return self._via_browser(url, f"HTTP {r.status_code}")
+        if r.status_code >= 400:
+            raise RuntimeError(f"HTTP {r.status_code} (check the address)")
         ctype = r.headers.get("content-type", "")
         if "html" not in ctype and "xml" not in ctype:
-            raise RuntimeError(f"not HTML ({ctype})")
+            raise RuntimeError(f"not a web page ({ctype})")
         return r.text
 
 
@@ -131,71 +203,87 @@ def in_window(ex: dict) -> bool:
 
 
 # ------------------------------------------------------------------ per gallery
-def scan_gallery(g: dict, f: Fetcher, state: dict, use_llm: bool, max_age: int) -> tuple[list[dict], str | None, str]:
-    """Returns (exhibitions, error, method_used)."""
-    gid = g["id"]
-    method = g.get("method", "auto")
-    try:
-        html = f.get(g["listings_url"])
-    except Exception as e:  # noqa: BLE001
-        return [], f"listings page: {e}", method
+def find_items(html: str, g: dict, state: dict, use_llm: bool) -> tuple[list[dict], str]:
+    """Candidate exhibitions from a listings page, and which method found them."""
+    gid, method = g["id"], g.get("method", "auto")
     soup = extract.soup_of(html)
 
-    items = [i for i in extract.jsonld_events(soup, g["listings_url"]) if i.get("title")]
-    good_jsonld = any(i.get("start") or i.get("end") for i in items)
-    used = "jsonld" if good_jsonld else ""
+    items = [i for i in extract.jsonld_events(soup, g["listings_url"])
+             if i.get("title") and (i.get("start") or i.get("end"))]
+    items = [i for i in items if extract.is_probably_exhibition(i)]
+    if items and method in ("auto", "jsonld"):
+        return items, "jsonld"
 
-    if (method == "llm" or (method == "auto" and not good_jsonld)) and use_llm:
+    if method in ("auto", "llm") and use_llm and llm.available():
         page = extract.link_text_dump(soup, g["listings_url"])
-        h = hashlib.sha1(page.encode()).hexdigest()
+        h = hashlib.sha1((llm.MODEL + page).encode()).hexdigest()
         cache = state.setdefault("listing_cache", {}).get(gid)
         if cache and cache.get("hash") == h:
-            items = cache["items"]
-        else:
-            try:
-                items = llm.extract_listing(page, g, TODAY.isoformat())
-                for i in items:
-                    i["source"] = "llm"
-                state["listing_cache"][gid] = {"hash": h, "items": items}
-            except Exception as e:  # noqa: BLE001
-                print(f"    ! AI extraction failed ({e}); falling back to links", flush=True)
-                items = []
-        used = "llm"
-    if not items or (method in ("auto", "links") and not good_jsonld and not used):
-        items = [{"url": c["url"], "title": None, "anchor": c["anchor"], "source": "links"}
-                 for c in extract.candidate_links(soup, g["listings_url"], g.get("link_pattern"), MAX_DETAIL)]
-        used = "links"
+            return cache["items"], "ai"
+        try:
+            found = llm.extract_listing(page, g, TODAY.isoformat())
+            for i in found:
+                i["source"] = "ai"
+            state["listing_cache"][gid] = {"hash": h, "items": found}
+            if found:
+                return found, "ai"
+        except llm.LLMError as e:
+            print(f"    ! AI extraction failed: {e}", flush=True)
+
+    links = extract.candidate_links(soup, g["listings_url"], g.get("link_pattern"), MAX_DETAIL)
+    return [{"url": c["url"], "title": None, "anchor": c["anchor"], "source": "links"} for c in links], "links"
+
+
+def scan_gallery(g: dict, f: Fetcher, state: dict, use_llm: bool, max_age: int) -> tuple[list[dict], str | None, str]:
+    """Returns (exhibitions, error, method_used)."""
+    force_browser = g.get("fetch") == "browser"
+    try:
+        html = f.get(g["listings_url"], browser=force_browser)
+    except Exception as e:  # noqa: BLE001
+        return [], f"listings page: {e}", "-"
+    items, used = find_items(html, g, state, use_llm)
+    # Nothing usable? The listings may be drawn by JavaScript: try once more in a real browser.
+    if not items and not force_browser and f.fixtures is None:
+        try:
+            items, used = find_items(f.get(g["listings_url"], browser=True), g, state, use_llm)
+            used += "+browser"
+        except Exception as e:  # noqa: BLE001
+            print(f"    ! browser retry: {e}", flush=True)
 
     # Enrich each item from its own page (cached between runs).
     pages = state.setdefault("pages", {})
     out, fetched = [], 0
     for it in items:
         url = it.get("url")
-        det = None
         if (it.get("start") or it.get("end")) and not in_window({"start": as_iso(it.get("start")), "end": as_iso(it.get("end"))}):
             continue  # already known to be past or too far ahead: don't fetch its page
+        det = {}
         if url:
             c = pages.get(url)
-            fresh = c and (TODAY - date.fromisoformat(c["fetched"])).days < max_age
-            if fresh:
+            if c and (TODAY - date.fromisoformat(c["fetched"])).days < max_age:
                 det = c
             elif fetched < MAX_DETAIL:
                 try:
-                    det = extract.page_details(f.get(url), url, g["name"])
+                    det = extract.page_details(f.get(url, browser=force_browser), url, g["name"])
+                    det["fetched"] = TODAY.isoformat()
                     fetched += 1
-                    if use_llm and (used == "links" or not (it.get("start") or it.get("end") or det.get("start") or det.get("end"))):
+                except Exception as e:  # noqa: BLE001
+                    print(f"    ! {url}: {e}", flush=True)
+                    det = c or {}
+                # AI check of the page itself: only for pages found by link-following, or still undated.
+                need_ai = it.get("source") == "links" or not any(x.get(k) for x in (it, det) for k in ("start", "end"))
+                if det.get("text") and need_ai and use_llm and llm.available():
+                    try:
                         ai = llm.extract_detail(det["text"], g, TODAY.isoformat())
                         if ai:
                             det["ai"] = ai
+                    except llm.LLMError as e:
+                        print(f"    ! AI page check failed: {e}", flush=True)
+                if det.get("fetched") == TODAY.isoformat():
                     det.pop("text", None)
-                    det["fetched"] = TODAY.isoformat()
                     pages[url] = det
-                except Exception as e:  # noqa: BLE001
-                    print(f"    ! {url}: {e}", flush=True)
-                    det = c  # stale cache is better than nothing
-        det = det or {}
         ai = det.get("ai") or {}
-        if ai and ai.get("is_exhibition") is False:
+        if ai.get("is_exhibition") is False:
             continue
 
         def pick(*vals):
@@ -204,22 +292,25 @@ def scan_gallery(g: dict, f: Fetcher, state: dict, use_llm: bool, max_age: int) 
                     return v
             return None
 
-        title = pick(it.get("title"), ai.get("title"), det.get("title"), it.get("anchor"))
+        has_dates = lambda x: bool(x.get("start") or x.get("end"))  # noqa: E731
+        title = extract.clean(pick(it.get("title"), ai.get("title"), det.get("title"), it.get("anchor")))
         ex = {
-            "gallery": gid,
+            "gallery": g["id"],
             "title": title,
-            "artist": pick(it.get("artist"), ai.get("artist"), det.get("artist"), guess_artist(title)),
+            "artist": extract.clean(pick(it.get("artist"), ai.get("artist"), det.get("artist"), guess_artist(title))),
             "start": as_iso(pick(it.get("start"), ai.get("start"), det.get("start"))),
             "end": as_iso(pick(it.get("end"), ai.get("end"), det.get("end"))),
-            "precision": pick(it.get("precision") if (it.get("start") or it.get("end")) else None,
-                              ai.get("precision") if (ai.get("start") or ai.get("end")) else None,
+            "precision": pick(it.get("precision") if has_dates(it) else None,
+                              ai.get("precision") if has_dates(ai) else None,
                               det.get("precision"), "day"),
             "date_text": pick(it.get("date_text"), ai.get("date_text"), det.get("date_text")),
             "url": det.get("canonical") or url or g["listings_url"],
             "image": pick(det.get("image"), it.get("image")),
             "source": it.get("source", used),
+            "kind": it.get("kind"),
         }
-        if ex["title"]:
+        if ex["title"] and extract.is_probably_exhibition(ex):
+            ex.pop("kind", None)
             out.append(ex)
     return out, None, used
 
@@ -261,7 +352,7 @@ def main() -> int:
             h["consecutive_failures"] += 1
             h["last_error"] = err or f"no current/upcoming exhibitions found ({found} items before date filter, method={used})"
             # Keep last week's listings for this gallery rather than blanking it.
-            exs = [e for e in prev_by_gallery.get(gid, []) if in_window(e)]
+            exs = [e for e in prev_by_gallery.get(gid, []) if in_window(e) and extract.is_probably_exhibition(e)]
             print(f"    ! {h['last_error']} — keeping {len(exs)} from last run", flush=True)
         else:
             h.update({"consecutive_failures": 0, "last_ok": TODAY.isoformat(), "last_error": None})
@@ -269,6 +360,8 @@ def main() -> int:
         h["method"] = used
         report.append((g, len(exs), used, err or (h["last_error"] if h["consecutive_failures"] else None)))
         all_ex.extend(exs)
+
+    f.browser.close()
 
     # Overrides
     hide = overrides.get("hide") or []
@@ -322,8 +415,14 @@ def main() -> int:
 
     # Alerts for galleries that have failed repeatedly
     flagged = [(g, health[g["id"]]) for g in galleries if health.get(g["id"], {}).get("consecutive_failures", 0) >= ALERT_AFTER]
-    if flagged:
-        lines = [f"Weekly scan {TODAY.isoformat()}: these galleries have returned nothing for "
+    ai_problem = llm.disabled_reason or (f"{llm.errors} AI requests failed" if llm.errors else None)
+    if flagged or ai_problem:
+        lines = []
+        if ai_problem:
+            lines.append(f"**AI extraction problem:** {ai_problem}\n\nCheck the `ANTHROPIC_API_KEY` secret and "
+                         "that the Anthropic account has credit. The scan still ran using the free methods.\n")
+        if flagged:
+            lines += [f"Weekly scan {TODAY.isoformat()}: these galleries have returned nothing for "
                  f"{ALERT_AFTER}+ runs in a row. Check the `listings_url` in `galleries.yaml`, "
                  "add a `link_pattern`, or set `active: false`.\n"]
         for g, h in flagged:
@@ -337,10 +436,14 @@ def main() -> int:
     cur = sum(1 for e in final if (e.get("start") or "0") <= TODAY.isoformat())
     summary = [f"## Exhibition scan {TODAY.isoformat()}",
                f"{len(final)} exhibitions ({cur} on now, {len(final) - cur} upcoming) from {len(galleries)} galleries; "
-               f"{f.count} pages fetched."]
+               f"{f.count} pages fetched ({f.browser_count} via browser)."]
     if use_llm:
         ti, to = llm.usage()
-        summary.append(f"AI tokens: {ti:,} in / {to:,} out.")
+        summary.append(f"AI extraction ON ({llm.MODEL}). Tokens: {ti:,} in / {to:,} out.")
+        if ai_problem:
+            summary.append(f"**AI problem:** {ai_problem}")
+    else:
+        summary.append("AI extraction off (no ANTHROPIC_API_KEY secret).")
     summary.append("\n| Gallery | Shows | Method | Problem |\n|---|---|---|---|")
     for g, n, used, err in report:
         summary.append(f"| {g['name']} | {n} | {used} | {err or ''} |")

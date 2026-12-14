@@ -1,8 +1,10 @@
 """Pull exhibition data out of gallery HTML without any paid services."""
 from __future__ import annotations
 
+import html as htmllib
 import json
 import re
+from datetime import date
 from urllib.parse import urljoin, urlparse, urldefrag
 
 from bs4 import BeautifulSoup
@@ -104,6 +106,7 @@ def jsonld_events(soup: BeautifulSoup, base: str) -> list[dict]:
                 "url": urljoin(base, url) if isinstance(url, str) and not url.startswith("_:") else None,
                 "image": _image_url(node.get("image"), base),
                 "source": "jsonld",
+                "kind": "exhibition" if types & {"exhibitionevent", "visualartsevent"} else "event",
             })
     return out
 
@@ -119,7 +122,7 @@ def meta(soup: BeautifulSoup, *names: str) -> str | None:
 def clean(s: str | None) -> str | None:
     if not s:
         return s
-    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\s+", " ", htmllib.unescape(s)).strip()
     return s or None
 
 
@@ -224,3 +227,33 @@ def link_text_dump(soup: BeautifulSoup, base: str, limit: int = 24000) -> str:
     root = s.find("main") or s.body or s
     text = re.sub(r"\s+", " ", root.get_text(" ", strip=True))
     return text[:limit]
+
+
+# Titles that are almost never exhibitions. Matched as whole words, case-insensitive.
+NON_EXHIBITION_TITLE = re.compile(
+    r"\b(concert|recital|ensemble|quartet|orchestra|piano|choir|gig|life drawing|masterclass|workshops?|"
+    r"talks?|lecture|panel|discussion|in conversation|tours?|guided|courses?|class(es)?|family|families|"
+    r"baby|babies|toddlers?|kids|admission|offer|two for one|2 for 1|half price|lates?|after hours|"
+    r"screening|film night|yoga|meditation|fully booked|sold out|book now|competition|symposium|"
+    r"conference|seminar|study day|webinar|walk|trail|half[- ]term|storytime|story time|quiz|party|"
+    r"dinner|lunch(time)?|breakfast|brunch|members'? (evening|morning|event)|private view|"
+    r"reading group|book club|craft session|drop[- ]in|open studios?|christmas market|wreath)\b",
+    re.I,
+)
+
+
+def is_probably_exhibition(ex: dict) -> bool:
+    """Exhibitions run for weeks and have exhibition-like titles; events don't."""
+    if ex.get("kind") == "exhibition":
+        return True
+    title = ex.get("title") or ""
+    if NON_EXHIBITION_TITLE.search(title):
+        return False
+    s, e = ex.get("start"), ex.get("end")
+    if s and e and ex.get("precision", "day") == "day":
+        try:
+            if (date.fromisoformat(e) - date.fromisoformat(s)).days < 10:
+                return False
+        except ValueError:
+            pass
+    return True

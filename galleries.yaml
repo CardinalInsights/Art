@@ -9,6 +9,8 @@
 #   method              auto (default) | jsonld | links | llm
 #                         auto  = structured data if present, else Claude (if a key is set), else link-following
 #   link_pattern        optional regex: only follow links whose path matches (for the link-following method)
+#   fetch               optional: browser = always load this site in a headless browser
+#   city_filter         optional: tells the AI step to keep only shows at this location
 #   active              false = keep in the list but don't scan or show
 #   notes               free text, ignored by the scraper
 #
@@ -138,8 +140,9 @@
   town: London
   region: London
   url: https://www.saatchigallery.com
-  listings_url: https://www.saatchigallery.com/exhibitions
+  listings_url: https://www.saatchigallery.com/exhibition
   travel_mins: 0
+  link_pattern: ^/exhibition/(?!page/)[^/]+/?$
 
 - id: camden-art-centre
   name: Camden Art Centre
@@ -255,8 +258,9 @@
   town: Hastings
   region: South East
   url: https://www.hastingscontemporary.org
-  listings_url: https://www.hastingscontemporary.org/exhibitions/
+  listings_url: https://www.hastingscontemporary.org/
   travel_mins: 100
+  notes: The old /exhibitions/ page now 404s; exhibitions are picked out of the home page.
 
 - id: charleston
   name: Charleston
@@ -271,8 +275,10 @@
   town: Ditchling
   region: South East
   url: https://www.ditchlingmuseumartcraft.org.uk
-  listings_url: https://www.ditchlingmuseumartcraft.org.uk/whats-on/
+  listings_url: https://www.ditchlingmuseumartcraft.org.uk/
   travel_mins: 80
+  active: false
+  notes: Closed for the remainder of 2026 (per its website, Dec 2026). Switch back on when it reopens.
 
 - id: watts-gallery
   name: Watts Gallery – Artists' Village
@@ -312,8 +318,9 @@
   town: Oxford
   region: West & Midlands
   url: https://www.ashmolean.org
-  listings_url: https://www.ashmolean.org/whats-on
+  listings_url: https://www.ashmolean.org/
   travel_mins: 60
+  notes: No separate exhibitions page; exhibitions are picked out of the home page (works best with the AI step on).
 
 - id: modern-art-oxford
   name: Modern Art Oxford
@@ -394,8 +401,9 @@
   town: Cambridge
   region: East
   url: https://fitzmuseum.cam.ac.uk
-  listings_url: https://fitzmuseum.cam.ac.uk/whats-on
+  listings_url: https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions
   travel_mins: 60
+  link_pattern: ^/plan-your-visit/exhibitions/[^/]+/?$
 
 - id: kettles-yard
   name: Kettle's Yard
@@ -426,8 +434,10 @@
   town: Perry Green
   region: East
   url: https://www.henry-moore.org
-  listings_url: https://www.henry-moore.org/whats-on/
+  listings_url: https://henry-moore.org/
   travel_mins: 60
+  link_pattern: ^/whats-on/[^/]+/?$
+  city_filter: Perry Green, Hertfordshire (exclude anything at the Henry Moore Institute in Leeds)
   notes: Seasonal opening (usually spring–autumn).
 
 - id: sainsbury-centre

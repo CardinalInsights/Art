@@ -8,7 +8,8 @@ import re
 import requests
 
 API_URL = "https://api.anthropic.com/v1/messages"
-MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5")
+# The workflow passes an empty string when the ANTHROPIC_MODEL variable isn't set, so use `or`.
+MODEL = (os.environ.get("ANTHROPIC_MODEL") or "").strip() or "claude-haiku-5-5"
 
 LISTING_PROMPT = """You are extracting ART EXHIBITIONS from a gallery website's listings page.
 Gallery: {gallery} ({town}). Today's date: {today}.{city_rule}
@@ -38,22 +39,49 @@ PAGE:
 {page}"""
 
 
+# Set when the API refuses us in a way that won't fix itself mid-run (bad key, no credit,
+# unknown model). Once set, AI extraction is skipped for the rest of the run and the
+# reason is reported in the run summary and the alert issue.
+disabled_reason: str | None = None
+errors = 0
+
+
+class LLMError(RuntimeError):
+    pass
+
+
 def available() -> bool:
-    return bool(os.environ.get("ANTHROPIC_API_KEY"))
+    return bool(os.environ.get("ANTHROPIC_API_KEY")) and disabled_reason is None
 
 
 def _call(prompt: str, max_tokens: int = 4000) -> str | None:
-    r = requests.post(
-        API_URL,
-        headers={
-            "x-api-key": os.environ["ANTHROPIC_API_KEY"],
-            "anthropic-version": "2023-06-01",
-            "content-type": "application/json",
-        },
-        json={"model": MODEL, "max_tokens": max_tokens, "messages": [{"role": "user", "content": prompt}]},
-        timeout=120,
-    )
-    r.raise_for_status()
+    global disabled_reason, errors
+    if disabled_reason:
+        raise LLMError(disabled_reason)
+    try:
+        r = requests.post(
+            API_URL,
+            headers={
+                "x-api-key": os.environ["ANTHROPIC_API_KEY"].strip(),
+                "anthropic-version": "2023-06-01",
+                "content-type": "application/json",
+            },
+            json={"model": MODEL, "max_tokens": max_tokens, "messages": [{"role": "user", "content": prompt}]},
+            timeout=120,
+        )
+    except requests.RequestException as e:
+        errors += 1
+        raise LLMError(f"network error: {e}") from e
+    if r.status_code >= 400:
+        errors += 1
+        try:
+            msg = r.json().get("error", {}).get("message") or r.text[:300]
+        except ValueError:
+            msg = r.text[:300]
+        msg = f"Anthropic API {r.status_code}: {msg}"
+        if r.status_code in (400, 401, 403, 404):
+            disabled_reason = msg
+        raise LLMError(msg)
     data = r.json()
     usage = data.get("usage", {})
     _call.tokens_in += usage.get("input_tokens", 0)
