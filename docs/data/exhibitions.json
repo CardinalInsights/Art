@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:59:17+00:00",
+ "generated_at": "2026-12-14T20:19:00+00:00",
  "galleries": [
   {
    "id": "tate-modern",
@@ -383,7 +383,9 @@
    "image": "https://watts-gall.transforms.svdcdn.com/production/Collections/G-F-Watts/COMWG.178-Evening-Landscape.jpg?w=1200&h=628&q=100&auto=format&fit=crop&crop=focalpoint&fp-x=0.4371&fp-y=0.688&dm=1653468953&s=5bf6869ea66461b9310a80193b192cd4",
    "source": "ai",
    "id": "3333fa822211",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "ashmolean",
@@ -397,7 +399,12 @@
    "image": "https://www.ashmolean.org/sites/default/files/ashmolean/images/media/shadow-moon-fabian_ex33.033_2023_shadow-moon_1000px-wide.jpg",
    "source": "ai",
    "id": "42b28d4b168b",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Photography",
+    "Painting"
+   ]
   },
   {
    "gallery": "watts-gallery",
@@ -411,7 +418,11 @@
    "image": "https://watts-gall.transforms.svdcdn.com/production/Art/Exhibitions/William-Morris/DCMW216818_zoom.jpg?w=1200&h=628&q=100&auto=format&fit=crop&dm=1781178426&s=4d87778527d5f06f6afbbe8d677d6aad",
    "source": "ai",
    "id": "b77c9682d604",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Craft & design"
+   ]
   },
   {
    "gallery": "de-la-warr",
@@ -425,7 +436,9 @@
    "image": null,
    "source": "ai",
    "id": "bb8dec3f3640",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "firstsite",
@@ -439,7 +452,9 @@
    "image": "https://firstsite.uk/wp-content/uploads/2024/01/Lucy-Harwood-Bold-impressions-1142-Resized-1024x750.jpg",
    "source": "ai",
    "id": "adf3edb39298",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "compton-verney",
@@ -453,12 +468,14 @@
    "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
    "source": "ai",
    "id": "874675a2ff89",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "barbican",
    "title": "Concrete and Clay: Archiving the Barbican",
-   "artist": "Concrete and Clay",
+   "artist": null,
    "start": "2025-02-10",
    "end": "2027-01-01",
    "precision": "day",
@@ -467,7 +484,11 @@
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2023-04/DSC_2433%20%281%29.jpg.avif?itok=Pm7ykw-0",
    "source": "ai",
    "id": "6ce998dd5501",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Film & installation"
+   ]
   },
   {
    "gallery": "turner-contemporary",
@@ -481,7 +502,9 @@
    "image": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Homepage/turner-50.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1749579777&s=9860c074741b86ab9d438cd39279eec0",
    "source": "ai",
    "id": "59a9487e551e",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "fitzwilliam",
@@ -495,7 +518,9 @@
    "image": "https://content.fitz.ms/fitz-website/assets/FITZ - GALLERY 6 REHANG - PROCESSED VIDEO STILLS - 1.jpg?key=banner",
    "source": "ai",
    "id": "27562cbe71cb",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "gainsboroughs-house",
@@ -509,7 +534,9 @@
    "image": "https://gainsborough.org/wp-content/uploads/2025/01/image00000005-scaled-e1746543020612-1024x819.jpeg",
    "source": "jsonld",
    "id": "0a420e514954",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "towner",
@@ -523,7 +550,9 @@
    "image": "https://townereastbourne.org.uk/media/pages/whats-on/the-ravilious-collection/4970756b00-1796219527/towner-art-gallery-the-ravilious-collection-low-res-16-1200x630-crop.jpg",
    "source": "ai",
    "id": "42060f7c5840",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "turner-contemporary",
@@ -537,7 +566,11 @@
    "image": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Learning/The-Drawing-Studio/Sj_DrawingStudio2025_TC19Nov_0332.jpeg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1763725940&s=4775549990e8d30ca5dcba480165b86e",
    "source": "ai",
    "id": "22e1ce0158d5",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Drawing & print"
+   ]
   },
   {
    "gallery": "fitzwilliam",
@@ -551,12 +584,16 @@
    "image": "https://content.fitz.ms/fitz-website/assets/260127-KW-TFM-Frank-Bowling_web-image-crop_REV02_72dpi-version-two.jpg?key=banner",
    "source": "ai",
    "id": "027afdb80f07",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "va",
    "title": "Rising Voices: Contemporary Art from Asia, Australia and the Pacific",
-   "artist": "Rising Voices",
+   "artist": null,
    "start": "2026-05-16",
    "end": "2027-01-10",
    "precision": "day",
@@ -565,7 +602,9 @@
    "image": "https://assets-cdn.vam.ac.uk/2025/11/26/11/22/50/6d54d62f-bda5-494c-a9c3-9462a13d9649/640.jpg",
    "source": "ai",
    "id": "61ea0070696a",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "tate-modern",
@@ -579,7 +618,9 @@
    "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Julio_Le_Parc_Instability_19591991_Lent_by_the.width-600.jpg",
    "source": "links",
    "id": "870801373297",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "photographers-gallery",
@@ -593,7 +634,27 @@
    "image": "https://thephotographersgallery.org.uk/sites/default/files/styles/meta_facebook/public/images/banner%20image%20for%20website%20SPQ%20kat%20elliott%29_0.jpg.webp?itok=0E3XrJyT",
    "source": "ai",
    "id": "72833aa20387",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Photography"
+   ]
+  },
+  {
+   "gallery": "sainsbury-centre",
+   "title": "Tree of Life",
+   "artist": "Seyi Adelekun",
+   "start": "2026-06-20",
+   "end": "2027-05-30",
+   "precision": "day",
+   "date_text": "20 Jun 2026 - 30 May 2027",
+   "url": "https://sainsburymuseum.com/whats-on/tree-of-life/",
+   "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/04/Tree-of-Life-photo-by-Kat-Mager.jpg",
+   "source": "ai",
+   "id": "80f0e1ab65a6",
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "ashmolean",
@@ -607,7 +668,9 @@
    "image": "https://www.ashmolean.org/sites/default/files/ashmolean/images/event/brother_sister_other_1284px.jpg",
    "source": "ai",
    "id": "45ce103198c2",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "tate-modern",
@@ -621,7 +684,9 @@
    "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Ana_Mendieta_lead_img.width-600.jpg",
    "source": "links",
    "id": "2ee7949bdee0",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "compton-verney",
@@ -635,12 +700,16 @@
    "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
    "source": "ai",
    "id": "79dd441a82d2",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Craft & design"
+   ]
   },
   {
    "gallery": "fitzwilliam",
    "title": "A Mughal Songbook: Art, Music and Empire",
-   "artist": "A Mughal Songbook",
+   "artist": null,
    "start": "2026-09-08",
    "end": "2027-03-07",
    "precision": "day",
@@ -649,7 +718,11 @@
    "image": "https://content.fitz.ms/fitz-website/assets/MS-380_24_201611_amt49_mas-WEBSITE-HEADER-1560x1320.jpg?key=banner",
    "source": "ai",
    "id": "1c1e9bb8e8a5",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "History & antiquities"
+   ]
   },
   {
    "gallery": "camden-art-centre",
@@ -663,7 +736,9 @@
    "image": "https://camdenartcentre.s3.eu-west-2.amazonaws.com/uploads/2026/07/Installation-view-Liz-Larner-A-hard-line-to-bend.-Camden-Art-Centre-2026.-Photo-Rob-Harris-LR-89.jpg",
    "source": "ai",
    "id": "0cdf7b8e50b1",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "estorick",
@@ -677,7 +752,11 @@
    "image": "https://www.estorickcollection.com/img/asset/bWFpbi9pbWcvRXhoaWJpdGlvbnMvV3Vsei8xLmpwZw==?w=600&fit=crop&s=9356228a0eef4b915801c519e3b9026d",
    "source": "ai",
    "id": "bc25ccb625b9",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Photography"
+   ]
   },
   {
    "gallery": "compton-verney",
@@ -691,7 +770,9 @@
    "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
    "source": "ai",
    "id": "16349bd1cabc",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "firstsite",
@@ -705,7 +786,12 @@
    "image": "https://firstsite.uk/wp-content/uploads/2026/08/JayneLloyd_Firstsite_SimonCarter_FromTheLandscape_7790.jpg",
    "source": "ai",
    "id": "ce545e83d939",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Film & installation",
+    "Painting"
+   ]
   },
   {
    "gallery": "serpentine",
@@ -719,7 +805,11 @@
    "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2025/10/lr2-SaM-amar-kanwar-IMG_8453-AA-1200x627.jpg",
    "source": "ai",
    "id": "8db99d936c8b",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Film & installation"
+   ]
   },
   {
    "gallery": "holburne",
@@ -733,7 +823,12 @@
    "image": "https://holburne.org/wp-content/uploads/2026/06/Holburne_Oct26-13-scaled.jpg",
    "source": "ai",
    "id": "a73a34687c65",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Drawing & print",
+    "Craft & design"
+   ]
   },
   {
    "gallery": "southampton-city-art-gallery",
@@ -747,7 +842,14 @@
    "image": null,
    "source": "ai",
    "id": "a203dd7dd8be",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "20th century"
+   ],
+   "medium": [
+    "Sculpture",
+    "Drawing & print"
+   ]
   },
   {
    "gallery": "spike-island",
@@ -761,7 +863,12 @@
    "image": "https://www.spikeisland.org.uk/wp-content/uploads/2026/01/260928_SI_10-a1-scaled.jpg",
    "source": "ai",
    "id": "69d58b32bbca",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "20th century",
+    "21st century"
+   ],
+   "medium": []
   },
   {
    "gallery": "hastings-contemporary",
@@ -775,7 +882,9 @@
    "image": "https://www.hastingscontemporary.org/wp-content/uploads/2026/01/2_AG-Sand-edge_compressed-scaled.jpg",
    "source": "ai",
    "id": "f25d8573d554",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "ikon",
@@ -789,7 +898,14 @@
    "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
    "source": "ai",
    "id": "17a85fac9efa",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "20th century",
+    "21st century"
+   ],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "henry-moore",
@@ -803,7 +919,9 @@
    "image": "https://images.henry-moore.org/uploads/2026/01/Henry-Moore-Institute-Sagarika-Sundaram-Reservoir-Installation-View-Low-Res-9.jpg?resize=640%2C400&gravity",
    "source": "links",
    "id": "572943214dcf",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "royal-academy",
@@ -817,7 +935,11 @@
    "image": "https://cdn.royalacademy.org.uk/images/00tadbg01g6et9i2.jpg?width=800&ratio=4:3&format=auto",
    "source": "ai",
    "id": "d66274f76714",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "courtauld",
@@ -831,7 +953,13 @@
    "image": "https://courtauld.ac.uk/wp-content/uploads/2025/09/toor-social.jpg",
    "source": "ai",
    "id": "d49041cc0dad",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "20th century"
+   ],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "holburne",
@@ -845,7 +973,11 @@
    "image": "https://holburne.org/wp-content/uploads/2026/04/er-westbury-horse-towner.jpg",
    "source": "ai",
    "id": "1e5c19542502",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "History & antiquities"
+   ]
   },
   {
    "gallery": "modern-art-oxford",
@@ -859,7 +991,9 @@
    "image": null,
    "source": "ai",
    "id": "e922c0ff9a94",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "national-gallery",
@@ -873,7 +1007,9 @@
    "image": "https://www.nationalgallery.org.uk/media/piomihjm/renoir-exhibition-sc383167-hero-slideshow-phase-2-2000x1000.jpg?cc=0.2500080474962532,0,0.24999195250374678,0&amp;width=800&amp;height=800&amp;v=1dd75e6633bbc50",
    "source": "ai",
    "id": "78f4218e45f0",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "turner-contemporary",
@@ -887,7 +1023,9 @@
    "image": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Exhibitions/Sophie-Calle/SCA_A075142_534287.4500xmax-huge_expanded_2026-08-12-140039_vqbd.jpg?w=1200&h=630&q=82&auto=format&fit=crop&crop=focalpoint&fp-x=0.4657&fp-y=0.3345&dm=1789557737&s=0e0da4c560f555bd7324c7cea0cc7b44",
    "source": "ai",
    "id": "f45f3ed68cfa",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "whitechapel",
@@ -901,7 +1039,11 @@
    "image": "https://www.whitechapelgallery.org/wp-content/uploads/2026/08/Foraging-Quipu-Featured-image-1.png",
    "source": "ai",
    "id": "70e831c15496",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Film & installation"
+   ]
   },
   {
    "gallery": "whitechapel",
@@ -915,12 +1057,14 @@
    "image": "https://www.whitechapelgallery.org/wp-content/uploads/2026/11/CV-Quipu-Install-Header-1024x576.png",
    "source": "ai",
    "id": "6bce8528ed3a",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "whitechapel",
    "title": "Screen Portraits: Whitechapel Gallery Artists – Part 2",
-   "artist": "Screen Portraits",
+   "artist": null,
    "start": "2026-10-07",
    "end": "2027-01-17",
    "precision": "day",
@@ -929,7 +1073,11 @@
    "image": "https://www.whitechapelgallery.org/wp-content/uploads/2026/09/Gaby-Sahhar-Abstraction-scaled.jpg",
    "source": "ai",
    "id": "fcaca40ea548",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Film & installation"
+   ]
   },
   {
    "gallery": "ashmolean",
@@ -943,7 +1091,11 @@
    "image": "https://www.ashmolean.org/sites/default/files/ashmolean/images/media/aphrodite-headers-lelyvenus.jpg",
    "source": "ai",
    "id": "4ebe42161d62",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "21st century"
+   ],
+   "medium": []
   },
   {
    "gallery": "serpentine",
@@ -957,7 +1109,9 @@
    "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/08/2026.10.06_Serp-Justin-Caguiat_003-w-1200x627.jpg",
    "source": "ai",
    "id": "b9bea0aa365d",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "tate-britain",
@@ -971,7 +1125,11 @@
    "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Juergen_Teller_Young_Pink_Kate_London_1998_Jue.width-600.jpg",
    "source": "links",
    "id": "dd4d00865ee9",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Craft & design"
+   ]
   },
   {
    "gallery": "barbican",
@@ -985,7 +1143,11 @@
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/12.%20Robert%20Ryman%20The%20Real%20Thing%2C%20Installation%20view%2C%20Barbican%20Art%20Gallery.%20%28c%29%20Thomas%20Adank%20and%20Barbican%20Centre.jpg.avif?itok=nHRN-BLe",
    "source": "ai",
    "id": "8d2713707ab9",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "de-la-warr",
@@ -999,7 +1161,9 @@
    "image": null,
    "source": "ai",
    "id": "eeca2ab64b5a",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "lightbox",
@@ -1013,7 +1177,9 @@
    "image": "https://www.thelightbox.org.uk/lightbox_gallery.jpg",
    "source": "ai",
    "id": "f297485dcad7",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "firstsite",
@@ -1027,7 +1193,11 @@
    "image": "https://firstsite.uk/wp-content/uploads/2026/09/PollyBraden_Millicent_2025-07162025_Against_the_tide__PollyBraden_B0014464-Millicent_-small.jpg",
    "source": "ai",
    "id": "228a6788f815",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Photography"
+   ]
   },
   {
    "gallery": "de-la-warr",
@@ -1041,7 +1211,9 @@
    "image": null,
    "source": "ai",
    "id": "b35bb727bbda",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "photographers-gallery",
@@ -1055,7 +1227,9 @@
    "image": "https://thephotographersgallery.org.uk/sites/default/files/styles/meta_facebook/public/images/banner%20image%20for%20website%20sanle%20sory.png.webp?itok=nGYvQq6H",
    "source": "ai",
    "id": "32bf47226744",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "photographers-gallery",
@@ -1069,7 +1243,11 @@
    "image": "https://thephotographersgallery.org.uk/sites/default/files/styles/meta_facebook/public/images/banner%20image%20for%20website%20%2810%29_1.jpg.webp?itok=YOTNPAst",
    "source": "ai",
    "id": "11277c85531b",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Photography"
+   ]
   },
   {
    "gallery": "photographers-gallery",
@@ -1083,7 +1261,9 @@
    "image": "https://thephotographersgallery.org.uk/sites/default/files/styles/meta_facebook/public/images/eggleston%20william%20banner%20image%20for%20website%20%287%29.jpg.webp?itok=wk6xYhE9",
    "source": "ai",
    "id": "8b5d10677fa8",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "national-gallery",
@@ -1097,7 +1277,11 @@
    "image": "https://www.nationalgallery.org.uk/media/mr5f1vw1/yinka-exhibition-ngc-39849-v2-hero-slideshow-2000x1000.jpg?cc=0.15624014640627573,0.06413332894761653,0.5403613345848974,0.3290696330347297&amp;width=800&amp;height=800&amp;v=1dd768e4ab71910",
    "source": "ai",
    "id": "d99144d05fa4",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "arnolfini",
@@ -1111,12 +1295,14 @@
    "image": "https://arnolfini.org.uk/app/uploads/2025/12/Joy-Gregory-Catching-Flies-with-Honey-2026-Installation-View-at-Arnolfini.-Courtesy-of-the-artist-and-Arnolfini.-Photography-by-Dan-Weill.-18-1024x683.jpg",
    "source": "ai",
    "id": "3e89cf3ffd8c",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "southampton-city-art-gallery",
    "title": "The Keepers: COMMON-ING",
-   "artist": "The Keepers",
+   "artist": null,
    "start": "2026-10-17",
    "end": "2027-01-31",
    "precision": "day",
@@ -1125,12 +1311,14 @@
    "image": null,
    "source": "ai",
    "id": "1edc55043219",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "fitzwilliam",
    "title": "An Enamel Revolution: China and the World",
-   "artist": "An Enamel Revolution",
+   "artist": null,
    "start": "2026-10-20",
    "end": "2027-02-21",
    "precision": "day",
@@ -1139,7 +1327,11 @@
    "image": "https://content.fitz.ms/fitz-website/assets/An-Enamel-Revolution-WEBSITE-HEADER-1920x1620.jpg?key=banner",
    "source": "ai",
    "id": "dc17b96f5743",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Craft & design"
+   ]
   },
   {
    "gallery": "fitzwilliam",
@@ -1153,7 +1345,9 @@
    "image": "https://content.fitz.ms/fitz-website/assets/1920-WEBHEADER-HR_Tate_N04999.jpg?key=banner",
    "source": "ai",
    "id": "12916a0bd423",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "mk-gallery",
@@ -1167,7 +1361,9 @@
    "image": "https://mkgallery.org/wp-content/uploads/2026/02/3.-L.S.-Lowry-Level-Crossing-1946-Oil-on-canvas-The-Lowry-Collection-Salford-©-The-Lowry-Collection-Salford-1-scaled.jpg",
    "source": "ai",
    "id": "ed5c3b9111a3",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "estorick",
@@ -1181,7 +1377,9 @@
    "image": "https://www.estorickcollection.com/img/asset/bWFpbi9pbWcvRXhoaWJpdGlvbnMvMjgtc2VuemEtdGl0b2xvLTI4LS0tMjV4MzUtLS0xOTg0LS0tYWNyaWxpY2ktc3UtdGVsYS5qcGc=?w=600&fit=crop&s=37cab53ba473e8f57bea0e5572567f43",
    "source": "ai",
    "id": "34a07d2dad8b",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "ikon",
@@ -1195,7 +1393,9 @@
    "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
    "source": "ai",
    "id": "9c961d1baea3",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "southampton-city-art-gallery",
@@ -1209,7 +1409,9 @@
    "image": null,
    "source": "ai",
    "id": "5cd3fe01974b",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "arnolfini",
@@ -1223,7 +1425,9 @@
    "image": "https://arnolfini.org.uk/app/uploads/2026/10/4I0A9835.jpg",
    "source": "ai",
    "id": "a46a29057dc7",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "saatchi",
@@ -1237,7 +1441,14 @@
    "image": "https://www.saatchigallery.com/wp-content/uploads/2023/01/saatchi-logo-black.jpg",
    "source": "ai",
    "id": "840c665ac915",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "21st century"
+   ],
+   "medium": [
+    "Sculpture",
+    "Craft & design"
+   ]
   },
   {
    "gallery": "va",
@@ -1251,7 +1462,12 @@
    "image": "https://assets-cdn.vam.ac.uk/2026/06/09/08/47/24/311426e7-ade9-4233-9ade-5cdd76380163/640.jpg",
    "source": "ai",
    "id": "e181edb0c2a4",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Craft & design",
+    "History & antiquities"
+   ]
   },
   {
    "gallery": "gainsboroughs-house",
@@ -1265,7 +1481,11 @@
    "image": "https://gainsborough.org/wp-content/uploads/2026/07/Georg-Wilson-1024x819.jpg",
    "source": "jsonld",
    "id": "b0078ab4d65f",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "History & antiquities"
+   ]
   },
   {
    "gallery": "gainsboroughs-house",
@@ -1279,7 +1499,9 @@
    "image": "https://gainsborough.org/wp-content/uploads/2026/07/Glenn-Brown-1024x819.jpg",
    "source": "jsonld",
    "id": "6e42ac9567bc",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "gainsboroughs-house",
@@ -1293,7 +1515,9 @@
    "image": "https://gainsborough.org/wp-content/uploads/2026/07/Monica-Poole-1024x819.jpg",
    "source": "jsonld",
    "id": "023ca4115327",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "hastings-contemporary",
@@ -1307,7 +1531,9 @@
    "image": "https://www.hastingscontemporary.org/wp-content/uploads/2026/10/AMICIS1.jpg",
    "source": "ai",
    "id": "6a32a964c33b",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "tate-britain",
@@ -1321,7 +1547,41 @@
    "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Tate_Website_-_VBDG_2.width-600.jpg",
    "source": "links",
    "id": "576e86329b99",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
+  },
+  {
+   "gallery": "sainsbury-centre",
+   "title": "Ecstasy and the Aftermath",
+   "artist": null,
+   "start": "2026-11-13",
+   "end": "2027-04-11",
+   "precision": "day",
+   "date_text": "13 Nov 2026 - 11 Apr 2027",
+   "url": "https://sainsburymuseum.com/whats-on/ecstasy-and-the-aftermath/",
+   "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/Events-thumb-Ithell-Colquhoun-The-Tree-of-Veins-1940-41.jpg",
+   "source": "ai",
+   "id": "48d41f28f34e",
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
+  },
+  {
+   "gallery": "sainsbury-centre",
+   "title": "The Last Human Kiss",
+   "artist": null,
+   "start": "2026-11-13",
+   "end": "2027-04-11",
+   "precision": "day",
+   "date_text": "13 Nov 2026 - 11 Apr 2027",
+   "url": "https://sainsburymuseum.com/whats-on/the-last-human-kiss/",
+   "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/08/Auguste-Rodin-The-Kiss-1901.jpg",
+   "source": "ai",
+   "id": "c35351f68de7",
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "firstsite",
@@ -1335,7 +1595,9 @@
    "image": "https://firstsite.uk/wp-content/uploads/2026/10/Jo-Chapman-and-Molly-Thomson_-Chance-Encounters.jpg",
    "source": "ai",
    "id": "5a60c91c5977",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "towner",
@@ -1349,7 +1611,9 @@
    "image": "https://townereastbourne.org.uk/media/pages/whats-on/maybe-ryan-gander/09121b2d37-1782902142/closed-systems_2024_ryan-gander_02_photography-by-andrea-rossetti-1200x630-crop.jpg",
    "source": "ai",
    "id": "9fcdeac4e554",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "turner-contemporary",
@@ -1363,7 +1627,9 @@
    "image": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Exhibitions/Nicole-Eisenman/5.-Installation-view-of-Nicole-Eisenman_-Perpetual-Motion-Machine-with-Museum-Piece-con-Gas-2026.-Courtesy-the-artist-and-Turner-Contemporary.-Photo_-Thierry-Bal.-©-Turner-Contemporary.JPG?w=1200&h=630&q=82&auto=format&fit=crop&crop=focalpoint&fp-x=0.7132&fp-y=0.5797&dm=1794660670&s=cc7116486b7edd87af9fe2ec5358763c",
    "source": "ai",
    "id": "52231e1e699a",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "lightbox",
@@ -1377,7 +1643,9 @@
    "image": "https://www.thelightbox.org.uk/lightbox_gallery.jpg",
    "source": "ai",
    "id": "ba55e768f050",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "royal-academy",
@@ -1391,7 +1659,9 @@
    "image": "https://cdn.royalacademy.org.uk/images/mwovrxh51xunju0pge.jpg?width=800&ratio=4:3&format=auto",
    "source": "ai",
    "id": "480819655e8c",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "towner",
@@ -1405,7 +1675,9 @@
    "image": "https://townereastbourne.org.uk/media/pages/whats-on/michaela-yearwood-dan/d2ed796801-1794478024/michaela-yearwood-dan-the-practice-of-liberation-0058-1-1200x630-crop.jpg",
    "source": "ai",
    "id": "f33fc2961fc9",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "royal-academy",
@@ -1419,7 +1691,11 @@
    "image": "https://cdn.royalacademy.org.uk/images/00tadbpgz65wqiib.jpg?width=800&ratio=4:3&format=auto",
    "source": "ai",
    "id": "1dea4af1be8c",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "20th century"
+   ],
+   "medium": []
   },
   {
    "gallery": "national-gallery",
@@ -1433,7 +1709,9 @@
    "image": "https://www.nationalgallery.org.uk/media/lt0hqug1/van-eyck-ng0222-exhibition-hero-slideshow-phase-2-2000x1000.jpg?cc=0.08538107676048802,-0.0036529122966609587,0.164618923239512,0.0036529122966609587&amp;width=800&amp;height=800&amp;v=1dd76838acae910",
    "source": "ai",
    "id": "43d4ee5a6c59",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "photographers-gallery",
@@ -1447,7 +1725,9 @@
    "image": "https://thephotographersgallery.org.uk/sites/default/files/styles/meta_facebook/public/images/banner%20image%20for%20website%20%28juno%20calypso%29.jpg.webp?itok=cbbQo9EV",
    "source": "ai",
    "id": "2855ca862237",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "lightbox",
@@ -1461,11 +1741,13 @@
    "image": "https://www.thelightbox.org.uk/lightbox_gallery.jpg",
    "source": "ai",
    "id": "8bdad59a4619",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "de-la-warr",
-   "title": "Light Play",
+   "title": "Creative Sidley presents: Light Play",
    "artist": null,
    "start": "2026-12-02",
    "end": "2026-12-24",
@@ -1475,12 +1757,14 @@
    "image": null,
    "source": "ai",
    "id": "b4336b311226",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "modern-art-oxford",
    "title": "Vital Commons: Practice/s for Uncertain Times",
-   "artist": "Vital Commons",
+   "artist": null,
    "start": "2026-12-05",
    "end": "2027-03-21",
    "precision": "day",
@@ -1489,7 +1773,9 @@
    "image": null,
    "source": "ai",
    "id": "71a142d45617",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "south-london-gallery",
@@ -1503,7 +1789,29 @@
    "image": "https://www.southlondongallery.org/wp-content/uploads/2026/10/South-London-Gallery-Kang-Seung-Lee-Low-Res-9.jpg",
    "source": "ai",
    "id": "711b8c05f49a",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "20th century"
+   ],
+   "medium": []
+  },
+  {
+   "gallery": "sainsbury-centre",
+   "title": "Love Stories",
+   "artist": null,
+   "start": "2026-12-18",
+   "end": "2027-05-30",
+   "precision": "day",
+   "date_text": "18 Dec 2026 - 30 May 2027",
+   "url": "https://sainsburymuseum.com/whats-on/love-stories/",
+   "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/Ollie-Adegboye-Theo-Collard-Peters-London-2022.jpg",
+   "source": "ai",
+   "id": "f146984019af",
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Photography"
+   ]
   },
   {
    "gallery": "lightbox",
@@ -1517,12 +1825,16 @@
    "image": "https://www.thelightbox.org.uk/lightbox_gallery.jpg",
    "source": "ai",
    "id": "3cd6877bbd7a",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "compton-verney",
    "title": "Returning Currents: A Ritual for Many Futures",
-   "artist": "Returning Currents",
+   "artist": null,
    "start": "2027-01-13",
    "end": "2027-02-28",
    "precision": "day",
@@ -1531,7 +1843,11 @@
    "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
    "source": "ai",
    "id": "004ff9fe9f6f",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Film & installation"
+   ]
   },
   {
    "gallery": "compton-verney",
@@ -1545,7 +1861,9 @@
    "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
    "source": "ai",
    "id": "6598dfa74a38",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "holburne",
@@ -1559,7 +1877,11 @@
    "image": "https://holburne.org/wp-content/uploads/2026/10/The-Overlook-h-50-cm-x-70-cm-scaled.jpg",
    "source": "ai",
    "id": "374b31976e38",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "two-temple-place",
@@ -1573,7 +1895,11 @@
    "image": "https://twotempleplace.org/wp-content/uploads/2017/12/TTP-logo.png",
    "source": "ai",
    "id": "37cd45ef7697",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Craft & design"
+   ]
   },
   {
    "gallery": "barbican",
@@ -1587,7 +1913,12 @@
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-10/Copy%20of%20BLM4.jpg.avif?itok=BPAnev4l",
    "source": "ai",
    "id": "3f9b31797ee3",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Photography",
+    "Film & installation"
+   ]
   },
   {
    "gallery": "holburne",
@@ -1601,7 +1932,12 @@
    "image": "https://holburne.org/wp-content/uploads/2026/10/Playing-God.jpg",
    "source": "ai",
    "id": "8f7ddd1b0246",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Sculpture",
+    "Film & installation"
+   ]
   },
   {
    "gallery": "holburne",
@@ -1615,7 +1951,11 @@
    "image": "https://holburne.org/wp-content/uploads/2026/10/William-De-Morgan-Dragon-Charger-c1880-1-scaled.jpg",
    "source": "ai",
    "id": "e3b1584262f8",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Craft & design"
+   ]
   },
   {
    "gallery": "serpentine",
@@ -1629,7 +1969,9 @@
    "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/09/9-Central-Park-1200x627.jpg",
    "source": "ai",
    "id": "2ef8cb324372",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "spike-island",
@@ -1643,7 +1985,14 @@
    "image": "https://www.spikeisland.org.uk/wp-content/uploads/2026/01/Ozgur-Kar-at-Kunsthalle-Basel.-Photo-Philipp-Hanger-Kunsthalle-Basel-1024x683.png",
    "source": "ai",
    "id": "af81910f6621",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "20th century"
+   ],
+   "medium": [
+    "Sculpture",
+    "Film & installation"
+   ]
   },
   {
    "gallery": "arnolfini",
@@ -1657,7 +2006,9 @@
    "image": "https://arnolfini.org.uk/app/uploads/2026/03/Passio_DenizGuzel_web-.jpg",
    "source": "ai",
    "id": "945e2ddec600",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "national-gallery",
@@ -1671,7 +2022,11 @@
    "image": "https://www.nationalgallery.org.uk/media/gyznvlvp/catharina-van-hemessen-ng4732-detail-01-exhibition-hero-slideshow-phase-2-2000x1000.jpg?cc=0.11718146923668558,0.008011934804283482,0.16208301453826054,0.023925321947119233&amp;width=800&amp;height=800&amp;v=1dd76aa07fea630",
    "source": "ai",
    "id": "b56754cc6511",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "barbican",
@@ -1685,7 +2040,11 @@
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Ustad%20Museum.jpg.avif?itok=FjBvGXdn",
    "source": "ai",
    "id": "e986a7722e7f",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Photography"
+   ]
   },
   {
    "gallery": "compton-verney",
@@ -1699,7 +2058,11 @@
    "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
    "source": "ai",
    "id": "01b6d3c7722b",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Photography"
+   ]
   },
   {
    "gallery": "ikon",
@@ -1713,7 +2076,9 @@
    "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
    "source": "ai",
    "id": "30df48dc362b",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "ikon",
@@ -1727,7 +2092,11 @@
    "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
    "source": "ai",
    "id": "d7f8ff4ecca6",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "21st century"
+   ],
+   "medium": []
   },
   {
    "gallery": "whitechapel",
@@ -1741,12 +2110,14 @@
    "image": "https://www.whitechapelgallery.org/wp-content/uploads/2026/10/thitc-frank-bowling-header-1024x576.png",
    "source": "ai",
    "id": "91a7ae347c9f",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "national-gallery",
    "title": "German Expressionism: Modern Painting 1900–1918",
-   "artist": "German Expressionism",
+   "artist": null,
    "start": "2027-03-18",
    "end": "2027-08-01",
    "precision": "day",
@@ -1755,7 +2126,13 @@
    "image": "https://www.nationalgallery.org.uk/media/i3oba0p5/german-expressionism-x12754-exhibition-hero-slideshow-phase-1-2000x1000.jpg?cc=0.04485223032878826,-0.0036529122966609587,0.21100918192260315,0.0036529122966609587&amp;width=800&amp;height=800&amp;v=1dd76877f7b4330",
    "source": "ai",
    "id": "ec4dc209bdd5",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "20th century"
+   ],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "tate-britain",
@@ -1769,7 +2146,9 @@
    "image": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Sonia_Boyce_2027_programme_lead_image.width-600.jpg",
    "source": "links",
    "id": "6d7d7da5bcb9",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "southampton-city-art-gallery",
@@ -1783,7 +2162,9 @@
    "image": null,
    "source": "ai",
    "id": "440de82af57d",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "royal-academy",
@@ -1797,7 +2178,11 @@
    "image": "https://cdn.royalacademy.org.uk/images/mowtxgru5f50youlm.jpg?width=800&ratio=4:3&format=auto",
    "source": "ai",
    "id": "deacbaca6d69",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Drawing & print"
+   ]
   },
   {
    "gallery": "barbican",
@@ -1811,7 +2196,11 @@
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/02.%20Characters%20of%20Fashion_0.jpg.avif?itok=-7CocueT",
    "source": "ai",
    "id": "7f3965455f25",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Craft & design"
+   ]
   },
   {
    "gallery": "serpentine",
@@ -1825,7 +2214,12 @@
    "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/10/83.Capture-decran-2021-07-16-a-17.12.12-1130x627.png",
    "source": "ai",
    "id": "4538b2291f28",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Sculpture",
+    "Film & installation"
+   ]
   },
   {
    "gallery": "national-gallery",
@@ -1839,7 +2233,11 @@
    "image": "https://www.nationalgallery.org.uk/media/gq4banab/collected-square-exhibition-listing-square-phase-1-800-x-800.jpg?width=800&amp;height=800&amp;v=1dd5cab78986840",
    "source": "ai",
    "id": "835cc788b642",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "21st century"
+   ],
+   "medium": []
   },
   {
    "gallery": "serpentine",
@@ -1853,7 +2251,12 @@
    "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/10/Piper2013TPTR_RulesOfTheGame3_REV-300dpi-1-1200x627.jpg",
    "source": "ai",
    "id": "81977a347c14",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "20th century",
+    "21st century"
+   ],
+   "medium": []
   },
   {
    "gallery": "national-gallery",
@@ -1867,7 +2270,11 @@
    "image": "https://www.nationalgallery.org.uk/media/wxgdm3hb/exhibition-listing-square-frankenthaler-frankenthaler-001112-800x800.jpg?width=800&amp;height=800&amp;v=1dd5598834351c0",
    "source": "ai",
    "id": "54e8a71151bd",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "arnolfini",
@@ -1881,7 +2288,11 @@
    "image": "https://arnolfini.org.uk/app/uploads/2026/11/Polly-Braden-Against-the-Tide-2026-preview-images.-Courtesy-of-the-artist-and-Arnolfini.-Photography-by-Dan-Weill-7-1024x683.jpg",
    "source": "ai",
    "id": "ba25dce6f449",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "21st century"
+   ],
+   "medium": []
   },
   {
    "gallery": "arnolfini",
@@ -1895,7 +2306,9 @@
    "image": "https://arnolfini.org.uk/app/uploads/2026/11/Roger-Hiorns.-Untitled-2005-10.-Installation-view-British-Art-Show-7-2010-11.-A-Hayward-Gallery-Touring-exhibition-organised-in-collaboration-with-galleries-across-the-cities-of-Nottingham-London--1024x773.jpg",
    "source": "ai",
    "id": "89e25f01a986",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "spike-island",
@@ -1909,7 +2322,9 @@
    "image": "https://www.spikeisland.org.uk/wp-content/uploads/2026/07/Installation-view-of-Jack-OBrien-‘The-Reward-at-Camden-Art-Centre-2024.-Photo_-Rob-Harris-1-scaled.jpg",
    "source": "ai",
    "id": "bb9c5dc3be22",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "ikon",
@@ -1923,7 +2338,11 @@
    "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
    "source": "ai",
    "id": "d8f460915076",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "21st century"
+   ],
+   "medium": []
   },
   {
    "gallery": "compton-verney",
@@ -1937,7 +2356,9 @@
    "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
    "source": "ai",
    "id": "31b7733a7191",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "royal-academy",
@@ -1951,7 +2372,11 @@
    "image": "https://cdn.royalacademy.org.uk/images/mrma0q5y1fxgjao71.jpg?width=800&ratio=4:3&format=auto",
    "source": "ai",
    "id": "f4c5c0886db0",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "21st century"
+   ],
+   "medium": []
   },
   {
    "gallery": "serpentine",
@@ -1965,7 +2390,9 @@
    "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/10/GY_W201A-1200x627.jpg",
    "source": "ai",
    "id": "c93d173fad6e",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "compton-verney",
@@ -1979,7 +2406,9 @@
    "image": "https://images.comptonverney.org.uk/uploads/2024/06/6696-0540-scaled.jpg?fit=1024%2C1024",
    "source": "ai",
    "id": "5fc3dd37427f",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "ikon",
@@ -1993,7 +2422,13 @@
    "image": "https://www.ikon-gallery.org/img/ikon-poster.jpg",
    "source": "ai",
    "id": "c9819e31cf02",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "20th century"
+   ],
+   "medium": [
+    "Photography"
+   ]
   },
   {
    "gallery": "national-gallery",
@@ -2007,7 +2442,11 @@
    "image": "https://www.nationalgallery.org.uk/media/jakhjeu1/piero-della-francesca-exhibition-listing-square-phase-1-600-x-600.jpg?width=800&amp;height=800&amp;v=1dd62cc78abfa50",
    "source": "ai",
    "id": "d875331002bd",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "serpentine",
@@ -2021,7 +2460,11 @@
    "image": "https://d37zoqglehb9o7.cloudfront.net/uploads/2026/10/HQ29-LB22099P_TBC_2025_high_quality-1200x627.jpeg",
    "source": "ai",
    "id": "8eaebec2219c",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "spike-island",
@@ -2035,7 +2478,13 @@
    "image": "https://www.spikeisland.org.uk/wp-content/uploads/2026/12/1440x961__0000s_0002_Saydam_option_06-1024x683.png",
    "source": "ai",
    "id": "472f02be7ce9",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [
+    "20th century"
+   ],
+   "medium": [
+    "Painting"
+   ]
   },
   {
    "gallery": "spike-island",
@@ -2049,7 +2498,9 @@
    "image": "https://www.spikeisland.org.uk/wp-content/uploads/2026/12/NourMobarak_The-Renaissance-Society_Courtesy-the-artist-and-Sylvia-Kouvali-Photo-Rachel-Topham-1024x683.png",
    "source": "ai",
    "id": "d6524a116b02",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   },
   {
    "gallery": "fitzwilliam",
@@ -2063,7 +2514,9 @@
    "image": "https://content.fitz.ms/fitz-website/assets/WEB-HEADER-CONSTABLE-1920x1620.jpg?key=banner",
    "source": "ai",
    "id": "13c57af485fd",
-   "first_seen": "2026-12-14"
+   "first_seen": "2026-12-14",
+   "period": [],
+   "medium": []
   }
  ]
 }

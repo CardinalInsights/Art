@@ -1,4 +1,778 @@
 {
+ "categories": {
+  "004ff9fe9f6f": {
+   "by": "keywords",
+   "medium": [
+    "Film & installation"
+   ],
+   "period": []
+  },
+  "01b6d3c7722b": {
+   "by": "keywords",
+   "medium": [
+    "Photography"
+   ],
+   "period": []
+  },
+  "023ca4115327": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "027afdb80f07": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": []
+  },
+  "0a420e514954": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "0cdf7b8e50b1": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "11277c85531b": {
+   "by": "keywords",
+   "medium": [
+    "Photography"
+   ],
+   "period": []
+  },
+  "12916a0bd423": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "13c57af485fd": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "16349bd1cabc": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "17a85fac9efa": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": [
+    "20th century",
+    "21st century"
+   ]
+  },
+  "1c1e9bb8e8a5": {
+   "by": "keywords",
+   "medium": [
+    "History & antiquities"
+   ],
+   "period": []
+  },
+  "1dea4af1be8c": {
+   "by": "keywords",
+   "medium": [],
+   "period": [
+    "20th century"
+   ]
+  },
+  "1e5c19542502": {
+   "by": "keywords",
+   "medium": [
+    "History & antiquities"
+   ],
+   "period": []
+  },
+  "1edc55043219": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "228a6788f815": {
+   "by": "keywords",
+   "medium": [
+    "Photography"
+   ],
+   "period": []
+  },
+  "22e1ce0158d5": {
+   "by": "keywords",
+   "medium": [
+    "Drawing & print"
+   ],
+   "period": []
+  },
+  "27562cbe71cb": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "2855ca862237": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "2ee7949bdee0": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "2ef8cb324372": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "30df48dc362b": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "31b7733a7191": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "32bf47226744": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "3333fa822211": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "34a07d2dad8b": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "374b31976e38": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": []
+  },
+  "37cd45ef7697": {
+   "by": "keywords",
+   "medium": [
+    "Craft & design"
+   ],
+   "period": []
+  },
+  "3cd6877bbd7a": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": []
+  },
+  "3e89cf3ffd8c": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "3f9b31797ee3": {
+   "by": "keywords",
+   "medium": [
+    "Photography",
+    "Film & installation"
+   ],
+   "period": []
+  },
+  "42060f7c5840": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "42b28d4b168b": {
+   "by": "keywords",
+   "medium": [
+    "Photography",
+    "Painting"
+   ],
+   "period": []
+  },
+  "43d4ee5a6c59": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "440de82af57d": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "4538b2291f28": {
+   "by": "keywords",
+   "medium": [
+    "Sculpture",
+    "Film & installation"
+   ],
+   "period": []
+  },
+  "45ce103198c2": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "472f02be7ce9": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": [
+    "20th century"
+   ]
+  },
+  "480819655e8c": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "48d41f28f34e": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "4ebe42161d62": {
+   "by": "keywords",
+   "medium": [],
+   "period": [
+    "21st century"
+   ]
+  },
+  "52231e1e699a": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "54e8a71151bd": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": []
+  },
+  "572943214dcf": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "576e86329b99": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "59a9487e551e": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "5a60c91c5977": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "5cd3fe01974b": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "5fc3dd37427f": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "61ea0070696a": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "6598dfa74a38": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "69d58b32bbca": {
+   "by": "keywords",
+   "medium": [],
+   "period": [
+    "20th century",
+    "21st century"
+   ]
+  },
+  "6a32a964c33b": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "6bce8528ed3a": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "6ce998dd5501": {
+   "by": "keywords",
+   "medium": [
+    "Film & installation"
+   ],
+   "period": []
+  },
+  "6d7d7da5bcb9": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "6e42ac9567bc": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "70e831c15496": {
+   "by": "keywords",
+   "medium": [
+    "Film & installation"
+   ],
+   "period": []
+  },
+  "711b8c05f49a": {
+   "by": "keywords",
+   "medium": [],
+   "period": [
+    "20th century"
+   ]
+  },
+  "71a142d45617": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "72833aa20387": {
+   "by": "keywords",
+   "medium": [
+    "Photography"
+   ],
+   "period": []
+  },
+  "78f4218e45f0": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "79dd441a82d2": {
+   "by": "keywords",
+   "medium": [
+    "Craft & design"
+   ],
+   "period": []
+  },
+  "7f3965455f25": {
+   "by": "keywords",
+   "medium": [
+    "Craft & design"
+   ],
+   "period": []
+  },
+  "80f0e1ab65a6": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "81977a347c14": {
+   "by": "keywords",
+   "medium": [],
+   "period": [
+    "20th century",
+    "21st century"
+   ]
+  },
+  "835cc788b642": {
+   "by": "keywords",
+   "medium": [],
+   "period": [
+    "21st century"
+   ]
+  },
+  "840c665ac915": {
+   "by": "keywords",
+   "medium": [
+    "Sculpture",
+    "Craft & design"
+   ],
+   "period": [
+    "21st century"
+   ]
+  },
+  "870801373297": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "874675a2ff89": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "89e25f01a986": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "8b5d10677fa8": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "8bdad59a4619": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "8d2713707ab9": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": []
+  },
+  "8db99d936c8b": {
+   "by": "keywords",
+   "medium": [
+    "Film & installation"
+   ],
+   "period": []
+  },
+  "8eaebec2219c": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": []
+  },
+  "8f7ddd1b0246": {
+   "by": "keywords",
+   "medium": [
+    "Sculpture",
+    "Film & installation"
+   ],
+   "period": []
+  },
+  "91a7ae347c9f": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "945e2ddec600": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "9c961d1baea3": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "9fcdeac4e554": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "a203dd7dd8be": {
+   "by": "keywords",
+   "medium": [
+    "Sculpture",
+    "Drawing & print"
+   ],
+   "period": [
+    "20th century"
+   ]
+  },
+  "a46a29057dc7": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "a73a34687c65": {
+   "by": "keywords",
+   "medium": [
+    "Drawing & print",
+    "Craft & design"
+   ],
+   "period": []
+  },
+  "adf3edb39298": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "af81910f6621": {
+   "by": "keywords",
+   "medium": [
+    "Sculpture",
+    "Film & installation"
+   ],
+   "period": [
+    "20th century"
+   ]
+  },
+  "b0078ab4d65f": {
+   "by": "keywords",
+   "medium": [
+    "History & antiquities"
+   ],
+   "period": []
+  },
+  "b35bb727bbda": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "b4336b311226": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "b56754cc6511": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": []
+  },
+  "b77c9682d604": {
+   "by": "keywords",
+   "medium": [
+    "Craft & design"
+   ],
+   "period": []
+  },
+  "b9bea0aa365d": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "ba25dce6f449": {
+   "by": "keywords",
+   "medium": [],
+   "period": [
+    "21st century"
+   ]
+  },
+  "ba55e768f050": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "bb8dec3f3640": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "bb9c5dc3be22": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "bc25ccb625b9": {
+   "by": "keywords",
+   "medium": [
+    "Photography"
+   ],
+   "period": []
+  },
+  "c35351f68de7": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "c93d173fad6e": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "c9819e31cf02": {
+   "by": "keywords",
+   "medium": [
+    "Photography"
+   ],
+   "period": [
+    "20th century"
+   ]
+  },
+  "ce545e83d939": {
+   "by": "keywords",
+   "medium": [
+    "Film & installation",
+    "Painting"
+   ],
+   "period": []
+  },
+  "d49041cc0dad": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": [
+    "20th century"
+   ]
+  },
+  "d6524a116b02": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "d66274f76714": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": []
+  },
+  "d7f8ff4ecca6": {
+   "by": "keywords",
+   "medium": [],
+   "period": [
+    "21st century"
+   ]
+  },
+  "d875331002bd": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": []
+  },
+  "d8f460915076": {
+   "by": "keywords",
+   "medium": [],
+   "period": [
+    "21st century"
+   ]
+  },
+  "d99144d05fa4": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": []
+  },
+  "dc17b96f5743": {
+   "by": "keywords",
+   "medium": [
+    "Craft & design"
+   ],
+   "period": []
+  },
+  "dd4d00865ee9": {
+   "by": "keywords",
+   "medium": [
+    "Craft & design"
+   ],
+   "period": []
+  },
+  "deacbaca6d69": {
+   "by": "keywords",
+   "medium": [
+    "Drawing & print"
+   ],
+   "period": []
+  },
+  "e181edb0c2a4": {
+   "by": "keywords",
+   "medium": [
+    "Craft & design",
+    "History & antiquities"
+   ],
+   "period": []
+  },
+  "e3b1584262f8": {
+   "by": "keywords",
+   "medium": [
+    "Craft & design"
+   ],
+   "period": []
+  },
+  "e922c0ff9a94": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "e986a7722e7f": {
+   "by": "keywords",
+   "medium": [
+    "Photography"
+   ],
+   "period": []
+  },
+  "ec4dc209bdd5": {
+   "by": "keywords",
+   "medium": [
+    "Painting"
+   ],
+   "period": [
+    "20th century"
+   ]
+  },
+  "ed5c3b9111a3": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "eeca2ab64b5a": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "f146984019af": {
+   "by": "keywords",
+   "medium": [
+    "Photography"
+   ],
+   "period": []
+  },
+  "f25d8573d554": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "f297485dcad7": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "f33fc2961fc9": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "f45f3ed68cfa": {
+   "by": "keywords",
+   "medium": [],
+   "period": []
+  },
+  "f4c5c0886db0": {
+   "by": "keywords",
+   "medium": [],
+   "period": [
+    "21st century"
+   ]
+  },
+  "fcaca40ea548": {
+   "by": "keywords",
+   "medium": [
+    "Film & installation"
+   ],
+   "period": []
+  }
+ },
  "first_seen": {
   "004ff9fe9f6f": "2026-12-14",
   "01b6d3c7722b": "2026-12-14",
@@ -44,6 +818,7 @@
   "45ce103198c2": "2026-12-14",
   "472f02be7ce9": "2026-12-14",
   "480819655e8c": "2026-12-14",
+  "48d41f28f34e": "2026-12-14",
   "49d81561f890": "2026-12-14",
   "4ebe42161d62": "2026-12-14",
   "52231e1e699a": "2026-12-14",
@@ -73,6 +848,7 @@
   "78f4218e45f0": "2026-12-14",
   "79dd441a82d2": "2026-12-14",
   "7f3965455f25": "2026-12-14",
+  "80f0e1ab65a6": "2026-12-14",
   "81977a347c14": "2026-12-14",
   "81f80c1f6c90": "2026-12-14",
   "835cc788b642": "2026-12-14",
@@ -110,6 +886,7 @@
   "bb8dec3f3640": "2026-12-14",
   "bb9c5dc3be22": "2026-12-14",
   "bc25ccb625b9": "2026-12-14",
+  "c35351f68de7": "2026-12-14",
   "c915347c7fbc": "2026-12-14",
   "c93d173fad6e": "2026-12-14",
   "c9819e31cf02": "2026-12-14",
@@ -139,6 +916,7 @@
   "ee2c9825eb2a": "2026-12-14",
   "ee4ef4d486cc": "2026-12-14",
   "eeca2ab64b5a": "2026-12-14",
+  "f146984019af": "2026-12-14",
   "f25d8573d554": "2026-12-14",
   "f297485dcad7": "2026-12-14",
   "f33fc2961fc9": "2026-12-14",
@@ -150,11 +928,11 @@
  },
  "health": {
   "arnolfini": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_count": 5,
-   "last_error": null,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=ai+browser)",
    "last_ok": "2026-12-14",
-   "method": "ai"
+   "method": "ai+browser"
   },
   "ashmolean": {
    "consecutive_failures": 0,
@@ -164,11 +942,11 @@
    "method": "ai"
   },
   "barber": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links)",
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links+browser)",
    "last_ok": "2026-12-14",
-   "method": "links"
+   "method": "links+browser"
   },
   "barbican": {
    "consecutive_failures": 0,
@@ -178,20 +956,20 @@
    "method": "ai"
   },
   "british-museum": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "last_count": 0,
-   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "last_error": "listings page: HTTP 403; browser retry failed: 403 even in a browser",
    "method": "-"
   },
   "camden-art-centre": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_count": 1,
-   "last_error": null,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=ai+browser)",
    "last_ok": "2026-12-14",
-   "method": "ai"
+   "method": "ai+browser"
   },
   "charleston": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "last_count": 0,
    "last_error": "no current/upcoming exhibitions found (9 items before date filter, method=ai)",
    "method": "ai"
@@ -224,9 +1002,9 @@
    "method": "auto"
   },
   "dulwich": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "last_count": 0,
-   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "last_error": "listings page: HTTP 403; browser retry failed: 403 even in a browser",
    "method": "-"
   },
   "estorick": {
@@ -251,31 +1029,31 @@
    "method": "ai"
   },
   "gainsboroughs-house": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_count": 4,
-   "last_error": null,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links+browser)",
    "last_ok": "2026-12-14",
-   "method": "jsonld"
+   "method": "links+browser"
   },
   "hastings-contemporary": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_count": 2,
-   "last_error": null,
+   "last_error": "listings page: HTTP 401 (check the address)",
    "last_ok": "2026-12-14",
-   "method": "ai"
+   "method": "-"
   },
   "hayward": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "last_count": 0,
-   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "last_error": "listings page: HTTP 403; browser retry failed: 403 even in a browser",
    "method": "-"
   },
   "henry-moore": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_count": 1,
-   "last_error": null,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=ai+browser)",
    "last_ok": "2026-12-14",
-   "method": "links"
+   "method": "ai+browser"
   },
   "holburne": {
    "consecutive_failures": 0,
@@ -292,9 +1070,9 @@
    "method": "ai"
   },
   "kettles-yard": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "last_count": 0,
-   "last_error": "listings page: certificate problem; browser retry failed: browser not available (Error)",
+   "last_error": "listings page: certificate problem; browser retry failed: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://www.kettlesyard.co.uk/whats-on/\nCall log:\n  - navigating to \"https://www.kettlesyard.co.uk/whats-on/\", waiting until \"domcontentloaded\"\n",
    "method": "-"
   },
   "lightbox": {
@@ -305,11 +1083,11 @@
    "method": "ai"
   },
   "mk-gallery": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_count": 1,
-   "last_error": null,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=ai+browser)",
    "last_ok": "2026-12-14",
-   "method": "ai"
+   "method": "ai+browser"
   },
   "modern-art-oxford": {
    "consecutive_failures": 0,
@@ -326,21 +1104,21 @@
    "method": "ai"
   },
   "newlands-house": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "last_count": 0,
    "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=ai)",
    "method": "ai"
   },
   "npg": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "last_count": 0,
-   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "last_error": "listings page: HTTP 403; browser retry failed: 403 even in a browser",
    "method": "-"
   },
   "pallant-house": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "last_count": 0,
-   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "last_error": "listings page: HTTP 403; browser retry failed: 403 even in a browser",
    "method": "-"
   },
   "photographers-gallery": {
@@ -365,10 +1143,11 @@
    "method": "ai"
   },
   "sainsbury-centre": {
-   "consecutive_failures": 2,
-   "last_count": 0,
-   "last_error": "listings page: HTTP 405; browser retry failed: browser not available (Error)",
-   "method": "-"
+   "consecutive_failures": 0,
+   "last_count": 4,
+   "last_error": null,
+   "last_ok": "2026-12-14",
+   "method": "ai"
   },
   "serpentine": {
    "consecutive_failures": 0,
@@ -399,25 +1178,25 @@
    "method": "ai"
   },
   "tate-britain": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_count": 3,
-   "last_error": null,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=ai+browser)",
    "last_ok": "2026-12-14",
-   "method": "links"
+   "method": "ai+browser"
   },
   "tate-modern": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_count": 2,
-   "last_error": null,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=ai+browser)",
    "last_ok": "2026-12-14",
-   "method": "links"
+   "method": "ai+browser"
   },
   "towner": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_count": 3,
-   "last_error": null,
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=ai+browser)",
    "last_ok": "2026-12-14",
-   "method": "ai"
+   "method": "ai+browser"
   },
   "turner-contemporary": {
    "consecutive_failures": 0,
@@ -441,23 +1220,23 @@
    "method": "ai"
   },
   "victoria-art-gallery": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "last_count": 0,
-   "last_error": "listings page: HTTP 403; browser retry failed: browser not available (Error)",
+   "last_error": "listings page: HTTP 403; browser retry failed: 403 even in a browser",
    "method": "-"
   },
   "wallace": {
-   "consecutive_failures": 2,
+   "consecutive_failures": 3,
    "last_count": 0,
-   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=links)",
-   "method": "links"
+   "last_error": "no current/upcoming exhibitions found (0 items before date filter, method=ai+browser)",
+   "method": "ai+browser"
   },
   "watts-gallery": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_count": 2,
-   "last_error": null,
+   "last_error": "listings page: HTTP 403; browser retry failed: 403 even in a browser",
    "last_ok": "2026-12-14",
-   "method": "ai"
+   "method": "-"
   },
   "whitechapel": {
    "consecutive_failures": 0,
@@ -469,64 +1248,8 @@
  },
  "listing_cache": {
   "arnolfini": {
-   "hash": "025c9fdbf7262c9736b8692a1711e8b356617245",
-   "items": [
-    {
-     "artist": "Joy Gregory",
-     "date_text": "17 October 2026 – 07 February 2027",
-     "end": "2027-02-07",
-     "image": null,
-     "precision": "day",
-     "source": "ai",
-     "start": "2026-10-17",
-     "title": "Joy Gregory: Catching Flies with Honey",
-     "url": "https://arnolfini.org.uk/whatson/joygregory/"
-    },
-    {
-     "artist": null,
-     "date_text": "31 October 2026 – 31 January 2027",
-     "end": "2027-01-31",
-     "image": null,
-     "precision": "day",
-     "source": "ai",
-     "start": "2026-10-31",
-     "title": "Prison Mobile Library Project",
-     "url": "https://arnolfini.org.uk/whatson/prison-mobile-library-project/"
-    },
-    {
-     "artist": "Michaela Yearwood-Dan",
-     "date_text": "27 February – 23 May 2027",
-     "end": "2027-05-23",
-     "image": null,
-     "precision": "day",
-     "source": "ai",
-     "start": "2027-02-27",
-     "title": "Michaela Yearwood-Dan: The Practice of Liberation",
-     "url": "https://arnolfini.org.uk/whatson/michaela-yearwood-dan-the-practice-of-liberation/"
-    },
-    {
-     "artist": null,
-     "date_text": "19 June – 19 September 2027",
-     "end": "2027-09-19",
-     "image": null,
-     "precision": "day",
-     "source": "ai",
-     "start": "2027-06-19",
-     "title": "British Art Show 10: A Chorus of Strangers",
-     "url": "https://arnolfini.org.uk/whatson/british-art-show-10-a-chorus-of-strangers-exhibition/"
-    },
-    {
-     "artist": null,
-     "date_text": "19 June – 19 September 2027",
-     "end": "2027-09-19",
-     "image": null,
-     "precision": "day",
-     "source": "ai",
-     "start": "2027-06-19",
-     "title": "Bristol Fringe 2027",
-     "url": "https://arnolfini.org.uk/whatson/bristol-fringe-2027/"
-    }
-   ]
+   "hash": "a00f671b1dd8bdbce3c393aba6afbba63085fc02",
+   "items": []
   },
   "ashmolean": {
    "hash": "f9bbc6af7d5bc57a617d9c1f3edea12f0dc6fb6a",
@@ -578,7 +1301,7 @@
    ]
   },
   "barber": {
-   "hash": "aa0283f5606afdb2b68fa3c87d7fbab88b05ccff",
+   "hash": "867fca6ec3f81113eb76b3f5088dced2039f91a4",
    "items": []
   },
   "barbican": {
@@ -653,20 +1376,8 @@
    ]
   },
   "camden-art-centre": {
-   "hash": "aafd5c92e32d89754ea5134207179f0d8fc0b1b7",
-   "items": [
-    {
-     "artist": null,
-     "date_text": "11 Sep 2026–17 Jan 2027",
-     "end": "2027-01-17",
-     "image": null,
-     "precision": "day",
-     "source": "ai",
-     "start": "2026-09-11",
-     "title": "A hard line to bend",
-     "url": "https://camdenartcentre.org/whats-on/a-hard-line-to-bend?elevation=Headline"
-    }
-   ]
+   "hash": "a00f671b1dd8bdbce3c393aba6afbba63085fc02",
+   "items": []
   },
   "charleston": {
    "hash": "0a477b6e7526f21a5aa3abd67c5ff2e48c934f82",
@@ -882,7 +1593,7 @@
    ]
   },
   "de-la-warr": {
-   "hash": "02aa975e2a7ab815feaba086b2ad11c7d5e1c1a2",
+   "hash": "cb6047a78b298a4e62b4215f9284a802cb85250b",
    "items": [
     {
      "artist": "Tschabalala Self",
@@ -925,7 +1636,7 @@
      "precision": "day",
      "source": "ai",
      "start": "2026-12-02",
-     "title": "Light Play",
+     "title": "Creative Sidley presents: Light Play",
      "url": "https://www.dlwp.com/event/light-play/"
     }
    ]
@@ -1076,6 +1787,10 @@
      "url": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/constable-mindscapes"
     }
    ]
+  },
+  "gainsboroughs-house": {
+   "hash": "cd217ab3e1f05791ed5651e1850da4734a10474d",
+   "items": []
   },
   "hastings-contemporary": {
    "hash": "f167d9a20bfbadd7b04139550d5494f9ec670b21",
@@ -1289,20 +2004,8 @@
    ]
   },
   "mk-gallery": {
-   "hash": "ed6c1a385548e039f6685402b8add3295459d04a",
-   "items": [
-    {
-     "artist": "L.S. Lowry",
-     "date_text": "24 October 2026 - 28 February 2027",
-     "end": "2027-02-28",
-     "image": null,
-     "precision": "day",
-     "source": "ai",
-     "start": "2026-10-24",
-     "title": "L.S. Lowry The Theatre of Life",
-     "url": "https://mkgallery.org/event/l-s-lowry-the-battle-of-life/"
-    }
-   ]
+   "hash": "a00f671b1dd8bdbce3c393aba6afbba63085fc02",
+   "items": []
   },
   "modern-art-oxford": {
    "hash": "3e853d4970152c0d0b2cfe32961c2059ae1502fa",
@@ -1642,6 +2345,55 @@
     }
    ]
   },
+  "sainsbury-centre": {
+   "hash": "329699b7b52e553604306daf046ece4f1d7177d9",
+   "items": [
+    {
+     "artist": null,
+     "date_text": "13 Nov 2026 - 11 Apr 2027",
+     "end": "2027-04-11",
+     "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2025/11/Goldweight-representing-human-couple-c.1700-%E2%80%93-1899.-Photo-Denisa-Ilie-header-1024x578.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-11-13",
+     "title": "The Last Human Kiss",
+     "url": "https://sainsburymuseum.com/whats-on/the-last-human-kiss/"
+    },
+    {
+     "artist": null,
+     "date_text": "13 Nov 2026 - 11 Apr 2027",
+     "end": "2027-04-11",
+     "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/Events-thumb-Ithell-Colquhoun-The-Tree-of-Veins-1940-41-1024x733.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-11-13",
+     "title": "Ecstasy and the Aftermath",
+     "url": "https://sainsburymuseum.com/whats-on/ecstasy-and-the-aftermath/"
+    },
+    {
+     "artist": "Seyi Adelekun",
+     "date_text": "20 Jun 2026 - 30 May 2027",
+     "end": "2027-05-30",
+     "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/04/Tree-of-Life_Seyi-Adelekun-%C2%A9Ethel-Aanyu-1024x683.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-06-20",
+     "title": "Tree of Life",
+     "url": "https://sainsburymuseum.com/whats-on/tree-of-life/"
+    },
+    {
+     "artist": null,
+     "date_text": "18 Dec 2026 - 30 May 2027",
+     "end": "2027-05-30",
+     "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/Ollie-Adegboye-Theo-Collard-Peters-London-2022-819x1024.jpg",
+     "precision": "day",
+     "source": "ai",
+     "start": "2026-12-18",
+     "title": "Love Stories",
+     "url": "https://sainsburymuseum.com/whats-on/love-stories/"
+    }
+   ]
+  },
   "serpentine": {
    "hash": "c5f4e27d553c91b16503f03abecf06a238e718f9",
    "items": [
@@ -1869,42 +2621,8 @@
    "items": []
   },
   "towner": {
-   "hash": "c36c5186879a247ce8430421b5e54c4e807f2ad5",
-   "items": [
-    {
-     "artist": "Eric Ravilious",
-     "date_text": null,
-     "end": null,
-     "image": null,
-     "precision": "month",
-     "source": "ai",
-     "start": null,
-     "title": "The Ravilious Collection",
-     "url": "https://townereastbourne.org.uk/whats-on/the-ravilious-collection"
-    },
-    {
-     "artist": "Michaela Yearwood-Dan",
-     "date_text": null,
-     "end": null,
-     "image": null,
-     "precision": "month",
-     "source": "ai",
-     "start": null,
-     "title": "Michaela Yearwood-Dan: The Practice of Liberation",
-     "url": "https://townereastbourne.org.uk/whats-on/michaela-yearwood-dan"
-    },
-    {
-     "artist": "Ryan Gander",
-     "date_text": null,
-     "end": null,
-     "image": null,
-     "precision": "month",
-     "source": "ai",
-     "start": null,
-     "title": "Maybe: Ryan Gander",
-     "url": "https://townereastbourne.org.uk/whats-on/maybe-ryan-gander"
-    }
-   ]
+   "hash": "a00f671b1dd8bdbce3c393aba6afbba63085fc02",
+   "items": []
   },
   "turner-contemporary": {
    "hash": "8705fda8fa1dd9aca06d3255c2e4a122f152d733",
@@ -2052,7 +2770,7 @@
    ]
   },
   "whitechapel": {
-   "hash": "d66cbe1d7adfc1b22b1aab0f66a8af2b0dc4b4c3",
+   "hash": "c451d94c98273a362d29dc5b38da01b077284fa3",
    "items": [
     {
      "artist": "Cecilia Vicuña",
@@ -2854,6 +3572,54 @@
    "precision": "day",
    "start": "2026-11-07",
    "title": "NewlandsHouse.Gallery"
+  },
+  "https://sainsburymuseum.com/whats-on/ecstasy-and-the-aftermath/": {
+   "artist": null,
+   "canonical": "https://sainsburymuseum.com/whats-on/ecstasy-and-the-aftermath/",
+   "date_text": null,
+   "description": "Reflecting on how deep connections are formed, broken, remembered and mourned, this exhibition asks whether love ever truly ends.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/Events-thumb-Ithell-Colquhoun-The-Tree-of-Veins-1940-41.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Ecstasy and the Aftermath"
+  },
+  "https://sainsburymuseum.com/whats-on/love-stories/": {
+   "artist": null,
+   "canonical": "https://sainsburymuseum.com/whats-on/love-stories/",
+   "date_text": null,
+   "description": "Love Stories is an exhibition of photography that explores love as it shapes our everyday lives.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/Ollie-Adegboye-Theo-Collard-Peters-London-2022.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Love Stories"
+  },
+  "https://sainsburymuseum.com/whats-on/the-last-human-kiss/": {
+   "artist": null,
+   "canonical": "https://sainsburymuseum.com/whats-on/the-last-human-kiss/",
+   "date_text": null,
+   "description": "This exhibition explores how the kiss has shaped human ideas of love, intimacy, devotion, betrayal and belonging, and traces how artists have returned to the kiss as a way of thinking about human connection and condition.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/08/Auguste-Rodin-The-Kiss-1901.jpg",
+   "precision": null,
+   "start": null,
+   "title": "The Last Human Kiss"
+  },
+  "https://sainsburymuseum.com/whats-on/tree-of-life/": {
+   "artist": null,
+   "canonical": "https://sainsburymuseum.com/whats-on/tree-of-life/",
+   "date_text": null,
+   "description": "In Tree of Life, Adelekun honours the significance of trees as anchors of cultural memory, planetary health and ecological balance between the earthly and the divine. The work holds space for reflection, remembrance and reconnection with the forces that sustain life.",
+   "end": null,
+   "fetched": "2026-12-14",
+   "image": "https://scva-sainsburymuseum-images.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/04/Tree-of-Life-photo-by-Kat-Mager.jpg",
+   "precision": null,
+   "start": null,
+   "title": "Tree of Life"
   },
   "https://southamptoncityartgallery.com/whats-on/art-then-british-painting-sculpture-and-drawing-1910-1960/": {
    "artist": null,
