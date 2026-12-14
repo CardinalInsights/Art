@@ -1,0 +1,382 @@
+{
+ "generated_at": "2026-12-14T00:00:00+00:00",
+ "galleries": [
+  {
+   "id": "tate-modern",
+   "name": "Tate Modern",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.tate.org.uk/visit/tate-modern",
+   "travel_mins": 0
+  },
+  {
+   "id": "tate-britain",
+   "name": "Tate Britain",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.tate.org.uk/visit/tate-britain",
+   "travel_mins": 0
+  },
+  {
+   "id": "national-gallery",
+   "name": "National Gallery",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.nationalgallery.org.uk",
+   "travel_mins": 0
+  },
+  {
+   "id": "npg",
+   "name": "National Portrait Gallery",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.npg.org.uk",
+   "travel_mins": 0
+  },
+  {
+   "id": "royal-academy",
+   "name": "Royal Academy of Arts",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.royalacademy.org.uk",
+   "travel_mins": 0
+  },
+  {
+   "id": "hayward",
+   "name": "Hayward Gallery",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.southbankcentre.co.uk/venues/hayward-gallery",
+   "travel_mins": 0
+  },
+  {
+   "id": "serpentine",
+   "name": "Serpentine",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.serpentinegalleries.org",
+   "travel_mins": 0
+  },
+  {
+   "id": "whitechapel",
+   "name": "Whitechapel Gallery",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.whitechapelgallery.org",
+   "travel_mins": 0
+  },
+  {
+   "id": "barbican",
+   "name": "Barbican Art Gallery",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.barbican.org.uk",
+   "travel_mins": 0
+  },
+  {
+   "id": "dulwich",
+   "name": "Dulwich Picture Gallery",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.dulwichpicturegallery.org.uk",
+   "travel_mins": 0
+  },
+  {
+   "id": "courtauld",
+   "name": "The Courtauld Gallery",
+   "town": "London",
+   "region": "London",
+   "url": "https://courtauld.ac.uk",
+   "travel_mins": 0
+  },
+  {
+   "id": "wallace",
+   "name": "The Wallace Collection",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.wallacecollection.org",
+   "travel_mins": 0
+  },
+  {
+   "id": "va",
+   "name": "V&A South Kensington",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.vam.ac.uk",
+   "travel_mins": 0
+  },
+  {
+   "id": "british-museum",
+   "name": "British Museum",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.britishmuseum.org",
+   "travel_mins": 0
+  },
+  {
+   "id": "saatchi",
+   "name": "Saatchi Gallery",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.saatchigallery.com",
+   "travel_mins": 0
+  },
+  {
+   "id": "camden-art-centre",
+   "name": "Camden Art Centre",
+   "town": "London",
+   "region": "London",
+   "url": "https://camdenartcentre.org",
+   "travel_mins": 0
+  },
+  {
+   "id": "estorick",
+   "name": "Estorick Collection",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.estorickcollection.com",
+   "travel_mins": 0
+  },
+  {
+   "id": "photographers-gallery",
+   "name": "The Photographers' Gallery",
+   "town": "London",
+   "region": "London",
+   "url": "https://thephotographersgallery.org.uk",
+   "travel_mins": 0
+  },
+  {
+   "id": "south-london-gallery",
+   "name": "South London Gallery",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.southlondongallery.org",
+   "travel_mins": 0
+  },
+  {
+   "id": "two-temple-place",
+   "name": "Two Temple Place",
+   "town": "London",
+   "region": "London",
+   "url": "https://www.twotempleplace.org",
+   "travel_mins": 0
+  },
+  {
+   "id": "turner-contemporary",
+   "name": "Turner Contemporary",
+   "town": "Margate",
+   "region": "South East",
+   "url": "https://turnercontemporary.org",
+   "travel_mins": 95
+  },
+  {
+   "id": "pallant-house",
+   "name": "Pallant House Gallery",
+   "town": "Chichester",
+   "region": "South East",
+   "url": "https://pallant.org.uk",
+   "travel_mins": 100
+  },
+  {
+   "id": "towner",
+   "name": "Towner Eastbourne",
+   "town": "Eastbourne",
+   "region": "South East",
+   "url": "https://www.townereastbourne.org.uk",
+   "travel_mins": 95
+  },
+  {
+   "id": "de-la-warr",
+   "name": "De La Warr Pavilion",
+   "town": "Bexhill-on-Sea",
+   "region": "South East",
+   "url": "https://www.dlwp.com",
+   "travel_mins": 110
+  },
+  {
+   "id": "hastings-contemporary",
+   "name": "Hastings Contemporary",
+   "town": "Hastings",
+   "region": "South East",
+   "url": "https://www.hastingscontemporary.org",
+   "travel_mins": 100
+  },
+  {
+   "id": "charleston",
+   "name": "Charleston",
+   "town": "Firle / Lewes",
+   "region": "South East",
+   "url": "https://www.charleston.org.uk",
+   "travel_mins": 90
+  },
+  {
+   "id": "ditchling",
+   "name": "Ditchling Museum of Art + Craft",
+   "town": "Ditchling",
+   "region": "South East",
+   "url": "https://www.ditchlingmuseumartcraft.org.uk",
+   "travel_mins": 80
+  },
+  {
+   "id": "watts-gallery",
+   "name": "Watts Gallery – Artists' Village",
+   "town": "Compton, Guildford",
+   "region": "South East",
+   "url": "https://www.wattsgallery.org.uk",
+   "travel_mins": 60
+  },
+  {
+   "id": "lightbox",
+   "name": "The Lightbox",
+   "town": "Woking",
+   "region": "South East",
+   "url": "https://www.thelightbox.org.uk",
+   "travel_mins": 35
+  },
+  {
+   "id": "newlands-house",
+   "name": "Newlands House Gallery",
+   "town": "Petworth",
+   "region": "South East",
+   "url": "https://newlandshouse.gallery",
+   "travel_mins": 105
+  },
+  {
+   "id": "southampton-city-art-gallery",
+   "name": "Southampton City Art Gallery",
+   "town": "Southampton",
+   "region": "South East",
+   "url": "https://southamptoncityartgallery.com",
+   "travel_mins": 85
+  },
+  {
+   "id": "ashmolean",
+   "name": "Ashmolean Museum",
+   "town": "Oxford",
+   "region": "West & Midlands",
+   "url": "https://www.ashmolean.org",
+   "travel_mins": 60
+  },
+  {
+   "id": "modern-art-oxford",
+   "name": "Modern Art Oxford",
+   "town": "Oxford",
+   "region": "West & Midlands",
+   "url": "https://www.modernartoxford.org.uk",
+   "travel_mins": 60
+  },
+  {
+   "id": "mk-gallery",
+   "name": "MK Gallery",
+   "town": "Milton Keynes",
+   "region": "West & Midlands",
+   "url": "https://www.mkgallery.org",
+   "travel_mins": 45
+  },
+  {
+   "id": "compton-verney",
+   "name": "Compton Verney",
+   "town": "Warwickshire",
+   "region": "West & Midlands",
+   "url": "https://www.comptonverney.org.uk",
+   "travel_mins": 110
+  },
+  {
+   "id": "ikon",
+   "name": "Ikon Gallery",
+   "town": "Birmingham",
+   "region": "West & Midlands",
+   "url": "https://www.ikon-gallery.org",
+   "travel_mins": 85
+  },
+  {
+   "id": "barber",
+   "name": "The Barber Institute of Fine Arts",
+   "town": "Birmingham",
+   "region": "West & Midlands",
+   "url": "https://barber.org.uk",
+   "travel_mins": 105
+  },
+  {
+   "id": "arnolfini",
+   "name": "Arnolfini",
+   "town": "Bristol",
+   "region": "West & Midlands",
+   "url": "https://arnolfini.org.uk",
+   "travel_mins": 100
+  },
+  {
+   "id": "spike-island",
+   "name": "Spike Island",
+   "town": "Bristol",
+   "region": "West & Midlands",
+   "url": "https://www.spikeisland.org.uk",
+   "travel_mins": 110
+  },
+  {
+   "id": "holburne",
+   "name": "The Holburne Museum",
+   "town": "Bath",
+   "region": "West & Midlands",
+   "url": "https://www.holburne.org",
+   "travel_mins": 95
+  },
+  {
+   "id": "victoria-art-gallery",
+   "name": "Victoria Art Gallery",
+   "town": "Bath",
+   "region": "West & Midlands",
+   "url": "https://www.victoriagal.org.uk",
+   "travel_mins": 90
+  },
+  {
+   "id": "fitzwilliam",
+   "name": "The Fitzwilliam Museum",
+   "town": "Cambridge",
+   "region": "East",
+   "url": "https://fitzmuseum.cam.ac.uk",
+   "travel_mins": 60
+  },
+  {
+   "id": "kettles-yard",
+   "name": "Kettle's Yard",
+   "town": "Cambridge",
+   "region": "East",
+   "url": "https://www.kettlesyard.co.uk",
+   "travel_mins": 60
+  },
+  {
+   "id": "firstsite",
+   "name": "Firstsite",
+   "town": "Colchester",
+   "region": "East",
+   "url": "https://firstsite.uk",
+   "travel_mins": 60
+  },
+  {
+   "id": "gainsboroughs-house",
+   "name": "Gainsborough's House",
+   "town": "Sudbury",
+   "region": "East",
+   "url": "https://www.gainsborough.org",
+   "travel_mins": 90
+  },
+  {
+   "id": "henry-moore",
+   "name": "Henry Moore Studios & Gardens",
+   "town": "Perry Green",
+   "region": "East",
+   "url": "https://www.henry-moore.org",
+   "travel_mins": 60
+  },
+  {
+   "id": "sainsbury-centre",
+   "name": "Sainsbury Centre",
+   "town": "Norwich",
+   "region": "East",
+   "url": "https://www.sainsburycentre.ac.uk",
+   "travel_mins": 115
+  }
+ ],
+ "exhibitions": []
+}

@@ -1,0 +1,26 @@
+# Manual corrections, applied after every weekly scan. Edit in GitHub's web editor.
+#
+# hide:  any exhibition whose URL contains one of these strings is dropped
+#        (use it for talks/events that slipped through, or to remove an image on request:
+#         see `edit` below for the image case).
+# edit:  keyed by exhibition URL (exact); any field given replaces the scraped value.
+#        Fields: title, artist, start, end (YYYY-MM-DD), image (URL, or "" for none), url
+# add:   exhibitions the scraper misses. gallery must be an id from galleries.yaml.
+
+hide: []
+#  - /whats-on/tate-modern/late-at-tate
+
+edit: {}
+#  "https://www.example-gallery.org/exhibitions/some-show":
+#    artist: Jane Example
+#    end: 2027-05-31
+#    image: ""
+
+add: []
+#  - gallery: charleston
+#    title: "Example: A Retrospective"
+#    artist: Jane Example
+#    start: 2027-03-01
+#    end: 2027-06-30
+#    url: https://www.charleston.org.uk/whats-on/example
+#    image: https://www.charleston.org.uk/path/to/press-image.jpg

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Art within a day trip of London · Cardinal Insights</title>
+<meta name="description" content="Current and upcoming exhibitions at major galleries within a day trip of London, updated weekly.">
+<link rel="stylesheet" href="style.css">
+</head>
+<!-- data-src: where the listings come from. Relative by default; set to a full URL
+     (e.g. https://<user>.github.io/art/data/exhibitions.json) if this page is copied into another site. -->
+<body data-src="data/exhibitions.json">
+
+<header class="site">
+  <a class="brand" href="/"><img src="/logo.png" alt="Cardinal Insights" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'Cardinal Insights'}))"></a>
+  <nav>
+    <a href="/index.html">Home</a>
+    <a href="/commentary.html">Commentary</a>
+    <a href="/experts.html">Experts</a>
+    <a href="/reading.html">Daily</a>
+    <a href="/art/" aria-current="page">Art</a>
+  </nav>
+</header>
+
+<main>
+  <section class="intro">
+    <p class="kicker">Exhibitions</p>
+    <h1>Art within a day trip of London</h1>
+    <p class="lede">What's on now and opening in the next twelve months at <span id="gallery-count">major</span> galleries no more than two hours from London by train or car. Updated weekly.</p>
+  </section>
+
+  <div class="controls" role="search">
+    <div class="chips" id="regions" aria-label="Filter by region"></div>
+    <label class="field">
+      <span>Travel</span>
+      <select id="travel">
+        <option value="999">Any distance</option>
+        <option value="0">London only</option>
+        <option value="60">Up to 1 hour</option>
+        <option value="90">Up to 1½ hours</option>
+        <option value="120">Up to 2 hours</option>
+      </select>
+    </label>
+    <label class="field search">
+      <span class="sr">Search</span>
+      <input id="q" type="search" placeholder="Search artist, show or gallery" autocomplete="off">
+    </label>
+  </div>
+
+  <section aria-labelledby="now-h">
+    <div class="section-head">
+      <h2 id="now-h">On now</h2>
+      <span class="count" id="now-count"></span>
+    </div>
+    <div class="grid" id="now"></div>
+  </section>
+
+  <section aria-labelledby="up-h">
+    <div class="section-head">
+      <h2 id="up-h">Coming up</h2>
+      <span class="count" id="up-count"></span>
+    </div>
+    <div id="upcoming"></div>
+  </section>
+</main>
+
+<footer class="site">
+  <p id="updated">Loading listings…</p>
+  <p>Listings are gathered automatically from gallery websites and can contain errors, so check dates and opening times with the gallery before you travel. Images belong to the galleries and artists, are shown to promote each exhibition, and link to the gallery's own page. To have an image removed, contact <a href="mailto:dan@cardinalinsights.co.uk">dan@cardinalinsights.co.uk</a>.</p>
+</footer>
+
+<template id="card">
+  <a class="card" target="_blank" rel="noopener">
+    <div class="thumb"><img loading="lazy" referrerpolicy="no-referrer" alt=""></div>
+    <div class="body">
+      <div class="badges"></div>
+      <p class="artist"></p>
+      <h3 class="title"></h3>
+      <p class="where"></p>
+      <p class="dates"></p>
+    </div>
+  </a>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

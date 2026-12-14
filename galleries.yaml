@@ -1,0 +1,440 @@
+# Galleries scanned every week.
+#
+# Edit freely in GitHub's web editor. Each entry:
+#   id                  short unique slug (used in URLs and the data file; don't change once live)
+#   name, town, region  shown on the page; region drives the filter chips
+#   url                 the gallery's home page (used for the gallery credit link)
+#   listings_url        the page that lists current/upcoming exhibitions
+#   travel_mins         approx. fastest one-way journey from central London, by train or car
+#   method              auto (default) | jsonld | links | llm
+#                         auto  = structured data if present, else Claude (if a key is set), else link-following
+#   link_pattern        optional regex: only follow links whose path matches (for the link-following method)
+#   active              false = keep in the list but don't scan or show
+#   notes               free text, ignored by the scraper
+#
+# The "day trip" rule used here: travel_mins <= 120 (i.e. ~4 hours round trip).
+# Listing URLs were compiled by hand; the weekly run opens a GitHub Issue for any
+# that fail or return nothing, so wrong ones show up quickly.
+
+# ---------------------------------------------------------------- London
+- id: tate-modern
+  name: Tate Modern
+  town: London
+  region: London
+  url: https://www.tate.org.uk/visit/tate-modern
+  listings_url: https://www.tate.org.uk/whats-on/tate-modern
+  travel_mins: 0
+  link_pattern: ^/whats-on/tate-modern/[^/]+/?$
+
+- id: tate-britain
+  name: Tate Britain
+  town: London
+  region: London
+  url: https://www.tate.org.uk/visit/tate-britain
+  listings_url: https://www.tate.org.uk/whats-on/tate-britain
+  travel_mins: 0
+  link_pattern: ^/whats-on/tate-britain/[^/]+/?$
+
+- id: national-gallery
+  name: National Gallery
+  town: London
+  region: London
+  url: https://www.nationalgallery.org.uk
+  listings_url: https://www.nationalgallery.org.uk/exhibitions
+  travel_mins: 0
+  link_pattern: ^/exhibitions/[^/]+/?$
+
+- id: npg
+  name: National Portrait Gallery
+  town: London
+  region: London
+  url: https://www.npg.org.uk
+  listings_url: https://www.npg.org.uk/whatson/exhibitions
+  travel_mins: 0
+
+- id: royal-academy
+  name: Royal Academy of Arts
+  town: London
+  region: London
+  url: https://www.royalacademy.org.uk
+  listings_url: https://www.royalacademy.org.uk/exhibitions-and-events
+  travel_mins: 0
+  link_pattern: ^/exhibition/[^/]+/?$
+
+- id: hayward
+  name: Hayward Gallery
+  town: London
+  region: London
+  url: https://www.southbankcentre.co.uk/venues/hayward-gallery
+  listings_url: https://www.southbankcentre.co.uk/whats-on/art-exhibitions
+  travel_mins: 0
+
+- id: serpentine
+  name: Serpentine
+  town: London
+  region: London
+  url: https://www.serpentinegalleries.org
+  listings_url: https://www.serpentinegalleries.org/whats-on/
+  travel_mins: 0
+
+- id: whitechapel
+  name: Whitechapel Gallery
+  town: London
+  region: London
+  url: https://www.whitechapelgallery.org
+  listings_url: https://www.whitechapelgallery.org/exhibitions/
+  travel_mins: 0
+
+- id: barbican
+  name: Barbican Art Gallery
+  town: London
+  region: London
+  url: https://www.barbican.org.uk
+  listings_url: https://www.barbican.org.uk/whats-on/art-design
+  travel_mins: 0
+
+- id: dulwich
+  name: Dulwich Picture Gallery
+  town: London
+  region: London
+  url: https://www.dulwichpicturegallery.org.uk
+  listings_url: https://www.dulwichpicturegallery.org.uk/whats-on/exhibitions/
+  travel_mins: 0
+
+- id: courtauld
+  name: The Courtauld Gallery
+  town: London
+  region: London
+  url: https://courtauld.ac.uk
+  listings_url: https://courtauld.ac.uk/whats-on/
+  travel_mins: 0
+
+- id: wallace
+  name: The Wallace Collection
+  town: London
+  region: London
+  url: https://www.wallacecollection.org
+  listings_url: https://www.wallacecollection.org/whats-on/
+  travel_mins: 0
+
+- id: va
+  name: V&A South Kensington
+  town: London
+  region: London
+  url: https://www.vam.ac.uk
+  listings_url: https://www.vam.ac.uk/exhibitions
+  travel_mins: 0
+
+- id: british-museum
+  name: British Museum
+  town: London
+  region: London
+  url: https://www.britishmuseum.org
+  listings_url: https://www.britishmuseum.org/exhibitions
+  travel_mins: 0
+
+- id: saatchi
+  name: Saatchi Gallery
+  town: London
+  region: London
+  url: https://www.saatchigallery.com
+  listings_url: https://www.saatchigallery.com/exhibitions
+  travel_mins: 0
+
+- id: camden-art-centre
+  name: Camden Art Centre
+  town: London
+  region: London
+  url: https://camdenartcentre.org
+  listings_url: https://camdenartcentre.org/whats-on/
+  travel_mins: 0
+
+- id: estorick
+  name: Estorick Collection
+  town: London
+  region: London
+  url: https://www.estorickcollection.com
+  listings_url: https://www.estorickcollection.com/exhibitions
+  travel_mins: 0
+
+- id: photographers-gallery
+  name: The Photographers' Gallery
+  town: London
+  region: London
+  url: https://thephotographersgallery.org.uk
+  listings_url: https://thephotographersgallery.org.uk/whats-on
+  travel_mins: 0
+
+- id: south-london-gallery
+  name: South London Gallery
+  town: London
+  region: London
+  url: https://www.southlondongallery.org
+  listings_url: https://www.southlondongallery.org/exhibitions/
+  travel_mins: 0
+
+- id: two-temple-place
+  name: Two Temple Place
+  town: London
+  region: London
+  url: https://www.twotempleplace.org
+  listings_url: https://www.twotempleplace.org/exhibitions/
+  travel_mins: 0
+
+# Commercial galleries list shows in every city they operate in, so the
+# link-following method would pick up New York, Hong Kong etc. Switch on
+# once you have a Claude API key set (the AI step is told to keep London only).
+- id: white-cube
+  name: White Cube
+  town: London
+  region: London
+  url: https://www.whitecube.com
+  listings_url: https://www.whitecube.com/exhibitions
+  travel_mins: 0
+  method: llm
+  city_filter: London
+  active: false
+
+- id: hauser-wirth
+  name: Hauser & Wirth
+  town: London
+  region: London
+  url: https://www.hauserwirth.com
+  listings_url: https://www.hauserwirth.com/hauser-wirth-exhibitions/
+  travel_mins: 0
+  method: llm
+  city_filter: London
+  active: false
+
+- id: gagosian
+  name: Gagosian
+  town: London
+  region: London
+  url: https://gagosian.com
+  listings_url: https://gagosian.com/exhibitions/
+  travel_mins: 0
+  method: llm
+  city_filter: London
+  active: false
+
+# ---------------------------------------------------------------- South East
+- id: turner-contemporary
+  name: Turner Contemporary
+  town: Margate
+  region: South East
+  url: https://turnercontemporary.org
+  listings_url: https://turnercontemporary.org/whats-on/
+  travel_mins: 95
+
+- id: pallant-house
+  name: Pallant House Gallery
+  town: Chichester
+  region: South East
+  url: https://pallant.org.uk
+  listings_url: https://pallant.org.uk/whats-on/
+  travel_mins: 100
+
+- id: towner
+  name: Towner Eastbourne
+  town: Eastbourne
+  region: South East
+  url: https://www.townereastbourne.org.uk
+  listings_url: https://www.townereastbourne.org.uk/whats-on/
+  travel_mins: 95
+
+- id: de-la-warr
+  name: De La Warr Pavilion
+  town: Bexhill-on-Sea
+  region: South East
+  url: https://www.dlwp.com
+  listings_url: https://www.dlwp.com/whats-on/
+  travel_mins: 110
+
+- id: hastings-contemporary
+  name: Hastings Contemporary
+  town: Hastings
+  region: South East
+  url: https://www.hastingscontemporary.org
+  listings_url: https://www.hastingscontemporary.org/exhibitions/
+  travel_mins: 100
+
+- id: charleston
+  name: Charleston
+  town: Firle / Lewes
+  region: South East
+  url: https://www.charleston.org.uk
+  listings_url: https://www.charleston.org.uk/whats-on/
+  travel_mins: 90
+
+- id: ditchling
+  name: Ditchling Museum of Art + Craft
+  town: Ditchling
+  region: South East
+  url: https://www.ditchlingmuseumartcraft.org.uk
+  listings_url: https://www.ditchlingmuseumartcraft.org.uk/whats-on/
+  travel_mins: 80
+
+- id: watts-gallery
+  name: Watts Gallery – Artists' Village
+  town: Compton, Guildford
+  region: South East
+  url: https://www.wattsgallery.org.uk
+  listings_url: https://www.wattsgallery.org.uk/whats-on/
+  travel_mins: 60
+
+- id: lightbox
+  name: The Lightbox
+  town: Woking
+  region: South East
+  url: https://www.thelightbox.org.uk
+  listings_url: https://www.thelightbox.org.uk/whats-on
+  travel_mins: 35
+
+- id: newlands-house
+  name: Newlands House Gallery
+  town: Petworth
+  region: South East
+  url: https://newlandshouse.gallery
+  listings_url: https://newlandshouse.gallery/exhibitions
+  travel_mins: 105
+
+- id: southampton-city-art-gallery
+  name: Southampton City Art Gallery
+  town: Southampton
+  region: South East
+  url: https://southamptoncityartgallery.com
+  listings_url: https://southamptoncityartgallery.com/whats-on/
+  travel_mins: 85
+
+# ---------------------------------------------------------------- West & Midlands
+- id: ashmolean
+  name: Ashmolean Museum
+  town: Oxford
+  region: West & Midlands
+  url: https://www.ashmolean.org
+  listings_url: https://www.ashmolean.org/whats-on
+  travel_mins: 60
+
+- id: modern-art-oxford
+  name: Modern Art Oxford
+  town: Oxford
+  region: West & Midlands
+  url: https://www.modernartoxford.org.uk
+  listings_url: https://www.modernartoxford.org.uk/whats-on/
+  travel_mins: 60
+
+- id: mk-gallery
+  name: MK Gallery
+  town: Milton Keynes
+  region: West & Midlands
+  url: https://www.mkgallery.org
+  listings_url: https://www.mkgallery.org/whats-on/
+  travel_mins: 45
+
+- id: compton-verney
+  name: Compton Verney
+  town: Warwickshire
+  region: West & Midlands
+  url: https://www.comptonverney.org.uk
+  listings_url: https://www.comptonverney.org.uk/whats-on/
+  travel_mins: 110
+  notes: Seasonal opening; best reached by car.
+
+- id: ikon
+  name: Ikon Gallery
+  town: Birmingham
+  region: West & Midlands
+  url: https://www.ikon-gallery.org
+  listings_url: https://www.ikon-gallery.org/whats-on
+  travel_mins: 85
+
+- id: barber
+  name: The Barber Institute of Fine Arts
+  town: Birmingham
+  region: West & Midlands
+  url: https://barber.org.uk
+  listings_url: https://barber.org.uk/whats-on/
+  travel_mins: 105
+
+- id: arnolfini
+  name: Arnolfini
+  town: Bristol
+  region: West & Midlands
+  url: https://arnolfini.org.uk
+  listings_url: https://arnolfini.org.uk/whatson/
+  travel_mins: 100
+
+- id: spike-island
+  name: Spike Island
+  town: Bristol
+  region: West & Midlands
+  url: https://www.spikeisland.org.uk
+  listings_url: https://www.spikeisland.org.uk/programme/exhibitions/
+  travel_mins: 110
+
+- id: holburne
+  name: The Holburne Museum
+  town: Bath
+  region: West & Midlands
+  url: https://www.holburne.org
+  listings_url: https://www.holburne.org/whats-on/
+  travel_mins: 95
+
+- id: victoria-art-gallery
+  name: Victoria Art Gallery
+  town: Bath
+  region: West & Midlands
+  url: https://www.victoriagal.org.uk
+  listings_url: https://www.victoriagal.org.uk/whats-on
+  travel_mins: 90
+
+# ---------------------------------------------------------------- East
+- id: fitzwilliam
+  name: The Fitzwilliam Museum
+  town: Cambridge
+  region: East
+  url: https://fitzmuseum.cam.ac.uk
+  listings_url: https://fitzmuseum.cam.ac.uk/whats-on
+  travel_mins: 60
+
+- id: kettles-yard
+  name: Kettle's Yard
+  town: Cambridge
+  region: East
+  url: https://www.kettlesyard.co.uk
+  listings_url: https://www.kettlesyard.co.uk/whats-on/
+  travel_mins: 60
+
+- id: firstsite
+  name: Firstsite
+  town: Colchester
+  region: East
+  url: https://firstsite.uk
+  listings_url: https://firstsite.uk/whats-on/
+  travel_mins: 60
+
+- id: gainsboroughs-house
+  name: Gainsborough's House
+  town: Sudbury
+  region: East
+  url: https://www.gainsborough.org
+  listings_url: https://www.gainsborough.org/whats-on/
+  travel_mins: 90
+
+- id: henry-moore
+  name: Henry Moore Studios & Gardens
+  town: Perry Green
+  region: East
+  url: https://www.henry-moore.org
+  listings_url: https://www.henry-moore.org/whats-on/
+  travel_mins: 60
+  notes: Seasonal opening (usually spring–autumn).
+
+- id: sainsbury-centre
+  name: Sainsbury Centre
+  town: Norwich
+  region: East
+  url: https://www.sainsburycentre.ac.uk
+  listings_url: https://www.sainsburycentre.ac.uk/whats-on/
+  travel_mins: 115
+  notes: Borderline on the 2-hour rule.
